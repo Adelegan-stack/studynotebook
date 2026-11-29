@@ -1,0 +1,27 @@
+﻿{
+  "code": "BIO111",
+  "title": "General Biology",
+  "description": "Foundations of cell biology, cytology, genetics, and biological diversity.",
+  "weeks": [
+    {
+      "week": 1,
+      "title": "Cell Biology & Organization",
+      "materials": [
+        { "title": "Cell Biology Lecture Notes", "file": "data/courses/BIO111/topic1.md", "type": "md" }
+      ],
+      "cheatsheets": [
+        { "title": "Cell Structure & Organelles Cheatsheet", "file": "data/courses/BIO111/topic1.md", "type": "md" }
+      ],
+      "quizzes": [
+        { "title": "Cell Biology Diagnostic Quiz", "quiz": "quiz1" }
+      ]
+    }
+  ],
+  "pastQuestions": [
+    {
+      "title": "General Science 100L Alpha Past Questions",
+      "file": "data/courses/BIO111/materials/100 LEVEL GENERAL COURSES PAQ.pdf",
+      "type": "pdf"
+    }
+  ]
+}

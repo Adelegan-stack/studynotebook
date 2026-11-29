@@ -1,0 +1,18 @@
+﻿[
+  {
+    "id": "Abby",
+    "name": "MSHELIA ABIGAIL HYELSINTA",
+    "password": "password123",
+    "program": "Nursing Science",
+    "level": 100,
+    "courses": ["GST111", "BIO111", "ENT111", "TMC111", "MTH111", "PHY111", "CIT111", "COS111", "PHY119", "CHM117", "BIO117"]
+  },
+  {
+    "id": "Tolu",
+    "name": "Adelegan Toluwanimi Philip",
+    "password": "Lefthanded@1",
+    "program": "Computer Science",
+    "level": 200,
+    "courses": ["GST111", "COS111", "CIT111", "MTH111"]
+  }
+]

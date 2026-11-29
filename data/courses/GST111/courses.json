@@ -1,0 +1,19 @@
+{
+  "code": "GST111",
+  "title": "Communication in English",
+  "description": "A comprehensive guide to effective communication in English.",
+  "topics": [
+    {
+      "id": "topic1",
+      "title": "Basics of Communication",
+      "material": "topic1.md",
+      "quiz": "quiz1"
+    },
+    {
+      "id": "topic2",
+      "title": "Grammar & Syntax",
+      "material": "topic2.md",
+      "quiz": null
+    }
+  ]
+}

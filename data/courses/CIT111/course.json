@@ -1,0 +1,30 @@
+{
+  "code": "CIT111",
+  "title": "Computer Applications & Word Processing",
+  "description": "Information technology tools, office productivity, and document architecture.",
+  "weeks": [
+    {
+      "week": 1,
+      "title": "Understanding Microsoft Word",
+      "materials": [
+        { "title": "Understanding Word Document Architecture", "file": "data/courses/CIT111/materials/Understanding Word.pdf", "type": "pdf" }
+      ],
+      "quizzes": [
+        { "title": "Word Processing Fundamentals", "quiz": "quiz1" }
+      ]
+    },
+    {
+      "week": 2,
+      "title": "Basic Editing & Formatting",
+      "materials": [
+        { "title": "Basic Editing Lecture Slides", "file": "data/courses/CIT111/materials/Basic Editing.pptx", "type": "pptx" }
+      ],
+      "quizzes": []
+    }
+  ],
+  "pastQuestions": [
+    { "title": "CIT 111 Past Questions Collection 1", "file": "data/courses/CIT111/materials/CIT111 PQ 1.pdf", "type": "pdf" },
+    { "title": "CIT 111 Past Questions Collection 2", "file": "data/courses/CIT111/materials/CIT111 PQ 2.pdf", "type": "pdf" },
+    { "title": "CIT 111 Tutorial Review 2022/2023", "file": "data/courses/CIT111/materials/CIT111 Tutorial 2022_2023.pdf", "type": "pdf" }
+  ]
+}

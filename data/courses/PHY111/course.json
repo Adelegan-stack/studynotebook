@@ -1,0 +1,21 @@
+{
+  "code": "PHY111",
+  "title": "General Physics I",
+  "description": "Mechanics, properties of matter, thermal physics, and physical measurements.",
+  "weeks": [
+    {
+      "week": 1,
+      "title": "Mechanics & Units of Measurement",
+      "materials": [
+        { "title": "Alpha Semester Past Questions (CST/COE)", "file": "data/courses/PHY111/materials/Alpha Semester PQ CST COE.pdf", "type": "pdf" }
+      ],
+      "quizzes": [
+        { "title": "Physics Diagnostic Quiz", "quiz": "quiz1" }
+      ]
+    }
+  ],
+  "pastQuestions": [
+    { "title": "100L Alpha Engineering & Sciences Past Questions", "file": "data/courses/PHY111/materials/Alpha Semester PQ CST COE.pdf", "type": "pdf" },
+    { "title": "Alpha Semester PQ Compendium", "file": "data/courses/PHY111/materials/Alpha Semester PQ.pdf", "type": "pdf" }
+  ]
+}

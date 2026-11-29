@@ -1,0 +1,21 @@
+﻿{
+  "meta": { "title": "Cell Biology", "description": "Test your knowledge of cell organelles." },
+  "questions": [
+    {
+      "note": "Cell Biology",
+      "type": "mcq",
+      "q": "Which organelle is known as the powerhouse of the cell?",
+      "options": ["Nucleus", "Mitochondria", "Ribosome", "Golgi Apparatus"],
+      "correct": 1,
+      "explain": "Mitochondria generate chemical energy (ATP) to power the cell."
+    },
+    {
+      "note": "Cell Biology",
+      "type": "fill",
+      "q": "Fill in the one word: The organelle that contains genetic material (DNA) is the ___.",
+      "accepted": ["nucleus"],
+      "display": "nucleus",
+      "explain": "The nucleus houses the cell's DNA."
+    }
+  ]
+}

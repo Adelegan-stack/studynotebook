@@ -1,0 +1,31 @@
+{
+  "code": "MTH111",
+  "title": "Elementary Mathematics I",
+  "description": "Algebra, polynomials, remainder theorem, sequences and series, and trigonometry.",
+  "weeks": [
+    {
+      "week": 1,
+      "title": "Polynomials & Remainder Theorem",
+      "materials": [
+        { "title": "Remainder and Factor Theorem Notes", "file": "data/courses/MTH111/materials/Remainder and Factor Theorem.pdf", "type": "pdf" },
+        { "title": "Assignment on Polynomials", "file": "data/courses/MTH111/materials/assignment on polynomials.pdf", "type": "pdf" }
+      ],
+      "quizzes": [
+        { "title": "Polynomials & Algebra Quiz", "quiz": "quiz1" }
+      ]
+    },
+    {
+      "week": 2,
+      "title": "Sequences, Series & Binomial Expansion",
+      "materials": [
+        { "title": "Sequences and Series Slides", "file": "data/courses/MTH111/materials/sequences-and-series.ppt", "type": "pptx" },
+        { "title": "Binomial Expansion Reference", "file": "data/courses/MTH111/materials/binomial-expansion.pdf", "type": "pdf" }
+      ],
+      "quizzes": []
+    }
+  ],
+  "pastQuestions": [
+    { "title": "MTH 111 Review Questions & Solutions", "file": "data/courses/MTH111/materials/MTH111 REVIEW QUESTIONS.pdf", "type": "pdf" },
+    { "title": "100 Level Math & General Past Questions", "file": "data/courses/MTH111/materials/100 Level Math PQ.pdf", "type": "pdf" }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "code": "STA111",
+  "title": "Introduction to Statistics",
+  "description": "Descriptive statistics, measures of dispersion, frequency distribution, and probability.",
+  "weeks": [
+    {
+      "week": 1,
+      "title": "Introduction to Statistics & Data Organization",
+      "materials": [
+        { "title": "STA 111 Tutorial Question Sheet", "file": "data/courses/STA111/materials/STA111 Tutorial.doc", "type": "docx" }
+      ],
+      "quizzes": [
+        { "title": "Introductory Statistics Quiz", "quiz": "quiz1" }
+      ]
+    }
+  ],
+  "pastQuestions": [
+    { "title": "STA 111 Question Series 2, 3, 4", "file": "data/courses/STA111/materials/STA111 Q 2,3,4.doc", "type": "docx" }
+  ]
+}

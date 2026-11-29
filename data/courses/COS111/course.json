@@ -1,0 +1,30 @@
+﻿{
+  "code": "COS111",
+  "title": "Introduction to Computer Science",
+  "description": "Foundational computing concepts, architecture, and programming paradigms.",
+  "weeks": [
+    {
+      "week": 1,
+      "title": "Foundations of Computing",
+      "materials": [
+        { "title": "History of Computers", "file": "data/courses/COS111/topic1.md", "type": "md" },
+        { "title": "COS Lecture Notes", "file": "data/courses/COS111/materials/COS lecture.pdf", "type": "pdf" }
+      ],
+      "quizzes": [
+        { "title": "Computer History Quiz", "quiz": "quiz1" }
+      ]
+    },
+    {
+      "week": 2,
+      "title": "Hardware & Systems Architecture",
+      "materials": [
+        { "title": "Hardware vs Software Overview", "file": "data/courses/COS111/topic2.md", "type": "md" },
+        { "title": "COS 111 Week 4 Slides", "file": "data/courses/COS111/materials/COS 111 Week 4.pdf", "type": "pdf" }
+      ],
+      "quizzes": []
+    }
+  ],
+  "pastQuestions": [
+    { "title": "COS 111 Sample Questions & Answers", "file": "data/courses/COS111/materials/COS 111 sample questions answer.docx", "type": "docx" }
+  ]
+}

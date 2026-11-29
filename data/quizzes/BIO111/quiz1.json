@@ -1,0 +1,16 @@
+{
+  "meta": { 
+    "title": "BIO111: General Biology", 
+    "description": "Test your knowledge of cell biology." 
+  },
+  "questions": [
+    {
+      "note": "Cell Biology",
+      "type": "mcq",
+      "q": "Which organelle is known as the powerhouse of the cell?",
+      "options": ["Nucleus", "Mitochondria", "Ribosome", "Golgi Apparatus"],
+      "correct": 1,
+      "explain": "Mitochondria generate most of the chemical energy needed to power the cell's biochemical reactions."
+    }
+  ]
+}

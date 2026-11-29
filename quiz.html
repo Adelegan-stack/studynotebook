@@ -1,0 +1,171 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyNotebook — Assessment</title><meta name="description" content="Quiz and assessment player. StudyNotebook."><meta property="og:title" content="StudyNotebook"><meta property="og:type" content="website">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<div class="wrap">
+  
+  <!-- Dossier Header / Cover Card -->
+  <div class="cover">
+    <div class="stampbox" id="modeStamp">EXAM<br>MODE</div>
+    <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+      <div>
+        <div class="eyebrow" id="quizEyebrow">StudyNotebook</div>
+        <h1 id="quizTitle">Loading Assessment...</h1>
+        <p class="sub" id="quizSub">Preparing questions and materials...</p>
+      </div>
+      <div style="text-align:right;">
+        <div id="timerContainer" class="timer-badge" style="display:none;">
+          <span>â³</span> <span id="timerText">00:00</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mode Selector & Controls -->
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; margin-top:14px; gap:10px;">
+      <div class="mode-toggle-group">
+        <span style="color:var(--ink-soft);">MODE:</span>
+        <div class="mode-pill active" id="modeExam" onclick="switchMode('exam')">Timed Exam</div>
+        <div class="mode-pill" id="modePractice" onclick="switchMode('practice')">Practice & Learn</div>
+      </div>
+      
+      <!-- User selectable timer length for Exam Mode -->
+      <div id="examDurationSelector" style="display:inline-flex; align-items:center; gap:6px; font-family:'JetBrains Mono',monospace; font-size:11.5px;">
+        <span style="color:var(--ink-soft);">TIME:</span>
+        <select id="examDurationSelect" onchange="changeExamDuration(this.value)" style="margin:0; width:auto; padding:4px 8px; font-size:11.5px;">
+          <option value="5">5 Minutes</option>
+          <option value="10">10 Minutes</option>
+          <option value="15" selected>15 Minutes</option>
+          <option value="20">20 Minutes</option>
+          <option value="30">30 Minutes</option>
+          <option value="45">45 Minutes</option>
+          <option value="60">60 Minutes</option>
+        </select>
+      </div>
+
+      <div>
+        <a id="exitQuizBtn" href="dashboard.html" class="btn ghost" style="padding:5px 12px; font-size:11px;">â† Exit to Course</a>
+      </div>
+    </div>
+
+    <hr class="rule">
+    
+    <!-- Working Progress Bar -->
+    <div class="progress-row">
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill" style="width:0%"></div>
+      </div>
+      <div class="progress-label" id="progressLabel">0 / 0 completed</div>
+    </div>
+  </div>
+
+  <!-- Active Question View -->
+  <div class="quizview" id="quizView">
+    <div class="card">
+      <div class="qmeta">
+        <span class="qnum" id="qnum">QUESTION 1 OF 1</span>
+        <span class="qtype-pill" id="qtype">MULTIPLE CHOICE</span>
+      </div>
+      <div class="sectiontag" id="sectiontag" style="display:inline-block; font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--ink-soft); margin-bottom:8px;">GENERAL</div>
+      
+      <!-- Question Prompt -->
+      <div class="qtext" id="qtext"></div>
+
+      <!-- Optional Media Container -->
+      <div id="mediaContainer" style="margin-bottom:16px; display:none;"></div>
+
+      <!-- Dynamic Answer Area (MCQ, Fill, Dropdown, DragDrop, Theory) -->
+      <div id="answerArea"></div>
+      
+      <!-- Practice Feedback / Explanation -->
+      <div class="verdict" id="verdict"></div>
+
+      <!-- Navigation & Action Buttons -->
+      <div class="actions">
+        <div class="leftactions">
+          <button class="btn ghost" id="prevBtn" onclick="goPrev()">â† Back</button>
+          <button class="btn ghost" id="flagBtn" onclick="toggleFlag()">âš‘ Flag Question</button>
+        </div>
+        <div class="rightactions">
+          <button class="btn ghost" id="checkBtn" onclick="checkCurrentAnswer()" style="display:none;">Check Answer</button>
+          <button class="btn primary" id="nextBtn" onclick="goNext()">Next Question â†’</button>
+          <button class="btn finish-btn" id="finishBtn" onclick="confirmEndQuiz()">End Quiz & Submit</button>
+        </div>
+      </div>
+
+      <!-- Keyboard Shortcuts Bar -->
+      <div class="kb-hints">
+        <span><kbd>A</kbd>-<kbd>E</kbd> Select option</span>
+        <span><kbd>â†’</kbd> / <kbd>Enter</kbd> Next</span>
+        <span><kbd>â†</kbd> Back</span>
+        <span><kbd>F</kbd> Flag</span>
+      </div>
+    </div>
+
+    <!-- Bottom Question Index & Navigator -->
+    <div class="bottom-nav-box" id="bottomNav">
+      <div class="bottom-nav-header">
+        <h3>Index â€” Jump to Question</h3>
+        <span style="font-family:'JetBrains Mono', monospace; font-size:11px; color:var(--ink-soft);" id="navStats"></span>
+      </div>
+      <div class="legend">
+        <span><span class="dot" style="background:var(--paper-soft);border:1.3px solid var(--rule);"></span>Unanswered</span>
+        <span><span class="dot" style="background:var(--ink);border:1.3px solid var(--ink);"></span>Answered (Filled)</span>
+        <span><span class="dot" style="background:var(--mark);border:1.3px solid var(--ink);"></span>Current</span>
+        <span><span class="dot" style="background:var(--flag-bg);border:1.3px solid var(--flag);"></span>Flagged (âš‘)</span>
+        <span id="practiceLegend" style="display:none;"><span class="dot" style="background:var(--sage-bg);border:1.3px solid var(--sage);"></span>Correct</span>
+      </div>
+      <div class="grid-nav" id="gridNav"></div>
+    </div>
+  </div>
+
+  <!-- Results & Journaling View -->
+  <div class="results" id="resultsView" style="display:none;">
+    <div class="resultcard">
+      <div class="eyebrow" style="color:var(--ink-soft); font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.1em; text-transform:uppercase;">Dossier Evaluation Record</div>
+      <div class="bigscore" id="finalScore">0 / 0</div>
+      <div class="pct" id="finalPct">0% Score Â· Completed in <span id="timeSpent">0m</span></div>
+      
+      <!-- Cozy Journaling Feedback Note -->
+      <div class="journal-note" id="journalNote">
+        "Every page turned in this notebook brings you closer to mastery. Keep reviewing the sections that challenged you today."
+      </div>
+
+      <div class="breakdown" style="margin-top:20px;">
+        <h3>Performance Breakdown</h3>
+        <div id="breakdownList"></div>
+      </div>
+      
+      <div style="margin-top:24px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap;">
+        <button class="btn primary" onclick="retakeQuiz()">Retake Assessment</button>
+        <button class="btn ghost" onclick="toggleReview()">Toggle Full Review Notebook</button>
+        <a id="resultsBackBtn" href="dashboard.html" class="btn ghost">Back to Course</a>
+      </div>
+      
+      <div class="reviewlist" id="reviewList" style="display:none;"></div>
+    </div>
+  </div>
+
+  <footer class="foot">Study Hub Â· Dedicated Personal Learning Environment</footer>
+</div>
+
+<!-- Lightbox Modal for Question Images -->
+<div id="lightbox" class="lightbox">
+  <span class="close-lightbox" onclick="document.getElementById('lightbox').classList.remove('show')">&times;</span>
+  <img class="lightbox-img" id="lightboxImg" src="" alt="Enlarged figure">
+</div>
+
+<script src="assets/js/engine.js"></script>
+</body>
+</html>
+
+
+

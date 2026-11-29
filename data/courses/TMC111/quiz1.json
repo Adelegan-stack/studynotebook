@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "title": "TMC 111 Foundations",
+    "description": "Assess your understanding of the triune nature of man and possibility mentality."
+  },
+  "questions": [
+    {
+      "note": "Triune Nature",
+      "type": "mcq",
+      "q": "According to the Total Man Concept, man is fundamentally a spirit, possesses a soul, and lives in a ___.",
+      "options": ["Community", "Body", "Mind", "Dimension"],
+      "correct": 1,
+      "explain": "Man is a tripartite being: a spirit, having a soul, residing inside a physical body."
+    },
+    {
+      "note": "Mindset",
+      "type": "fill",
+      "q": "The mental conviction that any noble vision is achievable through faith and disciplined capacity is called the ___ mentality.",
+      "accepted": ["possibility", "possibility mentality"],
+      "display": "possibility",
+      "explain": "Possibility mentality refuses defeat and focuses on divine capacity and rigorous preparation."
+    }
+  ]
+}

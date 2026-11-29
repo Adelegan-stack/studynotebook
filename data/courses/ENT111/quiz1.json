@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Design Thinking & Innovation Basics",
+    "description": "Foundations of empathetic design, problem framing, and ideation.",
+    "timeMinutes": 10
+  },
+  "questions": [
+    {
+      "note": "Stages",
+      "type": "mcq",
+      "q": "What is the initial stage of the Design Thinking process?",
+      "options": ["Prototype", "Empathize", "Define", "Test"],
+      "correct": 1,
+      "explain": "Design thinking begins with empathy to deeply understand the user's needs and context."
+    },
+    {
+      "note": "Ideation",
+      "type": "fill",
+      "q": "Fill in the blank: The stage where designers generate a broad range of creative solutions is called ___.",
+      "accepted": ["ideate", "ideation"],
+      "display": "ideation",
+      "explain": "Ideation focuses on idea generation without immediate judgment."
+    },
+    {
+      "note": "Concepts",
+      "type": "dropdown",
+      "sentence": "In design thinking, a [blank] is a tangible representation of an idea created to test assumptions.",
+      "options": ["prototype", "financial audit", "business premise", "copyright"],
+      "correct": "prototype",
+      "explain": "Prototypes bring concepts into physical or interactive reality for testing."
+    }
+  ]
+}

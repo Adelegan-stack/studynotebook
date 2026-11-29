@@ -1,0 +1,8 @@
+{
+  "courseCode": "GST111",
+  "courseTitle": "Communication in English",
+  "quizzes": [
+    { "id": "quiz1", "title": "Communication Basics", "questions": 2 },
+    { "id": "quiz2", "title": "Grammar & Syntax", "questions": 10 }
+  ]
+}

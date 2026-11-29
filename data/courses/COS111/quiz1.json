@@ -1,0 +1,13 @@
+﻿{
+  "meta": { "title": "Computing History", "description": "Test your knowledge of early computing." },
+  "questions": [
+    {
+      "note": "History",
+      "type": "mcq",
+      "q": "Who is credited as the first computer programmer?",
+      "options": ["Charles Babbage", "Alan Turing", "Ada Lovelace", "Bill Gates"],
+      "correct": 2,
+      "explain": "Ada Lovelace wrote the first algorithm intended for Babbage's Analytical Engine."
+    }
+  ]
+}

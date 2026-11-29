@@ -1,0 +1,32 @@
+{
+  "code": "TMC111",
+  "title": "Total Man Concept",
+  "description": "Spiritual formation, mental capacity building, possibility mentality, and holistic personal leadership.",
+  "weeks": [
+    {
+      "week": 1,
+      "title": "Introduction to TMC & The Triune Nature of Man",
+      "materials": [
+        { "title": "Introduction to TMC 111", "file": "data/courses/TMC111/materials/Intro_TMC111.pdf", "type": "pdf" },
+        { "title": "The Triune Nature of Man", "file": "data/courses/TMC111/materials/Triune Nature of Man.pptx", "type": "pptx" }
+      ],
+      "quizzes": [
+        { "title": "TMC Foundations Quiz", "quiz": "quiz1" }
+      ]
+    },
+    {
+      "week": 2,
+      "title": "Possibility Mentality & Core Values",
+      "materials": [
+        { "title": "Possibility Mentality Lecture Notes", "file": "data/courses/TMC111/materials/Possibility Mentality.pptx", "type": "pptx" },
+        { "title": "The Core Value of Spirituality", "file": "data/courses/TMC111/materials/Core Value of Spirituality.ppt", "type": "pptx" }
+      ],
+      "quizzes": []
+    }
+  ],
+  "pastQuestions": [
+    { "title": "TMC 2024 Exam Sample Questions", "file": "data/courses/TMC111/materials/TMC 2024 EXAM SAMPLE QUESTIONS.docx", "type": "docx" },
+    { "title": "TMC111 Mid-Semester 2018-2019 Past Questions", "file": "data/courses/TMC111/materials/TMC111 MIDSEM 18-19.pdf", "type": "pdf" },
+    { "title": "TMC 111 Mid-Semester 2014-2015", "file": "data/courses/TMC111/materials/TMC111 midsem 2014-2015.pdf", "type": "pdf" }
+  ]
+}

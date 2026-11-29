@@ -1,0 +1,32 @@
+{
+  "code": "ENT111",
+  "title": "Entrepreneurship & Innovation",
+  "description": "Design thinking methodology, venture creation, problem identification, and business model design.",
+  "weeks": [
+    {
+      "week": 1,
+      "title": "Design Thinking Overview & Foundations",
+      "materials": [
+        { "title": "Design Thinking Overview Part 1", "file": "data/courses/ENT111/materials/Design Thinking Overview.pdf", "type": "pdf" },
+        { "title": "Design Thinking Overview Part 2", "file": "data/courses/ENT111/materials/Design Thinking Overview II.pdf", "type": "pdf" }
+      ],
+      "quizzes": [
+        { "title": "Design Thinking Concepts Quiz", "quiz": "quiz1" }
+      ]
+    },
+    {
+      "week": 2,
+      "title": "Design Thinking Stages & Practical Application",
+      "materials": [
+        { "title": "Design Thinking Stages Practical Use", "file": "data/courses/ENT111/materials/Design Thinking Stages Practical Use.pdf", "type": "pdf" }
+      ],
+      "quizzes": []
+    }
+  ],
+  "pastQuestions": [
+    { "title": "MCQs on ENT111 Past Assessment", "file": "data/courses/ENT111/materials/MCQs on ENT111 2425.pdf", "type": "pdf" },
+    { "title": "ENT Questions & Practice Sheet", "file": "data/courses/ENT111/materials/ENT QUESTIONS.docx", "type": "docx" },
+    { "title": "EDS Exam 2018-2019 Past Questions", "file": "data/courses/ENT111/materials/EDS EXAM 18-19.pdf", "type": "pdf" },
+    { "title": "EDS Mid-Semester Exam 2021-2022", "file": "data/courses/ENT111/materials/EDS MID-SEMESTER 2021-2022.pdf", "type": "pdf" }
+  ]
+}

@@ -1,0 +1,29 @@
+﻿{
+  "meta": { "title": "Communication Basics", "description": "Test your knowledge of basic English communication." },
+  "questions": [
+    {
+      "note": "Basics",
+      "type": "mcq",
+      "q": "What is the primary purpose of communication?",
+      "options": ["To exchange information", "To confuse the receiver", "To demonstrate superiority", "To fill silence"],
+      "correct": 0,
+      "explain": "Communication is fundamentally about sharing information and meaning."
+    },
+    {
+      "note": "Basics",
+      "type": "fill",
+      "q": "Fill in the one word: The person who initiates the message is called the ___.",
+      "accepted": ["sender", "source"],
+      "display": "sender",
+      "explain": "The sender is the originator of the message."
+    },
+    {
+      "note": "Basics",
+      "type": "mcq",
+      "q": "What is the response from the receiver called?",
+      "options": ["Noise", "Feedback", "Channel", "Decoding"],
+      "correct": 1,
+      "explain": "Feedback completes the communication loop."
+    }
+  ]
+}

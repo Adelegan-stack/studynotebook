@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Hub Admin & Dossier Content Generator</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <style>
+    .admin-tabs { display: flex; gap: 10px; margin-bottom: 22px; flex-wrap: wrap; }
+    .admin-tabs button { width: auto; flex: 1; min-width: 150px; }
+    .tab-content { display: none; }
+    .tab-content.active { display: block; }
+    .form-group { margin-bottom: 16px; }
+    .form-group label { display: block; font-family: 'JetBrains Mono', monospace; font-size: 12px; margin-bottom: 6px; color: var(--ink); font-weight: 600; }
+    textarea { width: 100%; height: 260px; font-family: 'JetBrains Mono', monospace; font-size: 12px; padding: 12px; border: 1.5px solid var(--ink); background: var(--paper-soft); }
+    .import-area { border: 2px dashed var(--rule); padding: 22px; text-align: center; background: var(--paper2); cursor: pointer; margin-bottom: 16px; transition: all 0.15s; }
+    .import-area:hover { background: var(--card); border-color: var(--ink); }
+    .status-msg { padding: 12px 14px; margin-bottom: 15px; font-family: 'JetBrains Mono', monospace; font-size: 12px; display: none; border-radius: 1px; }
+    .status-msg.success { display: block; background: var(--sage-bg); color: var(--sage); border: 1.5px solid var(--sage); }
+    .status-msg.error { display: block; background: var(--stamp-red-bg); color: var(--stamp-red); border: 1.5px solid var(--stamp-red); }
+    .builder-card { background: var(--paper-soft); border: 1.5px solid var(--ink); padding: 16px 18px; margin-bottom: 14px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="dash-card">
+      <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:12px;">
+        <h1 style="margin:0;">Study Dossier Curator</h1>
+        <a href="dashboard.html" class="btn ghost" style="padding:4px 10px; font-size:11px;">← Open App Dashboard</a>
+      </div>
+      <p style="font-size:14px; color:var(--ink-soft); margin-top:0;">
+        Optimized for AI output workflows: choose an existing <code>.json</code> file or paste directly from ChatGPT/Claude, validate, and download clean files for your courses and student profiles.
+      </p>
+
+      <div class="admin-tabs">
+        <button class="btn primary" onclick="switchTab('quiz', event)">📝 Quiz Generator</button>
+        <button class="btn ghost" onclick="switchTab('course', event)">📚 Course Dossier</button>
+        <button class="btn ghost" onclick="switchTab('solutions', event)">📖 Past Question Solutions</button>
+        <button class="btn ghost" onclick="switchTab('user', event)">👤 User Profiles</button>
+      </div>
+
+      <!-- 1. QUIZ GENERATOR TAB -->
+      <div id="tab-quiz" class="tab-content active">
+        <h3>Quiz & Assessment Generator</h3>
+        <p style="font-size:13px; color:var(--ink-soft);">
+          Paste raw AI-generated quiz JSON or upload an existing file. Supports MCQ, Fill-in-the-blank, Inline Dropdown, Drag/Drop Matching, and Theory.
+        </p>
+
+        <div class="import-area" onclick="document.getElementById('quizFileInput').click()">
+          <p style="font-family:'JetBrains Mono'; font-size:13px; margin:0;">📁 Click to select an existing <b>.json</b> file or drop it here</p>
+          <input type="file" id="quizFileInput" accept=".json" style="display:none" onchange="handleFileUpload(event, 'rawQuizInput')">
+        </div>
+
+        <div class="form-group">
+          <label>Target Course Code (e.g. GST111, BIO111, ENT111):</label>
+          <input type="text" id="targetCourse" placeholder="GST111" style="width:200px;">
+        </div>
+
+        <div class="form-group">
+          <label>Quiz JSON (Paste from AI):</label>
+          <textarea id="rawQuizInput" placeholder='{
+  "meta": { "title": "Cell Biology Diagnostic Quiz", "description": "Week 1 practice", "timeMinutes": 15 },
+  "questions": [
+    {
+      "note": "Cytology",
+      "type": "mcq",
+      "q": "Which organelle is the powerhouse of the cell?",
+      "options": ["Ribosome", "Mitochondria", "Golgi body", "Nucleus"],
+      "correct": 1,
+      "explain": "Mitochondria produce ATP through cellular respiration."
+    }
+  ]
+}'></textarea>
+        </div>
+
+        <button class="btn primary" onclick="validateAndDownloadQuiz()">Validate & Download Clean Quiz JSON</button>
+        <div id="quizStatus" class="status-msg"></div>
+      </div>
+
+      <!-- 2. COURSE DOSSIER GENERATOR TAB -->
+      <div id="tab-course" class="tab-content">
+        <h3>Course Dossier Generator (Weeks, Cheatsheets & Past Questions)</h3>
+        <p style="font-size:13px; color:var(--ink-soft);">
+          Import an existing <code>course.json</code> file, paste from AI, or build with weeks, notes, cheatsheets, quizzes, and past question archives.
+        </p>
+
+        <div class="import-area" onclick="document.getElementById('courseFileInput').click()">
+          <p style="font-family:'JetBrains Mono'; font-size:13px; margin:0;">📁 Click to select an existing <b>course.json</b> file</p>
+          <input type="file" id="courseFileInput" accept=".json" style="display:none" onchange="handleCourseFileUpload(event)">
+        </div>
+
+        <div class="form-group">
+          <label>Course JSON (Paste from AI or edit):</label>
+          <textarea id="rawCourseInput" placeholder='{
+  "code": "GST111",
+  "title": "Communication in English",
+  "description": "Mastering effective communication...",
+  "weeks": [
+    {
+      "week": 1,
+      "title": "Introduction",
+      "materials": [
+        { "title": "Lecture Notes", "file": "data/100LVL_ALPHA/GST111/notes.pdf", "type": "pdf" }
+      ],
+      "cheatsheets": [
+        { "title": "High-Yield Summary", "file": "data/courses/GST111/cheatsheet1.md", "type": "md" }
+      ],
+      "quizzes": [
+        { "title": "Week 1 Quiz", "quiz": "quiz1" }
+      ]
+    }
+  ],
+  "pastQuestions": [
+    { "title": "2023 Mid-Sem PQ", "file": "data/100LVL_ALPHA/GST111/pq.pdf", "type": "pdf", "solutionFile": "solutions.json" }
+  ]
+}'></textarea>
+        </div>
+
+        <button class="btn primary" onclick="validateAndDownloadCourseJson()">Validate & Download course.json</button>
+        <div id="courseStatus" class="status-msg"></div>
+      </div>
+
+      <!-- 3. SOLUTIONS ARCHIVE GENERATOR TAB -->
+      <div id="tab-solutions" class="tab-content">
+        <h3>Past Question Solutions Generator (solutions.json)</h3>
+        <p style="font-size:13px; color:var(--ink-soft);">
+          Generate step-by-step verified solutions for physical exams or tutorial sheets. You can upload an existing <code>solutions.json</code> or paste from AI.
+        </p>
+
+        <div class="import-area" onclick="document.getElementById('solutionsFileInput').click()">
+          <p style="font-family:'JetBrains Mono'; font-size:13px; margin:0;">📁 Click to select an existing <b>solutions.json</b> file</p>
+          <input type="file" id="solutionsFileInput" accept=".json" style="display:none" onchange="handleFileUpload(event, 'rawSolutionsInput')">
+        </div>
+
+        <div class="form-group">
+          <label>Course Code:</label>
+          <input type="text" id="sol_course" placeholder="GST111" style="width:200px;">
+        </div>
+
+        <div class="form-group">
+          <label>Solutions JSON (Paste from AI):</label>
+          <textarea id="rawSolutionsInput" placeholder='{
+  "meta": {
+    "title": "GST 111 Solved Past Questions",
+    "description": "Verified model answers and step-by-step working."
+  },
+  "solutions": [
+    {
+      "number": 1,
+      "section": "2023 Mid-Sem",
+      "question": "Differentiate between an independent clause and a dependent clause.",
+      "answer": "An independent clause expresses a complete thought and can stand alone as a sentence. A dependent clause contains a subject and verb but cannot stand alone.",
+      "working": "Marks awarded for highlighting completeness of thought and standalone ability."
+    }
+  ]
+}'></textarea>
+        </div>
+
+        <button class="btn primary" onclick="downloadSolutionsJson()">Validate & Download solutions.json</button>
+        <div id="solutionsStatus" class="status-msg"></div>
+      </div>
+
+      <!-- 4. USER PROFILE GENERATOR TAB -->
+      <div id="tab-user" class="tab-content">
+        <h3>User Profiles Manager</h3>
+        <p style="font-size:13px; color:var(--ink-soft);">
+          Upload your existing <code>users.json</code> file to inspect, add a new student, or generate a single user object.
+        </p>
+
+        <div class="import-area" onclick="document.getElementById('userFileInput').click()">
+          <p style="font-family:'JetBrains Mono'; font-size:13px; margin:0;">📁 Click to select an existing <b>users.json</b> file</p>
+          <input type="file" id="userFileInput" accept=".json" style="display:none" onchange="handleFileUpload(event, 'rawUserInput')">
+        </div>
+
+        <div class="form-group">
+          <label>Users JSON (Whole Array or Single Object):</label>
+          <textarea id="rawUserInput" placeholder='[
+  {
+    "id": "Abby",
+    "name": "MSHELIA ABIGAIL HYELSINTA",
+    "password": "password123",
+    "program": "Nursing Science",
+    "level": 100,
+    "courses": ["GST111", "BIO111", "ENT111", "TMC111", "MTH111", "PHY111", "CIT111"]
+  }
+]'></textarea>
+        </div>
+
+        <button class="btn primary" onclick="validateAndDownloadUsersJson()">Validate & Download users.json</button>
+        <div id="userStatus" class="status-msg"></div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    function switchTab(tabId, evt) {
+      document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.admin-tabs button').forEach(el => el.className = 'btn ghost');
+      document.getElementById('tab-' + tabId).classList.add('active');
+      evt.target.className = 'btn primary';
+    }
+
+    function downloadJSON(data, filename) {
+      const blob = new Blob([JSON.stringify(data, null, 2)], {type: "application/json"});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    function handleFileUpload(event, textareaId) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        document.getElementById(textareaId).value = e.target.result;
+      };
+      reader.readAsText(file);
+    }
+
+    function handleCourseFileUpload(event) {
+      handleFileUpload(event, 'rawCourseInput');
+    }
+
+    function showStatus(id, type, msg) {
+      const el = document.getElementById(id);
+      el.className = 'status-msg ' + type;
+      el.textContent = msg;
+    }
+
+    function validateAndDownloadQuiz() {
+      const raw = document.getElementById('rawQuizInput').value.trim();
+      if (!raw) return showStatus('quizStatus', 'error', 'Please paste quiz JSON first.');
+
+      try {
+        const parsed = JSON.parse(raw);
+        if (!parsed.questions || !Array.isArray(parsed.questions)) {
+          throw new Error("Missing 'questions' array in JSON.");
+        }
+        if (!parsed.meta) {
+          parsed.meta = { title: "Course Assessment", description: "Standard Quiz" };
+        }
+        showStatus('quizStatus', 'success', `✅ Valid Quiz structure! Found ${parsed.questions.length} questions. Downloading quiz file...`);
+        downloadJSON(parsed, 'quiz1.json');
+      } catch (err) {
+        showStatus('quizStatus', 'error', '❌ Invalid Quiz JSON: ' + err.message);
+      }
+    }
+
+    function validateAndDownloadCourseJson() {
+      const raw = document.getElementById('rawCourseInput').value.trim();
+      if (!raw) return showStatus('courseStatus', 'error', 'Please paste or upload course JSON first.');
+
+      try {
+        const parsed = JSON.parse(raw);
+        if (!parsed.code || !parsed.title) {
+          throw new Error("Missing 'code' or 'title' in course JSON.");
+        }
+        if (!parsed.weeks || !Array.isArray(parsed.weeks)) {
+          throw new Error("Missing 'weeks' array in course JSON.");
+        }
+        showStatus('courseStatus', 'success', `✅ Valid Course Dossier (${parsed.code}) with ${parsed.weeks.length} weeks. Downloading course.json...`);
+        downloadJSON(parsed, 'course.json');
+      } catch (err) {
+        showStatus('courseStatus', 'error', '❌ Invalid course.json: ' + err.message);
+      }
+    }
+
+    function downloadSolutionsJson() {
+      const raw = document.getElementById('rawSolutionsInput').value.trim();
+      if (!raw) return showStatus('solutionsStatus', 'error', 'Please provide solutions content first.');
+
+      try {
+        const parsed = JSON.parse(raw);
+        if (!parsed.solutions && !parsed.questions) {
+          throw new Error("Missing 'solutions' or 'questions' array.");
+        }
+        showStatus('solutionsStatus', 'success', '✅ Valid Solutions Archive JSON! Downloading solutions.json...');
+        downloadJSON(parsed, 'solutions.json');
+      } catch (err) {
+        showStatus('solutionsStatus', 'error', '❌ Invalid JSON: ' + err.message);
+      }
+    }
+
+    function validateAndDownloadUsersJson() {
+      const raw = document.getElementById('rawUserInput').value.trim();
+      if (!raw) return showStatus('userStatus', 'error', 'Please provide users JSON first.');
+
+      try {
+        const parsed = JSON.parse(raw);
+        showStatus('userStatus', 'success', '✅ Valid JSON! Downloading users.json...');
+        downloadJSON(parsed, 'users.json');
+      } catch (err) {
+        showStatus('userStatus', 'error', '❌ Invalid users JSON: ' + err.message);
+      }
+    }
+  </script>
+</body>
+</html>

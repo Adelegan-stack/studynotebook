@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Hub — Personal Academic Notebook</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <style>
+    .view-section { display: none; }
+    .view-section.active { display: block; }
+    .week-block { margin-bottom: 26px; }
+    .week-header {
+      font-family: 'Special Elite', monospace;
+      font-size: 16px;
+      text-transform: uppercase;
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 6px;
+      margin-bottom: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .week-header span {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      color: var(--ink-soft);
+    }
+    .item-card {
+      border: 1.5px solid var(--ink);
+      background: var(--card);
+      padding: 12px 18px;
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: border-color 0.15s ease;
+    }
+    .item-card:hover {
+      border-color: var(--ink);
+    }
+    .item-card h3 {
+      margin: 0;
+      font-family: 'Source Serif 4', serif;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .item-actions {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .btn-sm {
+      padding: 5px 12px;
+      font-size: 11px;
+      width: auto;
+      margin: 0;
+    }
+    .btn-download {
+      background: var(--paper2);
+      color: var(--ink);
+      border-color: var(--ink);
+    }
+    .btn-download:hover {
+      background: var(--ink);
+      color: var(--card);
+    }
+    #backToCourses {
+      margin-bottom: 18px;
+      display: inline-block;
+      cursor: pointer;
+      color: var(--accent);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+    #backToCourses:hover {
+      text-decoration: underline;
+    }
+    .material-modal {
+      display: none;
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(26,23,20,0.75);
+      z-index: 1000;
+      justify-content: center;
+      align-items: center;
+    }
+    .material-modal.show { display: flex; }
+    .material-content {
+      background: var(--paper);
+      width: 90%;
+      max-width: 820px;
+      max-height: 85vh;
+      overflow-y: auto;
+      padding: 32px;
+      border: 2px solid var(--ink);
+      position: relative;
+      box-shadow: var(--shadow);
+    }
+    .close-modal {
+      position: absolute;
+      top: 15px;
+      right: 20px;
+      font-size: 26px;
+      cursor: pointer;
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: bold;
+      color: var(--ink);
+    }
+    .pq-section {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 2px dashed var(--rule);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="dash-card">
+      <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:12px;">
+        <div>
+          <h1 id="userName" style="margin:0 0 5px 0; font-size:22px;">Loading Notebook...</h1>
+          <p id="userMeta" style="margin:0; color:var(--ink-soft); font-family:'JetBrains Mono', monospace; font-size:12px;"></p>
+        </div>
+        <div style="display:flex; gap:8px;">
+          <button id="offlineBtn" class="btn ghost" style="width:auto; font-size:11px;">Make Available Offline</button>
+          <button id="logoutBtn" class="btn ghost" style="width:auto; font-size:11px;" onclick="logout()">Sign Out</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Courses View -->
+    <div id="view-courses" class="view-section active">
+      <div style="display:flex; justify-content:space-between; align-items:baseline; margin-top:24px; margin-bottom:14px;">
+        <h2 style="font-family:'Special Elite'; margin:0; font-size:20px;">Enrolled Courses</h2>
+        <span style="font-family:'JetBrains Mono'; font-size:12px; color:var(--ink-soft);" id="courseCount"></span>
+      </div>
+      <div id="courseGrid" class="grid"></div>
+    </div>
+
+    <!-- Weeks / Materials View -->
+    <div id="view-weeks" class="view-section">
+      <span id="backToCourses">← Back to Courses</span>
+      <div class="dash-card" style="margin-bottom: 24px;">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:10px;">
+          <div>
+            <h2 id="courseTitle" style="margin:0 0 8px 0;"></h2>
+            <p id="courseDesc" style="margin:0; color:var(--ink-soft); font-size:14px;"></p>
+          </div>
+          <div id="courseSolutionsLink"></div>
+        </div>
+      </div>
+      
+      <div id="weeksContainer"></div>
+      
+      <div id="pastQuestionsContainer" class="pq-section" style="display:none;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+          <h3 style="font-family:'Special Elite'; font-size:18px; margin:0;">📚 Past Questions & Reference Archives</h3>
+          <span style="font-family:'JetBrains Mono'; font-size:11.5px; color:var(--ink-soft);">Exam Prep</span>
+        </div>
+        <div id="pqList"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Markdown Document Reader Modal -->
+  <div id="materialModal" class="material-modal">
+    <div class="material-content">
+      <span class="close-modal" onclick="document.getElementById('materialModal').classList.remove('show')">&times;</span>
+      <div id="materialText" style="line-height:1.7; font-size:15px;"></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="assets/js/dashboard.js"></script>
+</body>
+</html>

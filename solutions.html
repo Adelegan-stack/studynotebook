@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Hub — Past Question Solutions Reader</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <style>
+    .solution-item {
+      background: var(--paper-soft);
+      border: 1.5px solid var(--ink);
+      padding: 18px 22px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+    .solution-item .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1px dashed var(--rule);
+      padding-bottom: 8px;
+      margin-bottom: 12px;
+    }
+    .solution-item .q-badge {
+      font-family: 'Special Elite', monospace;
+      font-size: 15px;
+      color: var(--accent);
+    }
+    .solution-item .q-meta {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: var(--ink-soft);
+    }
+    .solution-item .q-prompt {
+      font-size: 16px;
+      line-height: 1.6;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    .solution-item .sol-box {
+      background: var(--card);
+      border-left: 3px solid var(--accent);
+      padding: 12px 16px;
+      font-size: 14.5px;
+      line-height: 1.6;
+    }
+    .sol-box b {
+      font-family: 'Special Elite', monospace;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      font-size: 12px;
+      color: var(--accent);
+      display: block;
+      margin-bottom: 4px;
+    }
+    .search-bar {
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="cover">
+    <div class="stampbox">SOLUTIONS<br>ARCHIVE</div>
+    <div class="eyebrow" id="pqEyebrow">Past Questions & Solutions</div>
+    <h1 id="pqTitle">Loading Solutions Dossier...</h1>
+    <p class="sub" id="pqSub">Browse verified answers, step-by-step workings, and revision guidelines.</p>
+    <div style="margin-top:14px;">
+      <a id="solBackBtn" href="dashboard.html" class="btn ghost" style="padding:5px 12px; font-size:11px;">← Back to Course</a>
+      <button class="btn ghost" onclick="window.print()" style="padding:5px 12px; font-size:11px; margin-left:8px;">Print / Save as PDF</button>
+    </div>
+  </div>
+
+  <div class="dash-card">
+    <div class="search-bar">
+      <input type="text" id="filterInput" placeholder="Filter questions by keywords, year, or topic..." oninput="filterSolutions()">
+    </div>
+    <div id="solutionsList">
+      <p style="font-family:'JetBrains Mono'; font-size:13px; color:var(--ink-soft);">Loading solutions...</p>
+    </div>
+  </div>
+
+  <footer class="foot">Study Hub · Dedicated Solutions Archive</footer>
+</div>
+
+<script>
+let allItems = [];
+
+document.addEventListener('DOMContentLoaded', async () => {
+  const params = new URLSearchParams(window.location.search);
+  const course = params.get('course') || 'GST111';
+  const file = params.get('file') || 'solutions.json';
+
+  document.getElementById('pqEyebrow').textContent = `${course} · REVISION DOSSIER`;
+  const backBtn = document.getElementById('solBackBtn');
+  if (backBtn) backBtn.href = `dashboard.html?course=${course}`;
+
+  // Fetch solution data
+  const urls = [
+    `data/courses/${course}/${file}`,
+    `data/courses/${course}/solutions.json`,
+    `data/courses/${course}/quiz1.json` // fallback
+  ];
+
+  let data = null;
+  for (const u of urls) {
+    try {
+      const res = await fetch(u);
+      if (res.ok) {
+        data = await res.json();
+        break;
+      }
+    } catch (e) {}
+  }
+
+  if (!data) {
+    document.getElementById('pqTitle').textContent = 'Solutions Not Found';
+    document.getElementById('solutionsList').innerHTML = `<p>No solutions file registered for ${course}. You can add one in <code>data/courses/${course}/solutions.json</code>.</p>`;
+    return;
+  }
+
+  const meta = data.meta || {};
+  document.getElementById('pqTitle').textContent = meta.title || `${course} Solved Past Questions`;
+  document.getElementById('pqSub').textContent = meta.description || 'Full solutions and model explanations for physical exams and tutorial sheets.';
+
+  // Support both raw solutions format and converted quiz format
+  allItems = data.solutions || data.questions || [];
+  renderSolutions(allItems);
+});
+
+function renderSolutions(items) {
+  const container = document.getElementById('solutionsList');
+  if (!items || items.length === 0) {
+    container.innerHTML = '<p>No questions found matching your filter.</p>';
+    return;
+  }
+
+  container.innerHTML = items.map((item, idx) => {
+    const qNum = item.number || item.qnum || (idx + 1);
+    const qText = item.question || item.q || '';
+    const section = item.section || item.year || item.note || 'General';
+    
+    // Determine answer & explanation text
+    let answerText = '';
+    if (item.answer) answerText = item.answer;
+    else if (item.correct !== undefined && item.options) answerText = `${String.fromCharCode(65 + item.correct)}: ${item.options[item.correct]}`;
+    else if (item.accepted) answerText = item.accepted.join(' / ');
+    else if (item.solution) answerText = item.solution;
+
+    const explain = item.explanation || item.explain || item.working || '';
+
+    return `
+      <div class="solution-item">
+        <div class="q-header">
+          <span class="q-badge">Question ${qNum}</span>
+          <span class="q-meta">${section}</span>
+        </div>
+        <div class="q-prompt">${qText}</div>
+        <div class="sol-box">
+          <b>Verified Solution</b>
+          <div>${answerText}</div>
+          ${explain ? `<div style="margin-top:8px; font-style:italic; color:var(--ink-soft);">${explain}</div>` : ''}
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+
+function filterSolutions() {
+  const query = document.getElementById('filterInput').value.toLowerCase().trim();
+  if (!query) {
+    renderSolutions(allItems);
+    return;
+  }
+  const filtered = allItems.filter(item => {
+    const text = (item.question || item.q || '') + ' ' + (item.answer || '') + ' ' + (item.section || '') + ' ' + (item.explanation || item.explain || '');
+    return text.toLowerCase().includes(query);
+  });
+  renderSolutions(filtered);
+}
+</script>
+</body>
+</html>

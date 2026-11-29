@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+.vscode/
+node_modules/
+
+# Heavy source materials archive — keep locally, do not commit
+data/100LVL_ALPHA/
+data/200L_ALPHA_2025/
+data/200L_ALPHA_2026/

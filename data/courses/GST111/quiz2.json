@@ -1,0 +1,21 @@
+﻿{
+  "meta": { "title": "Grammar & Syntax", "description": "Test your knowledge of English grammar rules." },
+  "questions": [
+    {
+      "note": "Grammar",
+      "type": "mcq",
+      "q": "What does SVO stand for in sentence structure?",
+      "options": ["Subject-Verb-Object", "Sentence-Verb-Order", "Subject-Vowel-Object", "Standard-Verb-Object"],
+      "correct": 0,
+      "explain": "Standard English typically follows Subject-Verb-Object order."
+    },
+    {
+      "note": "Grammar",
+      "type": "fill",
+      "q": "Fill in the missing word: A ___ is a word that describes a noun.",
+      "accepted": ["adjective"],
+      "display": "adjective",
+      "explain": "Adjectives modify or describe nouns."
+    }
+  ]
+}

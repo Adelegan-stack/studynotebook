@@ -1,0 +1,68 @@
+﻿{
+  "code": "GST111",
+  "title": "Communication in English",
+  "description": "Mastering effective academic writing, listening, speech, and grammatical syntax.",
+  "weeks": [
+    {
+      "week": 1,
+      "title": "Orientation & Course Compact",
+      "materials": [
+        { "title": "GST 111 Course Compact", "file": "data/courses/GST111/materials/GST 111 COURSE COMPACT.docx", "type": "docx" },
+        { "title": "Orientation: Success in Covenant University", "file": "data/courses/GST111/materials/GST 111 Orientation Lecture.docx", "type": "docx" }
+      ],
+      "cheatsheets": [
+        { "title": "Grammar & Concord High-Yield Cheatsheet", "file": "data/courses/GST111/cheatsheet1.md", "type": "md" }
+      ],
+      "quizzes": [
+        { "title": "Communication Basics Quiz", "quiz": "quiz1" }
+      ]
+    },
+    {
+      "week": 2,
+      "title": "Classes of Words & Sentence Structures",
+      "materials": [
+        { "title": "Classes of Words Lecture Slides", "file": "data/courses/GST111/materials/gst 111 CLASSES OF WORDS.pptx", "type": "pptx" },
+        { "title": "Sentence Construction & Rules", "file": "data/courses/GST111/materials/GST-111 Sentence.pptx", "type": "pptx" },
+        { "title": "GST Rules & Syntactic Guidelines", "file": "data/courses/GST111/materials/GST rules.docx", "type": "docx" }
+      ],
+      "cheatsheets": [],
+      "quizzes": [
+        { "title": "Grammar & Syntax Basics Quiz", "quiz": "quiz2" }
+      ]
+    },
+    {
+      "week": 3,
+      "title": "Listening Skills & Comprehension",
+      "materials": [
+        { "title": "GST Listening Notes", "file": "data/courses/GST111/materials/GST LISTENING.docx", "type": "docx" }
+      ],
+      "cheatsheets": [],
+      "quizzes": []
+    }
+  ],
+  "pastQuestions": [
+    {
+      "title": "GST 111 Past Questions Collection",
+      "file": "data/courses/GST111/materials/GST111 past que.pdf",
+      "type": "pdf",
+      "solutionFile": "solutions.json"
+    },
+    {
+      "title": "GST 111 Prose Practice Questions",
+      "file": "data/courses/GST111/materials/GST111 practice questions Prose.docx",
+      "type": "docx"
+    },
+    {
+      "title": "2021-2022 Mid-Semester Past Questions",
+      "file": "data/courses/GST111/materials/GST111 MID-SEMESTER EXAM 2021-2022.pdf",
+      "type": "pdf",
+      "solutionFile": "solutions.json"
+    },
+    {
+      "title": "2019-2020 Mid-Semester Past Questions",
+      "file": "data/courses/GST111/materials/GST111 2019-2020 mid-semester.pdf",
+      "type": "pdf",
+      "solutionFile": "solutions.json"
+    }
+  ]
+}

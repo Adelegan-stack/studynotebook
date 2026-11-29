@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "title": "GST 111 Solved Past Questions & Model Answers",
+    "description": "Step-by-step verified answers for past mid-semester and revision assessments."
+  },
+  "solutions": [
+    {
+      "number": 1,
+      "section": "2021-2022 Mid-Semester",
+      "question": "Differentiate clearly between verbal and non-verbal communication, giving two academic examples of each.",
+      "answer": "Verbal communication relies on spoken or written linguistic symbols (e.g., lecture presentations, written essays), whereas non-verbal communication conveys meaning without words through body language, kinesics, tone, facial expressions, and spatial proximity (e.g., eye contact during a defence, hand gestures).",
+      "working": "Marks awarded for accurate definitions and clear scholarly examples."
+    },
+    {
+      "number": 2,
+      "section": "2021-2022 Mid-Semester",
+      "question": "Identify the syntactic error in: 'Neither the lecturer nor the students was present in the auditorium.'",
+      "answer": "The verb 'was' should be replaced by 'were'.",
+      "working": "According to the principle of proximity in subject-verb concord, when subjects are joined by 'neither... nor', the verb must agree in number with the closer subject ('the students' -> plural -> 'were')."
+    },
+    {
+      "number": 3,
+      "section": "2019-2020 Mid-Semester",
+      "question": "What is the primary barrier to effective listening in an academic lecture hall?",
+      "answer": "Psychological noise / internal distractions (preoccupation, fatigue, bias) and external acoustic environmental interference.",
+      "working": "Listening is active mental decoding, distinct from passive hearing."
+    }
+  ]
+}
