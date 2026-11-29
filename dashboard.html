@@ -145,6 +145,16 @@
           <button id="logoutBtn" class="btn ghost" style="width:auto; font-size:11px;" onclick="logout()">Sign Out</button>
         </div>
       </div>
+
+      <!-- Navigation Tabs -->
+      <div class="dash-tabs">
+        <button id="tabCourses" class="nav-tab active" onclick="switchDashboardTab('courses')">
+          📚 Enrolled Courses
+        </button>
+        <button id="tabPerformance" class="nav-tab" onclick="switchDashboardTab('performance')">
+          📊 Performance Tracking <span id="perfBadge" class="tab-badge">0</span>
+        </button>
+      </div>
     </div>
 
     <!-- Courses View -->
@@ -177,6 +187,71 @@
           <span style="font-family:'JetBrains Mono'; font-size:11.5px; color:var(--ink-soft);">Exam Prep</span>
         </div>
         <div id="pqList"></div>
+      </div>
+    </div>
+
+    <!-- Performance Tracking View -->
+    <div id="view-performance" class="view-section">
+      <div style="display:flex; justify-content:space-between; align-items:baseline; margin-top:24px; margin-bottom:14px; flex-wrap:wrap; gap:10px;">
+        <div>
+          <h2 style="font-family:'Special Elite'; margin:0; font-size:20px;">Academic Performance Tracking</h2>
+          <p style="margin:4px 0 0; color:var(--ink-soft); font-size:13.5px;">Your cumulative test records, subject mastery, and timed examination history.</p>
+        </div>
+        <div style="display:flex; gap:8px;">
+          <button class="btn ghost btn-sm" onclick="clearPerformanceHistory()">Reset History</button>
+        </div>
+      </div>
+
+      <!-- Stat summary cards -->
+      <div class="perf-stats-grid">
+        <div class="perf-stat-card">
+          <div class="perf-stat-num" id="statAvgScore">--%</div>
+          <div class="perf-stat-label">Average Score</div>
+          <div class="perf-stat-sub" id="statGrade">No attempts yet</div>
+        </div>
+        <div class="perf-stat-card">
+          <div class="perf-stat-num" id="statTotalTests">0</div>
+          <div class="perf-stat-label">Assessments Taken</div>
+          <div class="perf-stat-sub" id="statTestBreakdown">0 Exam · 0 Practice</div>
+        </div>
+        <div class="perf-stat-card">
+          <div class="perf-stat-num" id="statBestScore">--%</div>
+          <div class="perf-stat-label">Highest Score</div>
+          <div class="perf-stat-sub" id="statBestCourse">--</div>
+        </div>
+        <div class="perf-stat-card">
+          <div class="perf-stat-num" id="statTotalTime">0m</div>
+          <div class="perf-stat-label">Total Time Invested</div>
+          <div class="perf-stat-sub" id="statPassRate">Pass Rate: --%</div>
+        </div>
+      </div>
+
+      <!-- Course Mastery Breakdown -->
+      <div class="dash-card" style="margin-top:22px; padding:22px;">
+        <h3 style="font-size:16px; margin:0 0 14px 0; font-family:'Special Elite';">Course Subject Mastery</h3>
+        <div id="courseMasteryList" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:14px;"></div>
+      </div>
+
+      <!-- Historical Assessment Log -->
+      <div class="dash-card" style="margin-top:22px; padding:22px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:18px;">
+          <div>
+            <h3 style="font-size:16px; margin:0; font-family:'Special Elite';">Assessment Attempt Dossier</h3>
+            <span style="font-family:'JetBrains Mono'; font-size:11px; color:var(--ink-soft);" id="perfLogCount">0 Records Logged</span>
+          </div>
+          <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+            <select id="perfFilterCourse" onchange="filterPerformanceLog()" style="margin:0; width:auto; padding:5px 10px; font-size:12px;">
+              <option value="ALL">All Courses</option>
+            </select>
+            <select id="perfFilterMode" onchange="filterPerformanceLog()" style="margin:0; width:auto; padding:5px 10px; font-size:12px;">
+              <option value="ALL">All Modes</option>
+              <option value="exam">Timed Exam</option>
+              <option value="practice">Practice Mode</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="perfLogContainer"></div>
       </div>
     </div>
   </div>

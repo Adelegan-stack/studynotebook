@@ -23,6 +23,7 @@ let startTime = Date.now();
 let timerInterval = null;
 let timeRemaining = null; // seconds
 let chosenDurationMinutes = 15; // default selectable duration
+let examStarted = false; // whether the timed session has commenced
 
 document.addEventListener('DOMContentLoaded', async () => {
   const params = new URLSearchParams(window.location.search);
@@ -31,6 +32,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   const modeParam = params.get('mode');
   if (modeParam === 'practice') {
     currentMode = 'practice';
+    examStarted = true;
   }
 
   const durationParam = parseInt(params.get('time'));
@@ -53,6 +55,8 @@ function updateModePills() {
   const pracLegend = document.getElementById('practiceLegend');
   const timerContainer = document.getElementById('timerContainer');
   const durationSelector = document.getElementById('examDurationSelector');
+  const briefingView = document.getElementById('examBriefingView');
+  const quizView = document.getElementById('quizView');
 
   if (currentMode === 'exam') {
     examPill.classList.add('active');
@@ -64,6 +68,14 @@ function updateModePills() {
     if (pracLegend) pracLegend.style.display = 'none';
     if (durationSelector) durationSelector.style.display = 'inline-flex';
     if (timerContainer) timerContainer.style.display = 'inline-flex';
+
+    if (!examStarted) {
+      if (briefingView) briefingView.style.display = 'block';
+      if (quizView) quizView.style.display = 'none';
+    } else {
+      if (briefingView) briefingView.style.display = 'none';
+      if (quizView) quizView.style.display = 'block';
+    }
   } else {
     pracPill.classList.add('active');
     examPill.classList.remove('active');
@@ -75,18 +87,92 @@ function updateModePills() {
     if (durationSelector) durationSelector.style.display = 'none';
     if (timerContainer) timerContainer.style.display = 'none';
     if (timerInterval) clearInterval(timerInterval);
+
+    if (briefingView) briefingView.style.display = 'none';
+    if (quizView) quizView.style.display = 'block';
   }
 }
 
+function updateBriefingUI() {
+  const briefCourseTag = document.getElementById('briefCourseTag');
+  const briefTitle = document.getElementById('briefTitle');
+  const briefSub = document.getElementById('briefSub');
+  const briefQuestionCount = document.getElementById('briefQuestionCount');
+  const briefExitBtn = document.getElementById('briefExitBtn');
+  const briefSelectedDisplay = document.getElementById('briefSelectedDisplay');
+  const briefCustomMinutes = document.getElementById('briefCustomMinutes');
+
+  if (briefCourseTag) briefCourseTag.textContent = `${courseCode} · EXAMINATION`;
+  if (briefTitle && quizData && quizData.meta) briefTitle.textContent = quizData.meta.title || `${courseCode} Assessment`;
+  if (briefSub && quizData && quizData.meta) briefSub.textContent = quizData.meta.description || 'Review the examination specifications below before starting.';
+  if (briefQuestionCount) briefQuestionCount.textContent = `${questions.length} Questions`;
+  if (briefExitBtn) briefExitBtn.href = `dashboard.html?course=${courseCode}`;
+
+  if (briefSelectedDisplay) briefSelectedDisplay.textContent = `Allocated Time: ${chosenDurationMinutes} Minutes`;
+  if (briefCustomMinutes) briefCustomMinutes.value = chosenDurationMinutes;
+
+  // Update preset buttons active state
+  const presetBtns = document.querySelectorAll('#briefPresetGroup .time-preset-btn');
+  presetBtns.forEach(btn => {
+    const mins = parseInt(btn.getAttribute('data-time'));
+    if (mins === chosenDurationMinutes) {
+      btn.classList.add('active');
+    } else {
+      btn.classList.remove('active');
+    }
+  });
+
+  // Display initial time formatted in the cover timer badge (paused)
+  const timerText = document.getElementById('timerText');
+  if (timerText && !examStarted) {
+    const mins = chosenDurationMinutes.toString().padStart(2, '0');
+    timerText.textContent = `${mins}:00`;
+  }
+}
+
+window.selectTimePreset = (minutes) => {
+  chosenDurationMinutes = parseInt(minutes) || 15;
+  const selectEl = document.getElementById('examDurationSelect');
+  if (selectEl) selectEl.value = chosenDurationMinutes;
+  updateBriefingUI();
+};
+
+window.onCustomTimeInput = (val) => {
+  const mins = parseInt(val);
+  if (!isNaN(mins) && mins >= 1 && mins <= 240) {
+    chosenDurationMinutes = mins;
+    const selectEl = document.getElementById('examDurationSelect');
+    if (selectEl) selectEl.value = chosenDurationMinutes;
+    updateBriefingUI();
+  }
+};
+
+window.beginExam = () => {
+  examStarted = true;
+  const briefingView = document.getElementById('examBriefingView');
+  const quizView = document.getElementById('quizView');
+  if (briefingView) briefingView.style.display = 'none';
+  if (quizView) quizView.style.display = 'block';
+
+  startTime = Date.now();
+  startTimer(chosenDurationMinutes * 60);
+
+  renderQuestion(0);
+  renderBottomNav();
+  updateProgressBar();
+  window.scrollTo(0, 0);
+};
+
 window.changeExamDuration = (minutes) => {
   chosenDurationMinutes = parseInt(minutes) || 15;
-  if (currentMode === 'exam') {
+  updateBriefingUI();
+  if (currentMode === 'exam' && examStarted) {
     startTimer(chosenDurationMinutes * 60);
   }
 };
 
 window.switchMode = (mode) => {
-  if (currentMode === mode) return;
+  if (currentMode === mode && ((mode === 'exam' && examStarted) || mode === 'practice')) return;
   if (Object.keys(userAnswers).length > 0) {
     if (!confirm('Switching modes will reset your current answers for this session. Continue?')) {
       return;
@@ -97,16 +183,20 @@ window.switchMode = (mode) => {
   flaggedQuestions.clear();
   checkedQuestions.clear();
   currentIndex = 0;
-  startTime = Date.now();
-  updateModePills();
+  if (timerInterval) clearInterval(timerInterval);
+
   if (currentMode === 'exam') {
-    startTimer(chosenDurationMinutes * 60);
+    examStarted = false;
+    updateModePills();
+    updateBriefingUI();
   } else {
-    if (timerInterval) clearInterval(timerInterval);
+    examStarted = true;
+    startTime = Date.now();
+    updateModePills();
+    renderQuestion(currentIndex);
+    renderBottomNav();
+    updateProgressBar();
   }
-  renderQuestion(currentIndex);
-  renderBottomNav();
-  updateProgressBar();
 };
 
 async function loadQuiz(course, qId) {
@@ -149,19 +239,32 @@ async function loadQuiz(course, qId) {
   const resBtn = document.getElementById('resultsBackBtn');
   if (resBtn) resBtn.href = `dashboard.html?course=${course}`;
 
-  if (meta.timeMinutes && !chosenDurationMinutes) {
+  const params = new URLSearchParams(window.location.search);
+  const durationParam = parseInt(params.get('time'));
+
+  // Preset time initial value: from quiz meta or default 15
+  if (meta.timeMinutes && !durationParam) {
     chosenDurationMinutes = meta.timeMinutes;
-    const selectEl = document.getElementById('examDurationSelect');
-    if (selectEl) selectEl.value = meta.timeMinutes;
   }
+  const selectEl = document.getElementById('examDurationSelect');
+  if (selectEl) selectEl.value = chosenDurationMinutes;
+
+  updateBriefingUI();
 
   if (currentMode === 'exam') {
-    startTimer(chosenDurationMinutes * 60);
+    examStarted = false;
+    document.getElementById('examBriefingView').style.display = 'block';
+    document.getElementById('quizView').style.display = 'none';
+    const timerContainer = document.getElementById('timerContainer');
+    if (timerContainer) timerContainer.style.display = 'inline-flex';
+  } else {
+    examStarted = true;
+    document.getElementById('examBriefingView').style.display = 'none';
+    document.getElementById('quizView').style.display = 'block';
+    renderQuestion(0);
+    renderBottomNav();
+    updateProgressBar();
   }
-
-  renderQuestion(0);
-  renderBottomNav();
-  updateProgressBar();
 }
 
 function startTimer(totalSeconds) {
@@ -699,6 +802,10 @@ function endQuiz() {
     breakdownList.appendChild(row);
   }
 
+  // Save performance record to Performance Tracking
+  const elapsedSeconds = Math.max(1, Math.round((Date.now() - startTime) / 1000));
+  savePerformanceRecord(correctCount, scorableTotal, pct, elapsedSeconds, noteBreakdown);
+
   // Build Full Review Notebook
   buildReviewList();
 
@@ -706,6 +813,71 @@ function endQuiz() {
   document.getElementById('quizView').style.display = 'none';
   document.getElementById('resultsView').style.display = 'block';
   window.scrollTo(0, 0);
+}
+
+function savePerformanceRecord(correctCount, scorableTotal, pct, elapsedSeconds, noteBreakdown) {
+  try {
+    const userJson = localStorage.getItem('quizUser');
+    const currentUser = userJson ? JSON.parse(userJson) : null;
+    const userId = currentUser ? currentUser.id : 'guest';
+    const userName = currentUser ? currentUser.name : 'Student';
+
+    const record = {
+      id: 'perf_' + Date.now() + '_' + Math.random().toString(36).substr(2, 6),
+      userId: userId,
+      userName: userName,
+      courseCode: courseCode,
+      quizId: quizId,
+      quizTitle: (quizData && quizData.meta && quizData.meta.title) ? quizData.meta.title : `${courseCode} Assessment`,
+      mode: currentMode,
+      score: correctCount,
+      total: scorableTotal,
+      percentage: pct,
+      timeSpentSeconds: elapsedSeconds,
+      timeSpentMinutes: Math.max(1, Math.round(elapsedSeconds / 60)),
+      durationLimitMinutes: (currentMode === 'exam' ? chosenDurationMinutes : null),
+      timestamp: Date.now(),
+      dateFormatted: new Date().toLocaleDateString(undefined, { 
+        month: 'short', day: 'numeric', year: 'numeric', 
+        hour: '2-digit', minute: '2-digit' 
+      }),
+      noteBreakdown: noteBreakdown,
+      flaggedCount: flaggedQuestions.size,
+      passed: pct >= 50
+    };
+
+    const existing = JSON.parse(localStorage.getItem('quizPerformances') || '[]');
+    
+    // Find previous attempts for this user and this quiz
+    const previousAttempts = existing.filter(r => r.userId === userId && r.quizId === quizId && r.courseCode === courseCode);
+    const prevBest = previousAttempts.length > 0
+      ? previousAttempts.reduce((max, r) => Math.max(max, r.percentage || 0), 0)
+      : -1;
+
+    existing.unshift(record);
+    if (existing.length > 200) existing.length = 200;
+    localStorage.setItem('quizPerformances', JSON.stringify(existing));
+
+    // Update feedback compare text on results card
+    const compareEl = document.getElementById('perfHistoryCompare');
+    if (compareEl) {
+      if (previousAttempts.length === 0) {
+        compareEl.innerHTML = `First recorded evaluation for <strong>${record.quizTitle}</strong> (${record.mode === 'exam' ? 'Timed Exam' : 'Practice Mode'}). Performance tracking dossier updated!`;
+      } else {
+        const lastScore = previousAttempts[0].percentage;
+        if (pct > prevBest) {
+          compareEl.innerHTML = `🌟 <strong>New Personal Best!</strong> You scored ${pct}%, surpassing your prior record of ${prevBest}%. (Attempt #${previousAttempts.length + 1})`;
+        } else {
+          compareEl.innerHTML = `Prior attempt: ${lastScore}% · All-time best: ${Math.max(prevBest, pct)}% (Attempt #${previousAttempts.length + 1})`;
+        }
+      }
+    }
+
+    return record;
+  } catch (err) {
+    console.error('Failed to save performance record:', err);
+    return null;
+  }
 }
 
 function buildReviewList() {
@@ -759,11 +931,23 @@ window.retakeQuiz = () => {
   flaggedQuestions.clear();
   checkedQuestions.clear();
   currentIndex = 0;
-  startTime = Date.now();
+  if (timerInterval) clearInterval(timerInterval);
+
   document.getElementById('resultsView').style.display = 'none';
-  document.getElementById('quizView').style.display = 'block';
-  renderQuestion(0);
-  renderBottomNav();
-  updateProgressBar();
+
+  if (currentMode === 'exam') {
+    examStarted = false;
+    updateBriefingUI();
+    document.getElementById('examBriefingView').style.display = 'block';
+    document.getElementById('quizView').style.display = 'none';
+  } else {
+    examStarted = true;
+    startTime = Date.now();
+    document.getElementById('examBriefingView').style.display = 'none';
+    document.getElementById('quizView').style.display = 'block';
+    renderQuestion(0);
+    renderBottomNav();
+    updateProgressBar();
+  }
   window.scrollTo(0, 0);
 };

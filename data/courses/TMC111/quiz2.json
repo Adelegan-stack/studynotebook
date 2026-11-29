@@ -1,0 +1,766 @@
+{
+  "meta": {
+    "title": "Total Man Concept & Life-Matics Comprehensive Assessment",
+    "description": "In-depth evaluation covering Covenant University origin, 3-fold mandate, 5 shifts, Life-Matics, 7 core values, triune nature, and total excellence equation by Dr. Azubuike Ezenwoke.",
+    "timeMinutes": 30
+  },
+  "questions": [
+    {
+      "note": "Context of Origin",
+      "type": "mcq",
+      "q": "According to the orientation lecture, what was the primary reason Covenant University was founded?",
+      "options": [
+        "To establish commercial dominance in real estate",
+        "To protect the destiny of young people",
+        "To compete solely for national athletic trophies",
+        "To replicate standard public university curricula"
+      ],
+      "correct": 1,
+      "explain": "The slides state explicitly: 'Why Covenant University Exists: Founded to protect the destiny of young people.'"
+    },
+    {
+      "note": "Context of Origin",
+      "type": "mcq",
+      "q": "Which specific crisis in the Nigerian public university sector prompted the establishment of Covenant University?",
+      "options": [
+        "Excessive focus on sports over academics",
+        "8-year degree delays resulting from incessant industrial strikes",
+        "High cost of computer textbooks",
+        "Lack of foreign language departments"
+      ],
+      "correct": 1,
+      "explain": "The national context featured '8-year degree delay due to strikes' where students spent nearly a decade for a 4-year degree."
+    },
+    {
+      "note": "Context of Origin",
+      "type": "mcq",
+      "q": "What international moral challenge was observed among young students sent abroad by their parents?",
+      "options": [
+        "Over-specialization in theoretical mathematics",
+        "Drug-related moral collapse and identity disintegration",
+        "Refusal to learn native dialects",
+        "Excessive accumulation of foreign academic degrees"
+      ],
+      "correct": 1,
+      "explain": "The slide identifies 'Drug-related moral collapse among students abroad' as a catalyst for establishing CU."
+    },
+    {
+      "note": "Context of Origin",
+      "type": "fill",
+      "q": "The burning question that catalyzed Covenant University was: 'How do we safeguard the next ___?'",
+      "accepted": [
+        "Generation",
+        "generation"
+      ],
+      "display": "Generation",
+      "explain": "The founding question was: 'How do we safeguard the next generation?'"
+    },
+    {
+      "note": "Revolutionary Foundation",
+      "type": "mcq",
+      "q": "Complete the statement by Chancellor Dr. David Oyedepo: 'If we have nothing new to add, we have...'",
+      "options": [
+        "...to reduce our tuition fees.'",
+        "...no business being involved.'",
+        "...to seek government subsidies.'",
+        "...to copy existing institutions.'"
+      ],
+      "correct": 1,
+      "explain": "Dr. David Oyedepo famously stated: 'If we have nothing new to add, we have no business being involved.'"
+    },
+    {
+      "note": "Revolutionary Foundation",
+      "type": "mcq",
+      "q": "How many world-class universities were studied globally to extract best practices before Covenant University was launched?",
+      "options": [
+        "3 universities",
+        "7 universities",
+        "9 world-class universities",
+        "12 universities"
+      ],
+      "correct": 2,
+      "explain": "The founding team 'Studied 9 world-class universities globally to extract best practices.'"
+    },
+    {
+      "note": "Vision & Mandate",
+      "type": "mcq",
+      "q": "What is the official Vision Statement of Covenant University?",
+      "options": [
+        "To be a technical college training mechanical apprentices across West Africa",
+        "To be a leading World-class University committed to Raising A New Generation Of Leaders",
+        "To provide affordable certificates with minimal examination requirements",
+        "To become the largest residential campus by landmass in the Commonwealth"
+      ],
+      "correct": 1,
+      "explain": "Vision: 'To be a leading World-class University committed to Raising A New Generation Of Leaders.'"
+    },
+    {
+      "note": "Vision & Mandate",
+      "type": "mcq",
+      "q": "Which of the following is NOT part of the 3-Fold Mandate of Covenant University?",
+      "options": [
+        "Restoration of human dignity",
+        "Raising a new generation of leaders",
+        "Transformation of society",
+        "Preservation of colonial administrative bureaucracy"
+      ],
+      "correct": 3,
+      "explain": "The 3-fold mandate consists of: Restoration of human dignity, Raising a new generation of leaders, and Transformation of society."
+    },
+    {
+      "note": "Vision & Mandate",
+      "type": "mcq",
+      "q": "Under the Mandate of 'Restoration of human dignity', what three internal dimensions does the university seek to restore?",
+      "options": [
+        "Power, Wealth, and Fame",
+        "Value, Self-awareness, and Self-esteem",
+        "Form, Figures, and Mathematics",
+        "Degrees, Titles, and Accolades"
+      ],
+      "correct": 1,
+      "explain": "Slide 5 states: 'Restoration of human dignity – restore Value, Self-awareness, and Self-esteem.'"
+    },
+    {
+      "note": "Vision & Mandate",
+      "type": "fill",
+      "q": "Under the second mandate, the new generation of leaders must be solution-driven with Character and ___.",
+      "accepted": [
+        "Capacity",
+        "capacity"
+      ],
+      "display": "Capacity",
+      "explain": "The mandate specifies raising leaders who are 'Solution-driven with Character and Capacity.'"
+    },
+    {
+      "note": "Vision & Mandate",
+      "type": "mcq",
+      "q": "The societal transformation mandate envisions impact progressing in which sequence?",
+      "options": [
+        "From Global down to Individual",
+        "From Individual to Community to Global impact",
+        "From Government decree to Student compliance",
+        "From Corporate sponsors to Academic departments"
+      ],
+      "correct": 1,
+      "explain": "Transformation begins with the Individual, scales to the Community, and culminates in Global impact."
+    },
+    {
+      "note": "Departure from the Ordinary",
+      "type": "dnd",
+      "q": "Match each traditional paradigm with its corresponding Covenant University departure:",
+      "pairs": [
+        {
+          "left": "From Form",
+          "right": "To Skill"
+        },
+        {
+          "left": "From Knowledge",
+          "right": "To Empowerment"
+        },
+        {
+          "left": "From Figures",
+          "right": "To Future-building"
+        },
+        {
+          "left": "From Legalism",
+          "right": "To Realism"
+        }
+      ],
+      "explain": "Covenant departures: From Form to Skill, From Knowledge to Empowerment, From Figures to Future-building, From Legalism to Realism, and From Mathematics to Life-Matics."
+    },
+    {
+      "note": "Departure from the Ordinary",
+      "type": "mcq",
+      "q": "The shift 'From Mathematics to LIFE-MATICS' represents:",
+      "options": [
+        "Cancelling all quantitative engineering and accounting courses",
+        "Moving from abstract calculation on paper to the science of living, leading, and maximizing life",
+        "Replacing scientific calculators with spiritual texts during math exams",
+        "Requiring students to major only in human psychology"
+      ],
+      "correct": 1,
+      "explain": "Life-Matics is the science of living successfully—identifying life's constants and variables to master life."
+    },
+    {
+      "note": "Life-Matics",
+      "type": "mcq",
+      "q": "How does the lecture define the concept of 'Life-Matics'?",
+      "options": [
+        "A proprietary software used for grading student exams",
+        "The science of living successfully: learning to live, lead, and maximize life",
+        "An advanced branch of calculus taught exclusively to mathematics majors",
+        "A system of campus disciplinary regulations"
+      ],
+      "correct": 1,
+      "explain": "Life-Matics is 'The science of living successfully: learning to live, lead, and maximize life.'"
+    },
+    {
+      "note": "Life-Matics",
+      "type": "fill",
+      "q": "In the science of Life-Matics, students learn to identify life Constants and ___ and apply principles that govern success.",
+      "accepted": [
+        "Variables",
+        "variables"
+      ],
+      "display": "Variables",
+      "explain": "Life-Matics teaches students to 'Identify life Constants and Variables and apply principles that govern success.'"
+    },
+    {
+      "note": "Life-Matics",
+      "type": "mcq",
+      "q": "What is the ultimate objective of Life-Matics according to DrAzu?",
+      "options": [
+        "Securing higher letter grades with minimal revision",
+        "Mastering Life, not just passing exams",
+        "Memorizing algebraic identities like a^m / a^n",
+        "Learning political debate tactics"
+      ],
+      "correct": 1,
+      "explain": "Slide 7 emphasizes: 'It’s about Mastering Life, not just passing exams.'"
+    },
+    {
+      "note": "Core Values",
+      "type": "mcq",
+      "q": "How many Core Values define Covenant University's cultural and academic ethos?",
+      "options": [
+        "5 Core Values",
+        "7 Core Values",
+        "10 Core Values",
+        "12 Core Values"
+      ],
+      "correct": 1,
+      "explain": "Covenant University is anchored on exactly Seven (7) Core Values."
+    },
+    {
+      "note": "Core Values",
+      "type": "dnd",
+      "q": "Match each Core Value with its official definition:",
+      "pairs": [
+        {
+          "left": "Spirituality",
+          "right": "Scripture-centered living"
+        },
+        {
+          "left": "Possibility Mentality",
+          "right": "See opportunities in challenges"
+        },
+        {
+          "left": "Capacity Building",
+          "right": "Continuous improvement"
+        },
+        {
+          "left": "Integrity",
+          "right": "Truthfulness and moral soundness"
+        }
+      ],
+      "explain": "Spirituality is scripture-centered; Possibility Mentality sees opportunities in challenges; Capacity Building is continuous improvement; Integrity is moral soundness."
+    },
+    {
+      "note": "Core Values",
+      "type": "dnd",
+      "q": "Match these action Core Values with their corresponding maxims:",
+      "pairs": [
+        {
+          "left": "Responsibility",
+          "right": "Discipline drives greatness"
+        },
+        {
+          "left": "Diligence",
+          "right": "Hard work = High flight"
+        },
+        {
+          "left": "Sacrifice",
+          "right": "No star without a scar"
+        }
+      ],
+      "explain": "Responsibility: Discipline drives greatness; Diligence: Hard work = High flight; Sacrifice: No star without a scar."
+    },
+    {
+      "note": "Core Values",
+      "type": "mcq",
+      "q": "Which Core Value states that 'Hard work = High flight'?",
+      "options": [
+        "Integrity",
+        "Diligence",
+        "Possibility Mentality",
+        "Spirituality"
+      ],
+      "correct": 1,
+      "explain": "Diligence is summarized as 'Hard work = High flight'."
+    },
+    {
+      "note": "Core Values",
+      "type": "fill",
+      "q": "Under the core value of Sacrifice, complete the Chancellor's aphorism: 'No star without a ___.'",
+      "accepted": [
+        "Scar",
+        "scar"
+      ],
+      "display": "Scar",
+      "explain": "The aphorism is: 'No star without a scar.'"
+    },
+    {
+      "note": "Custom-Built Programs",
+      "type": "mcq",
+      "q": "Which custom-built program designed by Dr. David Oyedepo specifically focuses on the holistic development of spirit, soul, and body?",
+      "options": [
+        "EDS (Entrepreneurial Development Studies)",
+        "TMC (Total Man Concept)",
+        "LDS (Leadership Development Studies)",
+        "TTG (Towards a Total Graduate)"
+      ],
+      "correct": 1,
+      "explain": "TMC (Total Man Concept) is defined as 'development of spirit, soul, and body.'"
+    },
+    {
+      "note": "Custom-Built Programs",
+      "type": "dnd",
+      "q": "Match each custom-built program acronym with its full title:",
+      "pairs": [
+        {
+          "left": "TMC",
+          "right": "Total Man Concept"
+        },
+        {
+          "left": "EDS",
+          "right": "Entrepreneurial Development Studies"
+        },
+        {
+          "left": "LDS",
+          "right": "Leadership Development Studies"
+        },
+        {
+          "left": "TTG",
+          "right": "Towards a Total Graduate"
+        }
+      ],
+      "explain": "The 4 custom programs are TMC, EDS, LDS, and TTG."
+    },
+    {
+      "note": "TMC Architecture",
+      "type": "mcq",
+      "q": "What is the foundational definition of the Total Man Concept (TMC)?",
+      "options": [
+        "Training athletes for international competitive weightlifting",
+        "Developing the MAN who will develop his WORLD",
+        "Providing certificates to all matriculated students",
+        "Teaching masculine psychology and history"
+      ],
+      "correct": 1,
+      "explain": "Slide 10 highlights: 'Developing the MAN who will develop his WORLD.'"
+    },
+    {
+      "note": "TMC Architecture",
+      "type": "mcq",
+      "q": "Why is TMC considered central to Covenant University's philosophy?",
+      "options": [
+        "Because personal transformation precedes societal transformation",
+        "Because it reduces university operational overhead costs",
+        "Because external international donors mandated the course",
+        "Because it replaces standard disciplinary boards"
+      ],
+      "correct": 0,
+      "explain": "Slide 10 notes: 'Personal transformation precedes societal transformation.'"
+    },
+    {
+      "note": "Objectives of TMC",
+      "type": "mcq",
+      "q": "How many core objectives are outlined for the Total Man Concept in Lecture One?",
+      "options": [
+        "3 Objectives",
+        "5 Objectives",
+        "7 Objectives",
+        "10 Objectives"
+      ],
+      "correct": 2,
+      "explain": "Slide 11 explicitly lists the '7 Objectives of TMC'."
+    },
+    {
+      "note": "Objectives of TMC",
+      "type": "mcq",
+      "q": "Which of the following is Objective 5 of TMC?",
+      "options": [
+        "Understand Spirit, Soul, and Body",
+        "Solve complex life problems analytically",
+        "Maintain physical fitness and wellness",
+        "Recognize spiritual capacity"
+      ],
+      "correct": 1,
+      "explain": "Objective 5 is 'Solve complex life problems analytically'."
+    },
+    {
+      "note": "Triune Nature of Man",
+      "type": "mcq",
+      "q": "What level of consciousness corresponds to the human SPIRIT?",
+      "options": [
+        "Self-consciousness",
+        "God-consciousness",
+        "World-consciousness",
+        "Sensory-consciousness"
+      ],
+      "correct": 1,
+      "explain": "Spirit = God-consciousness (Intuition, Conscience, Worship)."
+    },
+    {
+      "note": "Triune Nature of Man",
+      "type": "mcq",
+      "q": "Which faculty combination constitutes the human SOUL?",
+      "options": [
+        "Intuition, Conscience, and Worship",
+        "Mind, Will, and Emotions",
+        "Muscles, Bones, and Blood",
+        "Vision, Hearing, and Taste"
+      ],
+      "correct": 1,
+      "explain": "Soul = Self-consciousness, comprising Mind, Will, and Emotions."
+    },
+    {
+      "note": "Triune Nature of Man",
+      "type": "mcq",
+      "q": "The human BODY is responsible for which dimension of consciousness?",
+      "options": [
+        "World-consciousness (Physical Health and Actions)",
+        "God-consciousness (Intuitive communion)",
+        "Subconscious dream processing",
+        "Transcendental meditation"
+      ],
+      "correct": 0,
+      "explain": "Body = World-consciousness (Physical Health and Actions)."
+    },
+    {
+      "note": "Triune Nature of Man",
+      "type": "dnd",
+      "q": "Match each dimension of the tripartite nature of man with its core internal faculties:",
+      "pairs": [
+        {
+          "left": "Spirit",
+          "right": "Intuition, Conscience, Worship"
+        },
+        {
+          "left": "Soul",
+          "right": "Mind, Will, Emotions"
+        },
+        {
+          "left": "Body",
+          "right": "Physical Health, Senses, Actions"
+        }
+      ],
+      "explain": "Spirit operates in God-consciousness, Soul in self-consciousness, and Body in world-consciousness."
+    },
+    {
+      "note": "Science of Life",
+      "type": "mcq",
+      "q": "TMC is described as 'The Science of Life' because it teaches students to:",
+      "options": [
+        "Study chemical molecules and botanical specimens exclusively",
+        "Study yourself, not just subjects",
+        "Ignore professional disciplines in favor of personal introspection",
+        "Focus only on commercial entrepreneurship"
+      ],
+      "correct": 1,
+      "explain": "Slide 13 states: 'TMC teaches you to study yourself, not just subjects.'"
+    },
+    {
+      "note": "Science of Life",
+      "type": "fill",
+      "q": "According to the maxims of TMC, 'Discipline is the soul of ___.'",
+      "accepted": [
+        "Achievement",
+        "achievement"
+      ],
+      "display": "Achievement",
+      "explain": "Slide 13 lists: 'Discipline is the soul of achievement.'"
+    },
+    {
+      "note": "Science of Life",
+      "type": "mcq",
+      "q": "What four sequential focal points drive personal development in TMC?",
+      "options": [
+        "Tuition → Examination → Certification → Employment",
+        "Self-discovery, Self-awareness, Self-development, and Self-management",
+        "Reading → Memorization → Repetition → Forgetting",
+        "Spirituality → Wealth → Authority → Domination"
+      ],
+      "correct": 1,
+      "explain": "The focus of TMC is: Self-discovery, Self-awareness, Self-development, and Self-management."
+    },
+    {
+      "note": "Impact of TMC",
+      "type": "mcq",
+      "q": "What are the '4 C's' that describe a graduate produced by TMC?",
+      "options": [
+        "Casual, Complacent, Clever, and Calculating",
+        "Competent, Character-driven, Confident, and Creative",
+        "Corporate, Commercial, Certified, and Compliant",
+        "Critical, Cynical, Cautious, and Conservative"
+      ],
+      "correct": 1,
+      "explain": "Slide 14 identifies: Competent, Character-driven, Confident, and Creative."
+    },
+    {
+      "note": "Impact of TMC",
+      "type": "dnd",
+      "q": "Match each 'C' of the graduate profile with its accompanying descriptive attributes:",
+      "pairs": [
+        {
+          "left": "Competent",
+          "right": "Skilled & Knowledgeable"
+        },
+        {
+          "left": "Character-driven",
+          "right": "Honest & Reliable"
+        },
+        {
+          "left": "Confident",
+          "right": "Faith-filled & Fearless"
+        },
+        {
+          "left": "Creative",
+          "right": "Innovative & Entrepreneurial"
+        }
+      ],
+      "explain": "Competent (Skilled, Knowledgeable); Character-driven (Honest, Reliable); Confident (Faith-filled, Fearless); Creative (Innovative, Entrepreneurial)."
+    },
+    {
+      "note": "Total Excellence Equation",
+      "type": "mcq",
+      "q": "What is the formula representing the 'Total Excellence Equation'?",
+      "options": [
+        "IQ + EQ = Total Excellence",
+        "Technical Excellence + Character Excellence = Total Excellence",
+        "High GPA + Fast Graduation = Total Excellence",
+        "Spiritual Zeal + Physical Strength = Total Excellence"
+      ],
+      "correct": 1,
+      "explain": "Slide 16 defines: Technical Excellence + Character Excellence = Total Excellence."
+    },
+    {
+      "note": "Total Excellence Equation",
+      "type": "mcq",
+      "q": "Why does the Total Excellence Equation give graduates a comparative advantage in the marketplace?",
+      "options": [
+        "Employers will waive all job interview requirements",
+        "Employers seek the complete package: Skill and Integrity",
+        "Graduates can demand double the standard salary automatically",
+        "Technical competence is completely ignored by corporate recruiters"
+      ],
+      "correct": 1,
+      "explain": "Slide 16 states: 'Employers seek the complete package: Skill and Integrity.'"
+    },
+    {
+      "note": "Living Out TMC",
+      "type": "mcq",
+      "q": "How does a student actively develop the SOUL dimension on a daily basis?",
+      "options": [
+        "Through prayer, scripture study, and fasting",
+        "Through Mind (study), Will (discipline), and Emotions (balance)",
+        "Through physical push-ups, running, and balanced diet",
+        "Through buying designer clothes and accessories"
+      ],
+      "correct": 1,
+      "explain": "Developing the soul requires exercising the Mind through study, the Will through discipline, and the Emotions through balance."
+    },
+    {
+      "note": "Living Out TMC",
+      "type": "mcq",
+      "q": "Which practices steward the physical BODY dimension under TMC?",
+      "options": [
+        "Staying awake for 72 hours continuously to cram for exams",
+        "Exercise, Sports, Rest, and Nutrition",
+        "Relying solely on miracle prayers while consuming junk food",
+        "Ignoring physical exhaustion as a sign of spiritual weakness"
+      ],
+      "correct": 1,
+      "explain": "Slide 17 specifies: 'Body: Exercise, Sports, Rest, and Nutrition.'"
+    },
+    {
+      "note": "Living Out TMC",
+      "type": "mcq",
+      "q": "According to Slide 17, true Academic Excellence combines which four virtues?",
+      "options": [
+        "Speed, Rivalry, Secrecy, and Pride",
+        "Responsibility, Diligence, Integrity, and Spirituality",
+        "Intelligence, Wealth, Social status, and Influence",
+        "Form, Figures, Legalism, and Mathematics"
+      ],
+      "correct": 1,
+      "explain": "'Academic Excellence combines responsibility, diligence, integrity, and spirituality.'"
+    },
+    {
+      "note": "Graduate Identity",
+      "type": "mcq",
+      "q": "Which statement describes the intellectual identity of a TMC graduate in Slide 19?",
+      "options": [
+        "Theoretical researchers who avoid real-world problems",
+        "Mentally Sharp thinkers who generate solutions",
+        "Passive critics who analyze existing flaws without fixing them",
+        "Rote memorizers who excel only in multiple-choice exams"
+      ],
+      "correct": 1,
+      "explain": "A TMC graduate is a 'Mentally Sharp thinker who generates solutions'."
+    },
+    {
+      "note": "Graduate Identity",
+      "type": "fill",
+      "q": "Under graduate identity, TMC produces value-driven change agents who transform ___.",
+      "accepted": [
+        "Society",
+        "society"
+      ],
+      "display": "Society",
+      "explain": "Graduates are 'Value-driven change agents who transform society.'"
+    },
+    {
+      "note": "Applied Scenarios",
+      "type": "mcq",
+      "q": "Emeka is a brilliant software programmer (Technical Excellence) but frequently lies to clients about project deliverables (lacks Character Excellence). What does the Total Excellence Equation predict for his career?",
+      "options": [
+        "He will achieve lasting, enduring corporate leadership",
+        "His lack of character excellence will eventually undermine his technical prowess and destroy his career tenure",
+        "Technical skill completely cancels out the need for integrity in modern tech",
+        "He has already achieved Total Excellence"
+      ],
+      "correct": 1,
+      "explain": "Without Character Excellence, Technical Excellence cannot sustain leadership; employers and clients require both skill and integrity."
+    },
+    {
+      "note": "Applied Scenarios",
+      "type": "mcq",
+      "q": "During exam week, a student spends 18 hours in chapel praying but hasn't opened his engineering textbook. Which TMC principle is being violated?",
+      "options": [
+        "The Triune Nature of Man: spiritual exercises cannot substitute for deliberate development of the soul (mind) and diligence",
+        "Spirituality is completely worthless during examinations",
+        "Only the physical body needs to be exercised before exams",
+        "Life-Matics forbids prayer during academic semesters"
+      ],
+      "correct": 0,
+      "explain": "TMC emphasizes that man is triune; spiritual communion does not substitute for mental study and intellectual discipline."
+    },
+    {
+      "note": "Applied Scenarios",
+      "type": "mcq",
+      "q": "A student encounters a severe failure in a mathematics quiz. Guided by 'Possibility Mentality', what is her response?",
+      "options": [
+        "Conclude that she is genetically incapable of quantitative reasoning",
+        "See the crisis as an opportunity to diagnose knowledge gaps, seek help, build capacity, and master the topic",
+        "Accuse the lecturer of spiritual antagonism",
+        "Abandon university studies immediately"
+      ],
+      "correct": 1,
+      "explain": "Possibility Mentality means seeing 'opportunities in challenges', diagnosing errors, and building capacity to overcome."
+    },
+    {
+      "note": "Science of Life",
+      "type": "fill",
+      "q": "According to the maxims of TMC, 'Brainwork makes things ___.'",
+      "accepted": [
+        "Work",
+        "work"
+      ],
+      "display": "Work",
+      "explain": "The maxim reads: 'Brainwork makes things work.'"
+    },
+    {
+      "note": "Science of Life",
+      "type": "mcq",
+      "q": "What does the maxim 'Quality of sacrifice defines Quality of success' mean in practice?",
+      "options": [
+        "Success is randomly distributed regardless of preparation",
+        "The depth of discipline, sleepless nights, and focused study you invest directly determines the height of your achievements",
+        "Animal sacrifices must be offered prior to final exams",
+        "Sacrifice is only required for students with low IQ"
+      ],
+      "correct": 1,
+      "explain": "Lasting greatness requires paying the price of rigorous mental and personal discipline."
+    },
+    {
+      "note": "Core Values",
+      "type": "dropdown",
+      "q": "The Core Value that emphasizes 'Truthfulness and moral soundness' is ___.",
+      "options": [
+        "Integrity",
+        "Diligence",
+        "Sacrifice",
+        "Responsibility"
+      ],
+      "correct": 0,
+      "explain": "Integrity is defined as 'Truthfulness and moral soundness'."
+    },
+    {
+      "note": "Custom-Built Programs",
+      "type": "mcq",
+      "q": "Which program is specifically designed to transition final-year students into finished corporate executives and marketplace leaders?",
+      "options": [
+        "Towards a Total Graduate (TTG)",
+        "Total Man Concept (TMC)",
+        "Entrepreneurial Development Studies (EDS)",
+        "Leadership Development Studies (LDS)"
+      ],
+      "correct": 0,
+      "explain": "TTG stands for 'Towards a Total Graduate'."
+    },
+    {
+      "note": "Applied Scenarios",
+      "type": "mcq",
+      "q": "An engineering graduate is faced with a corrupt contractor offering a bribe to sign off on substandard concrete. Guided by TMC, what should he do?",
+      "options": [
+        "Take the bribe because everyone in the industry does it",
+        "Refuse the bribe on grounds of Integrity and Responsibility, protecting human life and upholding total excellence",
+        "Ask for a higher bribe to make it worthwhile",
+        "Report sick to avoid making any decision"
+      ],
+      "correct": 1,
+      "explain": "TMC graduates are value-driven change agents who uphold absolute integrity and moral soundness."
+    },
+    {
+      "note": "Triune Nature of Man",
+      "type": "fill",
+      "q": "In the tripartite architecture, the soul consists of Mind, Will, and ___.",
+      "accepted": [
+        "Emotions",
+        "emotions",
+        "Emotion",
+        "emotion"
+      ],
+      "display": "Emotions",
+      "explain": "Soul = Mind, will, emotions."
+    },
+    {
+      "note": "Graduate Identity",
+      "type": "mcq",
+      "q": "Under graduate identity, how are leaders described regarding their interpersonal relationships?",
+      "options": [
+        "Aggressive rulers who intimidate subordinates",
+        "Emotionally Intelligent leaders who build healthy relationships",
+        "Detached intellectuals who avoid human contact",
+        "Strict authoritarians who reject feedback"
+      ],
+      "correct": 1,
+      "explain": "Slide 19 describes graduates as 'Emotionally Intelligent leaders who build healthy relationships'."
+    },
+    {
+      "note": "Revolutionary Foundation",
+      "type": "fill",
+      "q": "Covenant University added new, value-driven dimensions to define its unique educational ___.",
+      "accepted": [
+        "Philosophy",
+        "philosophy"
+      ],
+      "display": "Philosophy",
+      "explain": "The slides state CU added dimensions that define its 'unique philosophy'."
+    },
+    {
+      "note": "Context of Origin",
+      "type": "mcq",
+      "q": "What core belief underpins TMC regarding human capacity?",
+      "options": [
+        "Only students from wealthy backgrounds have capacity to lead",
+        "All humans have equal capacity; development makes the difference",
+        "Human capacity is fixed at birth and cannot be enlarged",
+        "Intellectual capacity is strictly determined by racial heritage"
+      ],
+      "correct": 1,
+      "explain": "Slide 13 states categorically: 'All humans have equal capacity.' Brainwork and development create the distinction."
+    }
+  ]
+}

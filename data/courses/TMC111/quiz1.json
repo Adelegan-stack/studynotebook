@@ -1,24 +1,578 @@
 {
   "meta": {
-    "title": "TMC 111 Foundations",
-    "description": "Assess your understanding of the triune nature of man and possibility mentality."
+    "title": "TMC111 Orientation & Foundational Architecture Assessment",
+    "description": "Comprehensive assessment covering the philosophy, 8 modules, 6 pillars, and 2 pathways of TMC111 by Dr. Azubuike Ezenwoke.",
+    "timeMinutes": 25
   },
   "questions": [
     {
-      "note": "Triune Nature",
+      "note": "Foundational Philosophy",
       "type": "mcq",
-      "q": "According to the Total Man Concept, man is fundamentally a spirit, possesses a soul, and lives in a ___.",
-      "options": ["Community", "Body", "Mind", "Dimension"],
+      "q": "According to Dr. Azubuike Ezenwoke (DrAzu), what is the university described as?",
+      "options": [
+        "A theoretical ivory tower disconnected from worldly affairs",
+        "A real-life-size laboratory where students prepare for life",
+        "A bureaucratic institution for awarding social status",
+        "A competitive arena centered strictly on examination test-taking"
+      ],
       "correct": 1,
-      "explain": "Man is a tripartite being: a spirit, having a soul, residing inside a physical body."
+      "explain": "DrAzu explicitly stated: 'School is a real-life-size laboratory where we prepare for life.'"
     },
     {
-      "note": "Mindset",
+      "note": "Foundational Philosophy",
+      "type": "mcq",
+      "q": "What should be the outcome if a student is sufficiently prepared in the university laboratory?",
+      "options": [
+        "They will never face any economic recessions",
+        "Nothing in the workplace, marketplace, or society should surprise them",
+        "They will automatically bypass all junior corporate roles",
+        "They will be exempt from personal discipline and ethical accountability"
+      ],
+      "correct": 1,
+      "explain": "The slide notes: 'Nothing in the workplace, marketplace, or society should surprise us if we have sufficiently prepared here.'"
+    },
+    {
+      "note": "Foundational Philosophy",
       "type": "fill",
-      "q": "The mental conviction that any noble vision is achievable through faith and disciplined capacity is called the ___ mentality.",
-      "accepted": ["possibility", "possibility mentality"],
-      "display": "possibility",
-      "explain": "Possibility mentality refuses defeat and focuses on divine capacity and rigorous preparation."
+      "q": "Complete the maxim: Enduring Success must be built on a Solid ___.",
+      "accepted": [
+        "Foundation",
+        "foundation"
+      ],
+      "display": "Foundation",
+      "explain": "The conclusion of the introduction emphasizes: 'Enduring Success must be built on a Solid Foundation.'"
+    },
+    {
+      "note": "Course Modules",
+      "type": "mcq",
+      "q": "How many official course modules comprise the TMC111 syllabus?",
+      "options": [
+        "4 Modules",
+        "6 Modules",
+        "8 Modules",
+        "12 Modules"
+      ],
+      "correct": 2,
+      "explain": "TMC111 is systematically structured into exactly 8 strategic course modules."
+    },
+    {
+      "note": "Course Modules",
+      "type": "mcq",
+      "q": "Which of the following represents Module 2 of TMC111?",
+      "options": [
+        "Principles of Faith",
+        "New Creation Realities",
+        "The Core Value of Integrity",
+        "Spiritual Intelligence"
+      ],
+      "correct": 1,
+      "explain": "The modules are: 1. Total Man Concept, 2. New Creation Realities, 3. Principles of Faith..."
+    },
+    {
+      "note": "Course Modules",
+      "type": "mcq",
+      "q": "Which module in TMC111 is dedicated to learning how to locate divine purpose and make aligned life decisions?",
+      "options": [
+        "Module 3: Principles of Faith",
+        "Module 5: The Core Value of Capacity Building",
+        "Module 7: Determining Divine Direction",
+        "Module 8: Spiritual Intelligence"
+      ],
+      "correct": 2,
+      "explain": "Module 7 is specifically titled 'Determining Divine Direction'."
+    },
+    {
+      "note": "Course Modules",
+      "type": "dnd",
+      "q": "Match each TMC111 Course Module with its correct module sequence number:",
+      "pairs": [
+        {
+          "left": "Module 1",
+          "right": "Total Man Concept"
+        },
+        {
+          "left": "Module 3",
+          "right": "Principles of Faith"
+        },
+        {
+          "left": "Module 4",
+          "right": "The Core Value of Integrity"
+        },
+        {
+          "left": "Module 6",
+          "right": "The Core Value of Responsibility"
+        }
+      ],
+      "explain": "Module 1 is Total Man Concept, Module 3 is Principles of Faith, Module 4 is Integrity, and Module 6 is Responsibility."
+    },
+    {
+      "note": "Course Modules",
+      "type": "dnd",
+      "q": "Match these latter TMC111 Course Modules with their proper titles:",
+      "pairs": [
+        {
+          "left": "Module 2",
+          "right": "New Creation Realities"
+        },
+        {
+          "left": "Module 5",
+          "right": "The Core Value of Capacity Building"
+        },
+        {
+          "left": "Module 7",
+          "right": "Determining Divine Direction"
+        },
+        {
+          "left": "Module 8",
+          "right": "Spiritual Intelligence"
+        }
+      ],
+      "explain": "Module 2 is New Creation Realities, Module 5 is Capacity Building, Module 7 is Determining Divine Direction, and Module 8 is Spiritual Intelligence."
+    },
+    {
+      "note": "Pillars of Transformation",
+      "type": "mcq",
+      "q": "How many pedagogical pillars are utilized in TMC111 to transform students?",
+      "options": [
+        "4 Pillars",
+        "6 Pillars",
+        "7 Pillars",
+        "8 Pillars"
+      ],
+      "correct": 1,
+      "explain": "Slide 4 lists 'The 6 Pillars of This Course' explaining 'How We'll Transform You'."
+    },
+    {
+      "note": "Pillars of Transformation",
+      "type": "mcq",
+      "q": "Which pedagogical pillar requires students to engage with real-world scenarios and leadership dilemmas for every topic?",
+      "options": [
+        "Structured Lectures & Presentations",
+        "Case Studies for Every Topic",
+        "Weekly Asynchronous Quizzes",
+        "Weekly Life Reflections"
+      ],
+      "correct": 1,
+      "explain": "'Case Studies for Every Topic' is one of the 6 pillars used to analyze practical situations."
+    },
+    {
+      "note": "Pillars of Transformation",
+      "type": "mcq",
+      "q": "Why does the course incorporate 'Actual Books to Read' as one of its six pillars?",
+      "options": [
+        "To fulfill external library quota requirements",
+        "To build independent reading stamina and critical literacy for lifelong growth",
+        "To substitute for attending physical lecture presentations",
+        "To test students on verbatim recitation without comprehension"
+      ],
+      "correct": 1,
+      "explain": "Reading actual books expands cognitive depth and ensures students learn beyond superficial slides."
+    },
+    {
+      "note": "Pillars of Transformation",
+      "type": "mcq",
+      "q": "Which pillar provides regular introspective space for personal growth and habit evaluation?",
+      "options": [
+        "Weekly Asynchronous Quizzes",
+        "Weekly Life Reflections",
+        "Structured Lectures",
+        "Course Modules"
+      ],
+      "correct": 1,
+      "explain": "'Weekly Life Reflections' provides deliberate self-assessment and contemplation on lessons."
+    },
+    {
+      "note": "Pillars of Transformation",
+      "type": "dropdown",
+      "q": "The continuous digital evaluations conducted throughout the semester are termed weekly ___ quizzes.",
+      "options": [
+        "Synchronous",
+        "Asynchronous",
+        "Oral",
+        "Bi-monthly"
+      ],
+      "correct": 1,
+      "explain": "The slides designate them as 'Weekly Asynchronous Quizzes'."
+    },
+    {
+      "note": "Pillars of Transformation",
+      "type": "fill",
+      "q": "Hands-on exercises where students apply core TMC teachings to daily campus routines are called Life ___.",
+      "accepted": [
+        "Practicals",
+        "practicals",
+        "Practical",
+        "practical"
+      ],
+      "display": "Practicals",
+      "explain": "The 6th pillar is 'Life Practicals'."
+    },
+    {
+      "note": "The Two Paths",
+      "type": "mcq",
+      "q": "In DrAzu's orientation, what is the defining characteristic of 'Path 1: Coast Through'?",
+      "options": [
+        "Investing heavily in extracurricular research",
+        "Doing the minimum, chasing just grades, and graduating unprepared",
+        "Challenging instructors with philosophical inquiries",
+        "Balancing spirituality, intellectual rigor, and physical exercise"
+      ],
+      "correct": 1,
+      "explain": "Path 1 is 'Coast Through': Do the minimum, Get your grade, Graduate unprepared, Join those who complain later."
+    },
+    {
+      "note": "The Two Paths",
+      "type": "mcq",
+      "q": "What is the eventual societal fate of students who choose Path 1 during their undergraduate years?",
+      "options": [
+        "They automatically become world-renowned inventors",
+        "They join the ranks of those who complain later in life",
+        "They achieve effortless mastery in corporate leadership",
+        "They establish lasting global foundations without effort"
+      ],
+      "correct": 1,
+      "explain": "Slide 5 states that Path 1 graduates 'Join those who complain later' because they entered the world unprepared."
+    },
+    {
+      "note": "The Two Paths",
+      "type": "mcq",
+      "q": "Which of the following best summarizes 'Path 2: Intentional Transformation'?",
+      "options": [
+        "Relying on luck and cramming notes 2 hours before examinations",
+        "Thinking, writing, practicing, learning, growing, and becoming someone who makes things happen",
+        "Isolating oneself completely from peers and ignoring all spiritual development",
+        "Fulfilling only 50% of attendance while avoiding reading assignments"
+      ],
+      "correct": 1,
+      "explain": "Path 2 involves: Think, write, practice; learn, learn, learn and grow; Become someone who makes things happen; Navigate life with skill and confidence."
+    },
+    {
+      "note": "The Two Paths",
+      "type": "fill",
+      "q": "Under Path 2, students learn to navigate life with skill and ___.",
+      "accepted": [
+        "Confidence",
+        "confidence"
+      ],
+      "display": "Confidence",
+      "explain": "Path 2 empowers graduates to 'Navigate life with skill and confidence.'"
+    },
+    {
+      "note": "The Two Paths",
+      "type": "dnd",
+      "q": "Match each pathway to its respective attributes:",
+      "pairs": [
+        {
+          "left": "Path 1 Outcome",
+          "right": "Graduate unprepared & complain later"
+        },
+        {
+          "left": "Path 1 Action",
+          "right": "Do the absolute minimum"
+        },
+        {
+          "left": "Path 2 Action",
+          "right": "Think, write, practice & relentlessly grow"
+        },
+        {
+          "left": "Path 2 Outcome",
+          "right": "Navigate life with skill & confidence"
+        }
+      ],
+      "explain": "Path 1 is passive and breeds future regret; Path 2 is active, disciplined, and produces impactful leaders."
+    },
+    {
+      "note": "Applied Scenarios",
+      "type": "mcq",
+      "q": "Kola is an engineering freshman who submits assignments five minutes before deadlines and ignores weekly reflections. According to TMC111, which pathway is Kola walking?",
+      "options": [
+        "Path 2: Intentional Transformation",
+        "Path 1: Coast Through",
+        "The Balanced Scholar Pathway",
+        "The Research Fellow Pathway"
+      ],
+      "correct": 1,
+      "explain": "Kola is doing the bare minimum to get by, which exemplifies 'Path 1: Coast Through'."
+    },
+    {
+      "note": "Applied Scenarios",
+      "type": "mcq",
+      "q": "Amara reviews lecture notes daily, reads recommended leadership books, and writes weekly reflections on personal flaws. How does TMC111 classify her posture?",
+      "options": [
+        "Path 1: Coasting through requirements",
+        "Path 2: Intentional Transformation",
+        "Academic legalism without purpose",
+        "Merely fulfilling attendance quotas"
+      ],
+      "correct": 1,
+      "explain": "Amara is actively practicing the habits of 'Path 2: Intentional Transformation'."
+    },
+    {
+      "note": "Applied Scenarios",
+      "type": "mcq",
+      "q": "A final-year student complains that employers reject him despite having a high GPA. How does DrAzu's 'laboratory' model explain this discrepancy?",
+      "options": [
+        "The student was a victim of global academic bias",
+        "The student merely collected grades without using school as a laboratory to build total life competence",
+        "The workplace requires zero technical knowledge",
+        "Case studies in school are completely irrelevant to real work"
+      ],
+      "correct": 1,
+      "explain": "School is a laboratory to prepare for total life; acquiring grades without developing character and holistic capacity leaves a graduate unprepared."
+    },
+    {
+      "note": "Course Architecture",
+      "type": "mcq",
+      "q": "Which core value is explored in Module 4 of the TMC111 curriculum?",
+      "options": [
+        "Responsibility",
+        "Integrity",
+        "Capacity Building",
+        "Possibility Mentality"
+      ],
+      "correct": 1,
+      "explain": "Module 4 is specifically 'The Core Value of Integrity'."
+    },
+    {
+      "note": "Course Architecture",
+      "type": "mcq",
+      "q": "Which core value is the dedicated subject of Module 5?",
+      "options": [
+        "Spiritual Intelligence",
+        "The Core Value of Capacity Building",
+        "The Core Value of Responsibility",
+        "Principles of Faith"
+      ],
+      "correct": 1,
+      "explain": "Module 5 is 'The Core Value of Capacity Building'."
+    },
+    {
+      "note": "Course Architecture",
+      "type": "mcq",
+      "q": "Module 6 addresses which of the following pillars of personal mastery?",
+      "options": [
+        "The Core Value of Responsibility",
+        "Total Man Concept",
+        "New Creation Realities",
+        "Determining Divine Direction"
+      ],
+      "correct": 0,
+      "explain": "Module 6 is 'The Core Value of Responsibility'."
+    },
+    {
+      "note": "Course Architecture",
+      "type": "fill",
+      "q": "The final module (Module 8) of the TMC111 curriculum is titled Spiritual ___.",
+      "accepted": [
+        "Intelligence",
+        "intelligence"
+      ],
+      "display": "Intelligence",
+      "explain": "Module 8 is 'Spiritual Intelligence'."
+    },
+    {
+      "note": "Foundational Philosophy",
+      "type": "mcq",
+      "q": "Why does TMC assert that personal transformation must precede societal impact?",
+      "options": [
+        "Because societies can only be as healthy and principled as the individuals who compose them",
+        "Because individuals have zero civic responsibility until they reach age forty",
+        "Because societal structures operate entirely independently of human agency",
+        "Because economic laws are purely mathematical with no moral component"
+      ],
+      "correct": 0,
+      "explain": "A broken individual cannot construct a wholesome society. Developing the individual is the prerequisite for societal transformation."
+    },
+    {
+      "note": "Pillars of Transformation",
+      "type": "mcq",
+      "q": "Which pedagogical pillar bridges theoretical campus lectures with hands-on ethical decisions in the halls and cafeteria?",
+      "options": [
+        "Life Practicals",
+        "Asynchronous Quizzes",
+        "Course Outlines",
+        "Grading Rubrics"
+      ],
+      "correct": 0,
+      "explain": "Life Practicals require students to demonstrate character and leadership in everyday life situations."
+    },
+    {
+      "note": "Pillars of Transformation",
+      "type": "mcq",
+      "q": "All of the following are among the 6 Pillars of TMC111 EXCEPT:",
+      "options": [
+        "Structured Lectures & Presentations",
+        "Case Studies for Every Topic",
+        "Rote Memorization Without Application",
+        "Weekly Life Reflections"
+      ],
+      "correct": 2,
+      "explain": "Rote memorization is an antithesis of TMC's emphasis on skill and empowerment."
+    },
+    {
+      "note": "Foundational Philosophy",
+      "type": "mcq",
+      "q": "What phrase concludes the orientation slides of TMC111?",
+      "options": [
+        "'Sit back and relax.'",
+        "'Let's get to work.'",
+        "'Wait for graduation.'",
+        "'Theory precedes practice.'"
+      ],
+      "correct": 1,
+      "explain": "The final slide of the introductory lecture concludes boldly: 'Let's get to work.'"
+    },
+    {
+      "note": "Applied Scenarios",
+      "type": "mcq",
+      "q": "During group coursework, two members refuse to contribute. A student guided by TMC Module 6 (Responsibility) will most likely:",
+      "options": [
+        "Blame the university administration and abandon the assignment",
+        "Take ownership of team outcomes, communicate assertively, and resolve the roadblock constructively",
+        "Join Path 1 and do nothing since others are not cooperating",
+        "Write anonymous complaints without offering solutions"
+      ],
+      "correct": 1,
+      "explain": "Responsibility refuses excuses, owns outcomes, and drives proactive solutions."
+    },
+    {
+      "note": "Course Architecture",
+      "type": "fill",
+      "q": "The third module in the TMC111 curriculum focuses on the Principles of ___.",
+      "accepted": [
+        "Faith",
+        "faith"
+      ],
+      "display": "Faith",
+      "explain": "Module 3 is titled 'Principles of Faith'."
+    },
+    {
+      "note": "The Two Paths",
+      "type": "mcq",
+      "q": "A student who 'learns, learns, learns and grows' is actively aligning with which principle?",
+      "options": [
+        "Path 1: Coast Through",
+        "Path 2: Intentional Transformation",
+        "The Path of Minimal Resistance",
+        "The Complainer's Pathway"
+      ],
+      "correct": 1,
+      "explain": "'Learn, learn, learn and grow' is a foundational tenet of Path 2."
+    },
+    {
+      "note": "Pillars of Transformation",
+      "type": "fill",
+      "q": "The pedagogical tool designed for analytical examination of real-world corporate and personal dilemmas is called a Case ___.",
+      "accepted": [
+        "Study",
+        "study",
+        "Studies",
+        "studies"
+      ],
+      "display": "Study",
+      "explain": "'Case Studies for Every Topic' is a key pillar of TMC111."
+    },
+    {
+      "note": "Foundational Philosophy",
+      "type": "mcq",
+      "q": "What is the primary danger of leaving university with a certificate but without holistic preparation?",
+      "options": [
+        "Corporate recruiters will easily train you from scratch with no effort",
+        "Marketplace pressures will quickly expose and overwhelm the lack of character and coping capacity",
+        "You will immediately be appointed to political leadership",
+        "Academic honors permanently shield individuals from life's realities"
+      ],
+      "correct": 1,
+      "explain": "Without inner character and holistic preparation, real-world pressures overwhelm the graduate."
+    },
+    {
+      "note": "Course Modules",
+      "type": "mcq",
+      "q": "Which module explores how believers can access supernatural cognitive insights and heavenly solutions?",
+      "options": [
+        "Module 8: Spiritual Intelligence",
+        "Module 4: Integrity",
+        "Module 1: Total Man Concept",
+        "Module 6: Responsibility"
+      ],
+      "correct": 0,
+      "explain": "Module 8 explores accessing God's mind for earthly exploits through Spiritual Intelligence."
+    },
+    {
+      "note": "The Two Paths",
+      "type": "dropdown",
+      "q": "Students who choose Path 1 often graduate ___ and join those who complain later.",
+      "options": [
+        "Unprepared",
+        "Empowered",
+        "Distinguished",
+        "Transformed"
+      ],
+      "correct": 0,
+      "explain": "Slide 5 states that Path 1 leads students to 'Graduate unprepared'."
+    },
+    {
+      "note": "Pillars of Transformation",
+      "type": "mcq",
+      "q": "Why are weekly reflections integral to personal transformation in TMC?",
+      "options": [
+        "Because unexamined life habits rarely change or improve",
+        "Because instructors need personal stories for public entertainment",
+        "Because journaling replaces the need to study course materials",
+        "Because reflections carry zero academic weight"
+      ],
+      "correct": 0,
+      "explain": "Introspective self-examination allows students to track flaws, celebrate growth, and pivot habits."
+    },
+    {
+      "note": "Foundational Philosophy",
+      "type": "mcq",
+      "q": "What does DrAzu mean by calling school a 'real-life-size' laboratory?",
+      "options": [
+        "The challenges of deadlines, interpersonal friction, integrity, and discipline mirror adult life at full scale",
+        "The classrooms are physically larger than corporate offices",
+        "Students only conduct chemical laboratory experiments",
+        "University grades are artificial and bear no relevance to reality"
+      ],
+      "correct": 0,
+      "explain": "The university mirrors the real world in full dimension—testing time management, ethics, resilience, and relationships."
+    },
+    {
+      "note": "Applied Scenarios",
+      "type": "mcq",
+      "q": "Tosin is tempted to cheat in an asynchronous quiz because nobody is monitoring her screen. Which TMC module core value is directly under test?",
+      "options": [
+        "Module 4: The Core Value of Integrity",
+        "Module 5: Capacity Building",
+        "Module 7: Divine Direction",
+        "Module 3: Faith"
+      ],
+      "correct": 0,
+      "explain": "Integrity is moral soundness and doing the right thing when no human supervisor is watching."
+    },
+    {
+      "note": "Foundational Philosophy",
+      "type": "mcq",
+      "q": "What attitude does TMC encourage toward personal mistakes made during university days?",
+      "options": [
+        "Conceal them at all costs to preserve a false reputation",
+        "Treat them as laboratory learning data to refine character and master self-management",
+        "Blame the university rules for being too strict",
+        "Abandon your degree program immediately"
+      ],
+      "correct": 1,
+      "explain": "In a laboratory, experiments that fail are studied and corrected before entering the real marketplace."
+    },
+    {
+      "note": "The Two Paths",
+      "type": "fill",
+      "q": "In Path 2, intentional transformation enables you to become someone who makes things ___.",
+      "accepted": [
+        "Happen",
+        "happen"
+      ],
+      "display": "Happen",
+      "explain": "Path 2 trains leaders to 'Become someone who makes things happen.'"
     }
   ]
 }

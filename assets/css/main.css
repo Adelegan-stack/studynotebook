@@ -967,6 +967,228 @@ button.btn.flagged, .btn.flagged {
   animation: notebookOpen 0.35s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
+/* --- Dashboard Navigation Tabs --- */
+.dash-tabs {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+  border-top: 1.5px dashed var(--rule);
+  padding-top: 14px;
+  flex-wrap: wrap;
+}
+.nav-tab {
+  background: var(--paper-soft);
+  border: 1.5px solid var(--rule);
+  color: var(--ink-soft);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 1px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.15s ease;
+  user-select: none;
+}
+.nav-tab:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+.nav-tab.active {
+  background: var(--ink);
+  color: var(--card);
+  border-color: var(--ink);
+}
+.tab-badge {
+  background: var(--mark);
+  color: var(--ink);
+  font-size: 11px;
+  padding: 1px 7px;
+  border-radius: 10px;
+  font-weight: 700;
+}
+.nav-tab.active .tab-badge {
+  background: var(--card);
+  color: var(--ink);
+}
+
+/* --- Exam Briefing & Time Picker --- */
+.time-preset-btn {
+  background: var(--paper-soft);
+  border: 1.5px solid var(--rule);
+  color: var(--ink);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 1px;
+  transition: all 0.12s ease;
+  user-select: none;
+}
+.time-preset-btn:hover {
+  border-color: var(--ink);
+  background: var(--paper2);
+}
+.time-preset-btn.active {
+  background: var(--ink);
+  color: var(--card);
+  border-color: var(--ink);
+  font-weight: 600;
+}
+
+/* --- Performance Tracking Dossier Styles --- */
+.perf-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-top: 18px;
+}
+@media (max-width: 768px) {
+  .perf-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 480px) {
+  .perf-stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.perf-stat-card {
+  background: var(--card);
+  border: 1.5px solid var(--ink);
+  padding: 16px 18px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+}
+.perf-stat-num {
+  font-family: 'Special Elite', monospace;
+  font-size: 26px;
+  color: var(--ink);
+  margin-bottom: 2px;
+}
+.perf-stat-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-soft);
+}
+.perf-stat-sub {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  color: var(--ink-muted);
+  margin-top: 6px;
+}
+
+/* Course Mastery Cards */
+.mastery-card {
+  background: var(--paper-soft);
+  border: 1.5px solid var(--rule);
+  padding: 14px 16px;
+  border-radius: 1px;
+}
+.mastery-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 8px;
+}
+.mastery-card-header h4 {
+  margin: 0;
+  font-size: 15px;
+  font-family: 'Source Serif 4', serif;
+  font-weight: 600;
+}
+.mastery-bar-track {
+  height: 6px;
+  background: var(--paper2);
+  border: 1px solid var(--rule);
+  border-radius: 1px;
+  overflow: hidden;
+  margin: 8px 0;
+}
+.mastery-bar-fill {
+  height: 100%;
+  background: var(--sage);
+  transition: width 0.3s ease;
+}
+
+/* Performance History Log Table / Cards */
+.perf-log-item {
+  border: 1.5px solid var(--rule);
+  background: var(--card);
+  padding: 14px 18px;
+  margin-bottom: 10px;
+  border-radius: 1px;
+  transition: border-color 0.15s ease;
+}
+.perf-log-item:hover {
+  border-color: var(--ink);
+}
+.perf-log-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.score-pill {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 1px;
+  display: inline-block;
+}
+.score-pill.mastery {
+  background: var(--sage-bg);
+  color: var(--sage);
+  border: 1.3px solid var(--sage-border);
+}
+.score-pill.passing {
+  background: var(--mark-soft);
+  color: #7A5B15;
+  border: 1.3px solid var(--mark);
+}
+.score-pill.review {
+  background: var(--flag-bg);
+  color: var(--flag);
+  border: 1.3px solid var(--flag);
+}
+.mode-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10.5px;
+  font-weight: 600;
+  padding: 2px 7px;
+  border: 1px solid;
+  border-radius: 1px;
+  text-transform: uppercase;
+}
+.mode-tag.exam {
+  border-color: var(--stamp-red);
+  color: var(--stamp-red);
+  background: var(--stamp-red-bg);
+}
+.mode-tag.practice {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+.perf-breakdown-drawer {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--rule);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  display: none;
+}
+.perf-breakdown-drawer.open {
+  display: block;
+}
+
 footer.foot {
   text-align: center;
   margin-top: 36px;

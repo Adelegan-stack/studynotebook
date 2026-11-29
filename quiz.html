@@ -67,6 +67,68 @@
     </div>
   </div>
 
+  <!-- Pre-Exam Briefing & Time Setup Screen -->
+  <div id="examBriefingView" class="card" style="display:none; padding:28px 24px; margin-bottom:20px;">
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:16px;">
+      <div>
+        <div class="eyebrow" id="briefCourseTag">COURSE ASSESSMENT</div>
+        <h2 id="briefTitle" style="margin:4px 0 6px; font-size:22px;">Assessment Briefing</h2>
+        <p id="briefSub" style="color:var(--ink-soft); font-size:13.5px; margin:0;">Configure your examination duration and review protocol before starting.</p>
+      </div>
+      <div class="stampbox" style="border-color:var(--stamp-red); color:var(--stamp-red); text-align:center;">EXAM<br>BRIEF</div>
+    </div>
+
+    <div style="background:var(--paper-soft); border:1.5px dashed var(--rule); padding:16px; margin-bottom:20px;">
+      <h4 style="margin:0 0 10px; font-size:13.5px; letter-spacing:0.04em;">EXAMINATION PROTOCOL & INSTRUCTIONS</h4>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(170px, 1fr)); gap:10px; font-family:'JetBrains Mono',monospace; font-size:12px; margin-bottom:12px;">
+        <div>📋 Questions: <strong id="briefQuestionCount">--</strong></div>
+        <div>⏱ Mode: <strong>Strict Timed Session</strong></div>
+        <div>⚑ Tools: <strong>Question Flagging & Navigator</strong></div>
+        <div>📊 Tracking: <strong>Logged to Dossier Performance</strong></div>
+      </div>
+      <ul style="margin:0 0 0 18px; padding:0; font-size:13px; color:var(--ink-soft); line-height:1.6;">
+        <li>The timer countdown starts the moment you click <strong>"Begin Timed Examination"</strong> below.</li>
+        <li>Your responses are automatically submitted when the countdown reaches 00:00.</li>
+        <li>You can navigate freely, revise answers, and review flagged questions before final submission.</li>
+        <li>Your score, time taken, and section breakdowns will be automatically recorded in your Performance Tracker.</li>
+      </ul>
+    </div>
+
+    <!-- Duration Picker -->
+    <div style="margin-bottom:22px;">
+      <label style="display:block; font-family:'Special Elite', monospace; font-size:15px; margin-bottom:8px;">
+        Allocated Time / Duration:
+      </label>
+      <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:12px;" id="briefPresetGroup">
+        <button type="button" class="time-preset-btn" data-time="5" onclick="selectTimePreset(5)">5 Mins</button>
+        <button type="button" class="time-preset-btn" data-time="10" onclick="selectTimePreset(10)">10 Mins</button>
+        <button type="button" class="time-preset-btn active" data-time="15" onclick="selectTimePreset(15)">15 Mins (Default)</button>
+        <button type="button" class="time-preset-btn" data-time="20" onclick="selectTimePreset(20)">20 Mins</button>
+        <button type="button" class="time-preset-btn" data-time="30" onclick="selectTimePreset(30)">30 Mins</button>
+        <button type="button" class="time-preset-btn" data-time="45" onclick="selectTimePreset(45)">45 Mins</button>
+        <button type="button" class="time-preset-btn" data-time="60" onclick="selectTimePreset(60)">60 Mins</button>
+      </div>
+      <div style="display:flex; align-items:center; gap:10px; font-family:'JetBrains Mono', monospace; font-size:12px; color:var(--ink-soft); flex-wrap:wrap;">
+        <span>Or set custom time:</span>
+        <input type="number" id="briefCustomMinutes" min="1" max="180" value="15" style="width:75px; margin:0; padding:5px 8px; font-size:12px;" oninput="onCustomTimeInput(this.value)">
+        <span>minutes</span>
+        <span style="margin-left:auto; font-weight:600; color:var(--ink); background:var(--mark-soft); padding:4px 10px; border:1px solid var(--rule);" id="briefSelectedDisplay">Allocated Time: 15 Minutes</span>
+      </div>
+    </div>
+
+    <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap; border-top:1.5px solid var(--rule); padding-top:18px;">
+      <button class="btn primary" id="beginExamBtn" onclick="beginExam()" style="padding:10px 24px; font-size:13.5px;">
+        ⏱ Begin Timed Examination
+      </button>
+      <button class="btn ghost" onclick="switchMode('practice')" style="padding:10px 16px; font-size:12.5px;">
+        Switch to Practice Mode (Untimed)
+      </button>
+      <a id="briefExitBtn" href="dashboard.html" class="btn ghost" style="padding:10px 16px; font-size:12.5px; text-decoration:none;">
+        ← Return to Course
+      </a>
+    </div>
+  </div>
+
   <!-- Active Question View -->
   <div class="quizview" id="quizView">
     <div class="card">
@@ -139,6 +201,12 @@
         "Every page turned in this notebook brings you closer to mastery. Keep reviewing the sections that challenged you today."
       </div>
 
+      <!-- Performance Log Notice & Comparison -->
+      <div id="perfTrackingFeedback" style="margin:16px 0; padding:12px 16px; background:var(--paper-soft); border:1.5px dashed var(--sage-border); font-family:'JetBrains Mono',monospace; font-size:12px; text-align:left;">
+        <div style="color:var(--sage); font-weight:600;">✓ Attempt successfully recorded in your Academic Performance Tracker</div>
+        <div id="perfHistoryCompare" style="color:var(--ink-soft); margin-top:4px;"></div>
+      </div>
+
       <div class="breakdown" style="margin-top:20px;">
         <h3>Performance Breakdown</h3>
         <div id="breakdownList"></div>
@@ -146,6 +214,7 @@
       
       <div style="margin-top:24px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap;">
         <button class="btn primary" onclick="retakeQuiz()">Retake Assessment</button>
+        <a id="resultsPerfBtn" href="dashboard.html?view=performance" class="btn primary" style="text-decoration:none;">📊 View Performance Tracking</a>
         <button class="btn ghost" onclick="toggleReview()">Toggle Full Review Notebook</button>
         <a id="resultsBackBtn" href="dashboard.html" class="btn ghost">Back to Course</a>
       </div>

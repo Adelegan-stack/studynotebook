@@ -1,32 +1,120 @@
 {
   "code": "TMC111",
   "title": "Total Man Concept",
-  "description": "Spiritual formation, mental capacity building, possibility mentality, and holistic personal leadership.",
+  "description": "Comprehensive spiritual formation, mental capacity building, possibility mentality, redemptive realities, and supernatural intelligence.",
   "weeks": [
     {
       "week": 1,
-      "title": "Introduction to TMC & The Triune Nature of Man",
+      "title": "Introducing TMC111: Introduction to Total Man Concept",
       "materials": [
-        { "title": "Introduction to TMC 111", "file": "data/courses/TMC111/materials/Intro_TMC111.pdf", "type": "pdf" },
-        { "title": "The Triune Nature of Man", "file": "data/courses/TMC111/materials/Triune Nature of Man.pptx", "type": "pptx" }
+        {
+          "title": "Introducing TMC111 Slides (Dr. Azubuike Ezenwoke)",
+          "file": "data/courses/TMC111/materials/Intro_TMC111.pdf",
+          "type": "pdf"
+        }
+      ],
+      "cheatsheets": [
+        {
+          "title": "Introducing TMC111 Comprehensive High-Yield Cheatsheet",
+          "file": "data/courses/TMC111/cheatsheets/week1_cheatsheet.md",
+          "type": "md"
+        }
       ],
       "quizzes": [
-        { "title": "TMC Foundations Quiz", "quiz": "quiz1" }
+        {
+          "title": "TMC111 Orientation & Architecture Assessment",
+          "quiz": "quiz1"
+        }
       ]
     },
     {
       "week": 2,
-      "title": "Possibility Mentality & Core Values",
+      "title": "Introduction to Total Man Concept (TMC) — Lecture One",
       "materials": [
-        { "title": "Possibility Mentality Lecture Notes", "file": "data/courses/TMC111/materials/Possibility Mentality.pptx", "type": "pptx" },
-        { "title": "The Core Value of Spirituality", "file": "data/courses/TMC111/materials/Core Value of Spirituality.ppt", "type": "pptx" }
+        {
+          "title": "TMC Lecture One Slides (Dr. Azubuike Ezenwoke)",
+          "file": "data/courses/TMC111/materials/TMC111_Lecture_One.pdf",
+          "type": "pdf"
+        }
       ],
-      "quizzes": []
+      "cheatsheets": [
+        {
+          "title": "TMC Foundations, Triune Architecture & Life-Matics Cheatsheet",
+          "file": "data/courses/TMC111/cheatsheets/week2_cheatsheet.md",
+          "type": "md"
+        }
+      ],
+      "quizzes": [
+        {
+          "title": "Total Man Concept & Life-Matics Assessment",
+          "quiz": "quiz2"
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "title": "New Creation Realities — Lecture One",
+      "materials": [
+        {
+          "title": "New Creation Realities Slides (Pastor Joseph Oyakhire)",
+          "file": "data/courses/TMC111/materials/TMC111_Lecture_onee.pdf",
+          "type": "pdf"
+        }
+      ],
+      "cheatsheets": [
+        {
+          "title": "New Creation Realities & Redemption Architecture Cheatsheet",
+          "file": "data/courses/TMC111/cheatsheets/week3_cheatsheet.md",
+          "type": "md"
+        }
+      ],
+      "quizzes": [
+        {
+          "title": "New Creation Realities & Redemption Assessment",
+          "quiz": "quiz3"
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "title": "Supernatural Intelligence — Lecture Two",
+      "materials": [
+        {
+          "title": "Supernatural Intelligence Slides (Dr. Azubuike Ezenwoke)",
+          "file": "data/courses/TMC111/materials/TMC111_Lecture_Twoo.pdf",
+          "type": "pdf"
+        }
+      ],
+      "cheatsheets": [
+        {
+          "title": "Supernatural Intelligence & Divine Wisdom Cheatsheet",
+          "file": "data/courses/TMC111/cheatsheets/week4_cheatsheet.md",
+          "type": "md"
+        }
+      ],
+      "quizzes": [
+        {
+          "title": "Supernatural Intelligence & Cognitive Exploits Assessment",
+          "quiz": "quiz4"
+        }
+      ]
     }
   ],
   "pastQuestions": [
-    { "title": "TMC 2024 Exam Sample Questions", "file": "data/courses/TMC111/materials/TMC 2024 EXAM SAMPLE QUESTIONS.docx", "type": "docx" },
-    { "title": "TMC111 Mid-Semester 2018-2019 Past Questions", "file": "data/courses/TMC111/materials/TMC111 MIDSEM 18-19.pdf", "type": "pdf" },
-    { "title": "TMC 111 Mid-Semester 2014-2015", "file": "data/courses/TMC111/materials/TMC111 midsem 2014-2015.pdf", "type": "pdf" }
+    {
+      "title": "TMC 2024 Exam Sample Questions",
+      "file": "data/courses/TMC111/materials/TMC 2024 EXAM SAMPLE QUESTIONS.docx",
+      "type": "docx"
+    },
+    {
+      "title": "TMC111 Mid-Semester 2018-2019 Past Questions",
+      "file": "data/courses/TMC111/materials/TMC111 MIDSEM 18-19.pdf",
+      "type": "pdf"
+    },
+    {
+      "title": "TMC 111 Mid-Semester 2014-2015",
+      "file": "data/courses/TMC111/materials/TMC111 midsem 2014-2015.pdf",
+      "type": "pdf"
+    }
   ]
 }

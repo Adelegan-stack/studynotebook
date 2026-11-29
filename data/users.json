@@ -13,6 +13,6 @@
     "password": "Lefthanded@1",
     "program": "Computer Science",
     "level": 200,
-    "courses": ["GST111", "COS111", "CIT111", "MTH111"]
+    "courses": ["GST111", "COS111", "CIT111", "MTH111", "TMC111"]
   }
 ]

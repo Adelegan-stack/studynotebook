@@ -1,0 +1,788 @@
+{
+  "meta": {
+    "title": "Supernatural Intelligence & Divine Wisdom Comprehensive Assessment",
+    "description": "Exhaustive evaluation covering the definitions of wisdom, 4 kinds of wisdom, mind as the factory of wisdom, inspiration vs exertion, resourceful thinking, and 7 channels of impartation by Dr. Azubuike Ezenwoke.",
+    "timeMinutes": 30
+  },
+  "questions": [
+    {
+      "note": "Anchor Scriptural Mandate",
+      "type": "mcq",
+      "q": "Which biblical text serves as the anchor mandate for Supernatural Intelligence in Lecture 2?",
+      "options": [
+        "Ecclesiastes 10:19 — 'Money answereth all things.'",
+        "Proverbs 4:7 — 'Wisdom is the PRINCIPAL THING; therefore get wisdom.'",
+        "1 Timothy 6:10 — 'For the love of money is the root of all evil.'",
+        "Proverbs 22:29 — 'Seest thou a man diligent in his business?'"
+      ],
+      "correct": 1,
+      "explain": "Slide 2 features Proverbs 4:7: 'Wisdom is the PRINCIPAL THING; therefore get wisdom.'"
+    },
+    {
+      "note": "Definitions of Wisdom",
+      "type": "dnd",
+      "q": "Match each facet of Dr. David Oyedepo's operational definition of wisdom:",
+      "pairs": [
+        {
+          "left": "Wisdom in Action",
+          "right": "Knowing What To Do — and Doing It"
+        },
+        {
+          "left": "Wisdom in Speech",
+          "right": "Knowing What To Say — and Saying It"
+        },
+        {
+          "left": "Wisdom in Location",
+          "right": "Knowing Where To Go — and Going There"
+        },
+        {
+          "left": "Wisdom in Strategy",
+          "right": "Knowing What Step To Take — and Taking It"
+        }
+      ],
+      "explain": "Dr. Oyedepo defines wisdom across action, speech, location, and strategy, culminating in the correct application of knowledge."
+    },
+    {
+      "note": "Definitions of Wisdom",
+      "type": "fill",
+      "q": "The overarching concise definition of wisdom provided in Slide 3 is: 'Wisdom = Correct Application of ___.'",
+      "accepted": [
+        "Knowledge",
+        "knowledge"
+      ],
+      "display": "Knowledge",
+      "explain": "Slide 3 defines: 'Wisdom = Correct Application of Knowledge.'"
+    },
+    {
+      "note": "The Supernatural Defined",
+      "type": "mcq",
+      "q": "How does the lecture differentiate the 'Natural' from the 'Supernatural'?",
+      "options": [
+        "Natural is organic; Supernatural is synthetic",
+        "Natural is subject to human understanding; Supernatural is beyond human comprehension and originates from the Creator",
+        "Natural is ancient; Supernatural is modern digital technology",
+        "Natural applies only to science; Supernatural applies only to arts"
+      ],
+      "correct": 1,
+      "explain": "Slide 4 states: 'Natural: Subject to human understanding; Supernatural: Beyond human comprehension; Source: The Creator Himself.'"
+    },
+    {
+      "note": "The Supernatural Defined",
+      "type": "fill",
+      "q": "Isaiah chapter ___ verse 8 declares: 'For My thoughts are not your thoughts, nor are your ways My ways.'",
+      "accepted": [
+        "55",
+        "Fifty-five",
+        "fifty-five"
+      ],
+      "display": "55",
+      "explain": "Isaiah 55:8 establishes the infinite superiority of God's thoughts over human reasoning."
+    },
+    {
+      "note": "Four Kinds of Wisdom",
+      "type": "dnd",
+      "q": "Match each of the Four Kinds of Wisdom with its corresponding real-world effect:",
+      "pairs": [
+        {
+          "left": "Natural Wisdom",
+          "right": "Limited success"
+        },
+        {
+          "left": "Intellectual Wisdom",
+          "right": "Mental prowess"
+        },
+        {
+          "left": "Devilish Wisdom",
+          "right": "Destruction"
+        },
+        {
+          "left": "SUPERNATURAL Wisdom",
+          "right": "EXPLOITS"
+        }
+      ],
+      "explain": "Based on James 3:15–17 and 1 Cor 2:3–8: Natural yields limited success, Intellectual yields mental prowess, Devilish yields destruction, and Supernatural yields exploits."
+    },
+    {
+      "note": "Four Kinds of Wisdom",
+      "type": "mcq",
+      "q": "Which kind of wisdom is derived strictly from human education, academic study, and research?",
+      "options": [
+        "Devilish Wisdom",
+        "Intellectual Wisdom",
+        "Natural Wisdom",
+        "Supernatural Wisdom"
+      ],
+      "correct": 1,
+      "explain": "Intellectual wisdom is acquired through formal education, books, and human study, yielding mental prowess."
+    },
+    {
+      "note": "Four Kinds of Wisdom",
+      "type": "mcq",
+      "q": "What is the defining source and operational outcome of SUPERNATURAL Wisdom?",
+      "options": [
+        "Originates from occult shrines, resulting in sudden temporary riches",
+        "Originates from God/Heaven, resulting in earthly EXPLOITS and enduring dominion",
+        "Originates from street common sense, resulting in basic survival",
+        "Originates from university degrees, resulting in academic tenure"
+      ],
+      "correct": 1,
+      "explain": "Slide 5: Supernatural wisdom originates from God/Heaven and produces EXPLOITS."
+    },
+    {
+      "note": "Biblical Giants",
+      "type": "mcq",
+      "q": "How did Joseph demonstrate Supernatural Intelligence in Genesis 41?",
+      "options": [
+        "He led a military mutiny to overthrow Pharaoh",
+        "He invented a national agrarian storage system that preserved civilizations through 7 years of famine",
+        "He composed poetic songs to entertain Egyptian nobility",
+        "He built the Great Pyramids using slave labor"
+      ],
+      "correct": 1,
+      "explain": "Joseph engineered an unprecedented agricultural preservation system that sustained nations for seven years of famine."
+    },
+    {
+      "note": "Biblical Giants",
+      "type": "fill",
+      "q": "Through the operation of divine wisdom, Joseph was elevated from prisoner to Prime Minister at age ___ in a single day.",
+      "accepted": [
+        "30",
+        "thirty",
+        "Thirty"
+      ],
+      "display": "30",
+      "explain": "Slide 6 & 7: Joseph became Prime Minister of Egypt at age 30, rising from prison in one day."
+    },
+    {
+      "note": "Biblical Giants",
+      "type": "mcq",
+      "q": "According to Daniel 1:20, how did Daniel and his companions compare to all the astrologers and magicians in Babylon?",
+      "options": [
+        "Equal in intellectual ability",
+        "Slightly behind in occult techniques",
+        "Ten times (10x) better in all matters of wisdom and understanding",
+        "Two times better in physical fitness only"
+      ],
+      "correct": 2,
+      "explain": "Daniel and his companions were evaluated to be '10x better than magicians' and astrologers."
+    },
+    {
+      "note": "Biblical Giants",
+      "type": "mcq",
+      "q": "At what age did Jesus confound the foremost doctors and scholars of the law in the temple with His understanding?",
+      "options": [
+        "Age 7",
+        "Age 12",
+        "Age 30",
+        "Age 33"
+      ],
+      "correct": 1,
+      "explain": "Slide 7 notes: 'Jesus: Confounded scholars at age 12; Result: Fulfilled every purpose.'"
+    },
+    {
+      "note": "The Worth of Wisdom",
+      "type": "mcq",
+      "q": "Complete the sovereign maxim stated in Slide 8: 'Life answers to ___, not Strength.'",
+      "options": [
+        "Speed",
+        "Sense",
+        "Status",
+        "Shouting"
+      ],
+      "correct": 1,
+      "explain": "Slide 8 emphasizes: 'Life answers to Sense, not Strength.'"
+    },
+    {
+      "note": "The Worth of Wisdom",
+      "type": "dnd",
+      "q": "Match each of the 5 Major Benefits of Wisdom with its primary scriptural reference:",
+      "pairs": [
+        {
+          "left": "Commander of Success",
+          "right": "Daniel 1:20, Proverbs 8:15"
+        },
+        {
+          "left": "Generator of Wealth",
+          "right": "Proverbs 3:13-16, Isaiah 33:6"
+        },
+        {
+          "left": "Stimulator of Peace",
+          "right": "1 Corinthians 1:24, Isaiah 9:6"
+        },
+        {
+          "left": "Provoker of Creativity",
+          "right": "Proverbs 8:12, Psalm 104:24"
+        }
+      ],
+      "explain": "These scriptures outline wisdom as the commander of success, generator of wealth, stimulator of peace, and provoker of creativity."
+    },
+    {
+      "note": "The Worth of Wisdom",
+      "type": "mcq",
+      "q": "According to Proverbs 3:16, what is held in the right hand of divine wisdom?",
+      "options": [
+        "A sword of vengeance",
+        "Length of days (Guarantee for Long Life)",
+        "Temporary silver coins",
+        "A crown of physical political power"
+      ],
+      "correct": 1,
+      "explain": "Proverbs 3:16: 'Length of days is in her right hand; and in her left hand riches and honour.'"
+    },
+    {
+      "note": "The Seat of Wisdom",
+      "type": "mcq",
+      "q": "Where does divine wisdom operate within the tripartite architecture of man?",
+      "options": [
+        "In the physical muscular system",
+        "In THE MIND, which is the Factory of Wisdom within the soul",
+        "Exclusively in the external atmospheric environment",
+        "In the skeletal marrow"
+      ],
+      "correct": 1,
+      "explain": "Slide 9 highlights: 'Soul = Mind + Will + Emotions; THE MIND is the Factory Of Wisdom.'"
+    },
+    {
+      "note": "The Seat of Wisdom",
+      "type": "fill",
+      "q": "Proverbs chapter 23 verse 7 states the critical law: 'For as a man thinks in his heart, so is ___.'",
+      "accepted": [
+        "He",
+        "he"
+      ],
+      "display": "He",
+      "explain": "Proverbs 23:7: 'For as a man thinks in his heart, so is he.'"
+    },
+    {
+      "note": "The Seat of Wisdom",
+      "type": "mcq",
+      "q": "What critical truth governs human output according to Slide 9?",
+      "options": [
+        "Human output is dictated strictly by governmental subsidies",
+        "Whatever comes out of your life is a function of the level of development of your mind",
+        "Intellectual development has zero bearing on spiritual exploits",
+        "Physical strength always overcomes mental conditioning"
+      ],
+      "correct": 1,
+      "explain": "Slide 9: 'Whatever comes out of your life is a function of the level of development of your mind.'"
+    },
+    {
+      "note": "Functions of the Mind",
+      "type": "dnd",
+      "q": "Match each of the 5 Functions of the Mind with its operational capability:",
+      "pairs": [
+        {
+          "left": "Learning Center",
+          "right": "Processes incoming information"
+        },
+        {
+          "left": "Information Bank",
+          "right": "Stores knowledge long-term"
+        },
+        {
+          "left": "Retrieval System",
+          "right": "Recalls data at will"
+        },
+        {
+          "left": "Processing Unit",
+          "right": "Transforms data to wisdom"
+        }
+      ],
+      "explain": "Slide 10 details: Learning Center (processes info), Information Bank (stores knowledge), Retrieval System (recalls at will), and Processing Unit (transforms data to wisdom)."
+    },
+    {
+      "note": "Functions of the Mind",
+      "type": "mcq",
+      "q": "Which function of the mind is responsible for mental projection, visualization, and conceptual blueprints?",
+      "options": [
+        "Retrieval System",
+        "Information Bank",
+        "Imagination Center",
+        "Learning Center"
+      ],
+      "correct": 2,
+      "explain": "The 'Imagination Center' is the mental projection apparatus."
+    },
+    {
+      "note": "Functions of the Mind",
+      "type": "mcq",
+      "q": "Complete the key principle articulated by Dr. T.L. Osborn in Slide 10:",
+      "options": [
+        "'If you stop praying, you start falling.'",
+        "'If you stop learning, you start dying.'",
+        "'If you stop working, you start sleeping.'",
+        "'If you stop reading, you start speaking.'"
+      ],
+      "correct": 1,
+      "explain": "Dr. T.L. Osborn asserted: 'If you stop learning, you start dying.'"
+    },
+    {
+      "note": "Generating Inspiration",
+      "type": "mcq",
+      "q": "What is INSPIRATION according to Lecture 2?",
+      "options": [
+        "A sudden emotional surge after watching a movie",
+        "Direct Access to Supernatural Intelligence",
+        "A physical chemical reaction in the muscles",
+        "A subconscious hallucination"
+      ],
+      "correct": 1,
+      "explain": "Slide 11 states: 'INSPIRATION = Access to Supernatural Intelligence.'"
+    },
+    {
+      "note": "Generating Inspiration",
+      "type": "fill",
+      "q": "Job chapter ___ verse 8 declares: 'But there is a spirit in man, and the breath of the Almighty gives him understanding.'",
+      "accepted": [
+        "32",
+        "Thirty-two",
+        "thirty-two"
+      ],
+      "display": "32",
+      "explain": "Job 32:8 reveals the divine breath as the source of supernatural understanding."
+    },
+    {
+      "note": "Generating Inspiration",
+      "type": "mcq",
+      "q": "What critical comparison does DrAzu make between Inspiration and Exertion?",
+      "options": [
+        "Physical exertion is ten times more valuable than inspiration",
+        "Inspiration (not exertion) is the source of Supernatural Understanding: One divinely inspired idea > A lifetime of struggle",
+        "Inspiration eliminates the need to study or take any physical action",
+        "Exertion and inspiration are identical in their outputs"
+      ],
+      "correct": 1,
+      "explain": "Slide 11: 'Inspiration (not exertion) is the source of Supernatural Understanding. One divinely inspired idea > A lifetime of struggle.'"
+    },
+    {
+      "note": "Tools for Inspiration",
+      "type": "dnd",
+      "q": "Match each Tool for Generating Inspiration with its anchor scripture:",
+      "pairs": [
+        {
+          "left": "Commitment to God's Word",
+          "right": "Joshua 1:8"
+        },
+        {
+          "left": "Meditation",
+          "right": "Psalm 119:97-99"
+        },
+        {
+          "left": "Fervent Prayer",
+          "right": "Jeremiah 33:3"
+        },
+        {
+          "left": "Separation / Solitude",
+          "right": "Proverbs 18:1"
+        }
+      ],
+      "explain": "These scriptures outline the essential tools for positioning the mind to receive divine inspiration."
+    },
+    {
+      "note": "Tools for Inspiration",
+      "type": "mcq",
+      "q": "Why are the Early Morning and Night Hours strategically identified as tools for inspiration (Psalm 16:7)?",
+      "options": [
+        "Electricity tariffs are lower during night hours",
+        "They offer quiet biological windows free from external noise and distractions when the spirit is receptive",
+        "God only answers prayers spoken in complete darkness",
+        "The mind stops processing information during daytime"
+      ],
+      "correct": 1,
+      "explain": "Quiet night and early morning hours minimize sensory clutter, enabling uninterrupted mental and spiritual receptivity."
+    },
+    {
+      "note": "Tools for Inspiration",
+      "type": "mcq",
+      "q": "What is the BONUS tool listed in Slide 12 for generating inspiration, referencing 2 Kings 3:15?",
+      "options": [
+        "Fasting",
+        "High Praise",
+        "Physical Exercise",
+        "Cold Showers"
+      ],
+      "correct": 1,
+      "explain": "Slide 12 lists: 'BONUS: Praise - 2 Kgs 3:15' (where a minstrel played and the hand of the Lord came upon Elisha)."
+    },
+    {
+      "note": "Power of Thinking",
+      "type": "mcq",
+      "q": "What is 'Resourceful Thinking' defined as in Slide 13?",
+      "options": [
+        "Daydreaming about luxury cars and vacations",
+        "Mental travel exploring the mind's treasures; exercising your mind into exploits; thinking through problems for solutions",
+        "Memorizing dictionary words without application",
+        "Listening passively to podcasts while sleeping"
+      ],
+      "correct": 1,
+      "explain": "Resourceful thinking is active mental travel, exercising intellectual faculties, and thinking through problems."
+    },
+    {
+      "note": "Power of Thinking",
+      "type": "fill",
+      "q": "A key truth of resourceful thinking states: 'All Inventions = Products of ___.'",
+      "accepted": [
+        "Thinking",
+        "thinking",
+        "Thought",
+        "thought"
+      ],
+      "display": "Thinking",
+      "explain": "Slide 13 states: 'All Inventions = Products of thinking.'"
+    },
+    {
+      "note": "Power of Thinking",
+      "type": "mcq",
+      "q": "What governs the magnitude of a leader's societal impact?",
+      "options": [
+        "Their physical height and vocal volume",
+        "Their prevailing Level of Thinking (Your Impact = Your Level of Thinking)",
+        "The number of social media followers they accumulate",
+        "Their ancestral geographical region"
+      ],
+      "correct": 1,
+      "explain": "Slide 13: 'Your Impact = Your Level of Thinking; No one grows higher than their Thoughts.'"
+    },
+    {
+      "note": "Positive Side of Problems",
+      "type": "mcq",
+      "q": "Why does TMC assert that 'Problems Are Catalysts, Not Curses'?",
+      "options": [
+        "Because problems should be permanently ignored until they disappear",
+        "Because problems instigate thinking, shake mental faculties, create mental reactions, and locate where answers are",
+        "Because having problems proves that a person is spiritually doomed",
+        "Because problems eliminate the need to acquire skills"
+      ],
+      "correct": 1,
+      "explain": "Slide 14 notes: 'Problems: Instigate thinking, Shake mental faculties, Create mental reactions, Locate where answers are.'"
+    },
+    {
+      "note": "Positive Side of Problems",
+      "type": "mcq",
+      "q": "Which biblical character's crisis illustrates how acute problems provoke transformation in Luke 15:17?",
+      "options": [
+        "The Prodigal Son",
+        "King Solomon",
+        "Samson",
+        "King Saul"
+      ],
+      "correct": 0,
+      "explain": "Slide 14 cites: 'The Prodigal Son → When he came to himself... His problem provoked Thinking → Decision → Transformation.'"
+    },
+    {
+      "note": "Process of Resourceful Thinking",
+      "type": "dnd",
+      "q": "Match each step of the 4-Step Process of Resourceful Thinking with its core requirement:",
+      "pairs": [
+        {
+          "left": "Curiosity",
+          "right": "Desire to know WHY and HOW"
+        },
+        {
+          "left": "Concentration",
+          "right": "Focus on specific purpose"
+        },
+        {
+          "left": "Thinking Companions",
+          "right": "Iron sharpens iron"
+        },
+        {
+          "left": "Books & Digital Content",
+          "right": "Access to great minds"
+        }
+      ],
+      "explain": "Slide 15 details the 4 key steps: Curiosity, Concentration, Thinking Companions, and Books & Digital Content."
+    },
+    {
+      "note": "Process of Resourceful Thinking",
+      "type": "fill",
+      "q": "Complete the intellectual maxim in Slide 15: 'No ONE ___ has monopoly of knowledge.'",
+      "accepted": [
+        "Brain",
+        "brain"
+      ],
+      "display": "Brain",
+      "explain": "Slide 15: 'No ONE BRAIN has monopoly of knowledge.'"
+    },
+    {
+      "note": "Power Wisdom Habits",
+      "type": "mcq",
+      "q": "Which biblical figure is highlighted as the supreme model of 'Meekness' (being teachable) in Slide 16?",
+      "options": [
+        "King Ahab",
+        "Moses (Most humble man on earth)",
+        "Goliath",
+        "Absalom"
+      ],
+      "correct": 1,
+      "explain": "Slide 16 pairs Meekness (Ps 25:9) with Moses: 'Most humble man on earth.'"
+    },
+    {
+      "note": "Power Wisdom Habits",
+      "type": "mcq",
+      "q": "Why is 'Joyfulness' described as a habit that guarantees wisdom flow (Isaiah 12:3)?",
+      "options": [
+        "Because joy causes students to ignore academic deadlines",
+        "Because joy ventilates the mind, keeping cognitive faculties open and receptive",
+        "Because joy is only experienced after graduation",
+        "Because anxiety sharpens mental faculties better than joy"
+      ],
+      "correct": 1,
+      "explain": "Slide 16 notes: 'Joy ventilates the mind (Isa. 12:3). Paul & Jesus: Joyful in all circumstances.'"
+    },
+    {
+      "note": "Power Wisdom Habits",
+      "type": "dnd",
+      "q": "Match each Power Wisdom Habit with its biblical exemplar or principle:",
+      "pairs": [
+        {
+          "left": "Uprightness",
+          "right": "Daniel & Joseph (Distinguished by character)"
+        },
+        {
+          "left": "Tenacity",
+          "right": "Nehemiah (Built wall despite opposition)"
+        },
+        {
+          "left": "Versatility",
+          "right": "Joseph (Multi-dimensional ability)"
+        },
+        {
+          "left": "Planning",
+          "right": "Prov. 24:3-4 (Failing to plan is planning to fail)"
+        }
+      ],
+      "explain": "Slides 16 & 17 identify these power wisdom habits and their scriptural champions."
+    },
+    {
+      "note": "Power Wisdom Habits",
+      "type": "fill",
+      "q": "Under the habit of Planning (Proverbs 24:3–4), complete the classic axiom: 'Failing to plan is planning to ___.'",
+      "accepted": [
+        "Fail",
+        "fail"
+      ],
+      "display": "Fail",
+      "explain": "The axiom is: 'Failing to plan is planning to fail.'"
+    },
+    {
+      "note": "Channels to Receive Intelligence",
+      "type": "mcq",
+      "q": "How many distinct channels to receive Supernatural Intelligence are outlined in Slide 18?",
+      "options": [
+        "3 Channels",
+        "5 Channels",
+        "7 Channels",
+        "12 Channels"
+      ],
+      "correct": 2,
+      "explain": "Slide 18 details '7 Channels to Receive Supernatural Intelligence'."
+    },
+    {
+      "note": "Channels to Receive Intelligence",
+      "type": "mcq",
+      "q": "How did King Solomon activate the channel of 'Love & Sacrifice' to receive supernatural wisdom (1 Kings 3:3–15)?",
+      "options": [
+        "He offered a token monetary donation",
+        "He offered 1,000 burnt offerings out of intense love for God, provoking a divine visitation",
+        "He conquered three neighboring countries by military force",
+        "He wrote an academic critique of Egyptian philosophy"
+      ],
+      "correct": 1,
+      "explain": "Solomon sacrificed 1,000 burnt offerings in Gibeon, moving God to appear to him and grant him unmatched wisdom."
+    },
+    {
+      "note": "Channels to Receive Intelligence",
+      "type": "mcq",
+      "q": "Which biblical pair illustrates the channel of 'Impartation through laying on of hands' (Deut 34:9)?",
+      "options": [
+        "David and Goliath",
+        "Moses and Joshua",
+        "Pharaoh and Joseph",
+        "Herod and Pilate"
+      ],
+      "correct": 1,
+      "explain": "Deut 34:9: 'And Joshua the son of Nun was full of the spirit of wisdom; for Moses had laid his hands upon him.'"
+    },
+    {
+      "note": "Channels to Receive Intelligence",
+      "type": "mcq",
+      "q": "Which channel did Elisha leverage to inherit a double portion of prophetic wisdom from Elijah (2 Kings 2:9)?",
+      "options": [
+        "Followership and loyal servanthood",
+        "Political bribery",
+        "Secular university education",
+        "Public rebellion"
+      ],
+      "correct": 0,
+      "explain": "Elisha operated through faithful followership and servanthood, serving Elijah until the chariot of fire took him."
+    },
+    {
+      "note": "Holy Spirit Connection",
+      "type": "mcq",
+      "q": "According to John 14:26, what role does the Holy Spirit play in accessing divine intelligence?",
+      "options": [
+        "He records demerits against academic delinquents",
+        "He is the Helper who will teach you all things and bring all things to your remembrance",
+        "He replaces the need to open any textbook",
+        "He only speaks in ancient Greek"
+      ],
+      "correct": 1,
+      "explain": "John 14:26: 'The Helper, the Holy Spirit... will teach you all things.'"
+    },
+    {
+      "note": "Holy Spirit Connection",
+      "type": "mcq",
+      "q": "What was the immediate consequence when Jesus returned 'in the power of the Spirit' (Luke 4:14)?",
+      "options": [
+        "His wisdom astonished everyone and His fame spread throughout all the region",
+        "He was rejected by all disciples immediately",
+        "He forgot all previous scriptural passages",
+        "He refused to speak to crowds"
+      ],
+      "correct": 0,
+      "explain": "Jesus operated in astonishment-producing wisdom after the Holy Spirit descended on Him."
+    },
+    {
+      "note": "Holy Spirit Connection",
+      "type": "fill",
+      "q": "Slide 19 reveals: 'The deeper your relationship with the Holy Spirit, the deeper your level of ___.'",
+      "accepted": [
+        "Insight",
+        "insight"
+      ],
+      "display": "Insight",
+      "explain": "Slide 19: 'The deeper your relationship with the Holy Spirit, the deeper your level of Insight.'"
+    },
+    {
+      "note": "Impartation Mechanisms",
+      "type": "mcq",
+      "q": "How can wisdom be imparted through 'Materials' according to 2 Timothy 4:13 and Daniel 9:2?",
+      "options": [
+        "By sleeping with textbooks under your pillow",
+        "By reading books and consuming digital content that capture the thoughts of great minds",
+        "By burning books and drinking the ash",
+        "By photocopying pages without reading them"
+      ],
+      "correct": 1,
+      "explain": "Daniel understood the duration of captivity 'by books' (Dan 9:2); Paul requested his parchments and books (2 Tim 4:13)."
+    },
+    {
+      "note": "Impartation Mechanisms",
+      "type": "mcq",
+      "q": "Complete the core insight in Slide 20 regarding wisdom: 'WISDOM is not a gift but a choice — It is earned; it is...'",
+      "options": [
+        "...purchased with gold.'",
+        "...searched out.'",
+        "...given only to monarchs.'",
+        "...accidental in nature.'"
+      ],
+      "correct": 1,
+      "explain": "Slide 20 declares: 'WISDOM is not a gift but a choice — It is earned; it is searched out.'"
+    },
+    {
+      "note": "Applied Scenarios",
+      "type": "mcq",
+      "q": "A biotechnology student faces a complex laboratory problem that senior researchers cannot crack. She wakes at 5:00 AM, prays Jeremiah 33:3, meditates on scriptures, and writes down fresh mental impressions. What principle is she activating?",
+      "options": [
+        "Relying on natural common sense alone",
+        "Leveraging early morning hours, prayer, and meditation as tools to access Supernatural Intelligence",
+        "Coasting through with minimal effort",
+        "Devilish occult wisdom"
+      ],
+      "correct": 1,
+      "explain": "She is using the specific tools of solitude, prayer, and scripture meditation to draw inspiration into her mind."
+    },
+    {
+      "note": "Applied Scenarios",
+      "type": "mcq",
+      "q": "A business student is stuck on a startup business model. He invites two principled, top-performing colleagues to brainstorm for two hours. Which step of resourceful thinking is he implementing?",
+      "options": [
+        "Curiosity only",
+        "Thinking Companions ('Iron sharpens iron')",
+        "Passive Daydreaming",
+        "Devilish consultation"
+      ],
+      "correct": 1,
+      "explain": "Engaging sharp colleagues embodies 'Thinking Companions → Iron sharpens iron.'"
+    },
+    {
+      "note": "Applied Scenarios",
+      "type": "mcq",
+      "q": "An architecture student loses her final design project file due to a hard drive crash 24 hours before presentation. Instead of despairing, she applies the 'Positive Side of Problems' principle. How will she act?",
+      "options": [
+        "Weep uncontrollably and refuse to attend university for three weeks",
+        "Allow the crisis to shake her mental faculties, ignite intense concentration, and redesign an even superior, more refined concept",
+        "Accuse her roommates of sorcery",
+        "Forge a colleague's drawing and present it as her own"
+      ],
+      "correct": 1,
+      "explain": "Problems are catalysts: they shake faculties, trigger creative reactions, and provoke solutions, as seen in the Prodigal Son's breakthrough."
+    },
+    {
+      "note": "Channels to Receive Intelligence",
+      "type": "dropdown",
+      "q": "James chapter 1 verse 5 instructs: 'If any of you lack wisdom, let him ask of ___, that giveth to all men liberally.'",
+      "options": [
+        "God",
+        "Government",
+        "Nature",
+        "Philosophers"
+      ],
+      "correct": 0,
+      "explain": "James 1:5 instructs believers to ask directly of God in faith."
+    },
+    {
+      "note": "The Student's Declaration",
+      "type": "fill",
+      "q": "Complete the bold student declaration: 'I solve Impossible Problems for Kings and Nations. Kings bow to ___ me!'",
+      "accepted": [
+        "Worship",
+        "worship",
+        "Honor",
+        "honor"
+      ],
+      "display": "Worship",
+      "explain": "Slide 22 concludes with the declaration: 'I solve Impossible Problems for Kings and Nations. Kings bow to Worship me!'"
+    },
+    {
+      "note": "Power Wisdom Habits",
+      "type": "mcq",
+      "q": "How did Nehemiah exemplify the power habit of 'Tenacity'?",
+      "options": [
+        "He abandoned Jerusalem when Sanballat and Tobiah threatened him",
+        "He remained uncompromised in his commitment, building the wall with a trowel in one hand and a weapon in the other despite fierce opposition",
+        "He paid heavy taxes to Persian invaders",
+        "He refused to plan his logistics"
+      ],
+      "correct": 1,
+      "explain": "Nehemiah exhibited tenacity by refusing intimidation and completing Jerusalem's wall against severe odds."
+    },
+    {
+      "note": "Process of Resourceful Thinking",
+      "type": "mcq",
+      "q": "What is the primary role of 'Curiosity' in the 4-step thinking process?",
+      "options": [
+        "Prying into the private marital affairs of neighbors",
+        "An insatiable intellectual hunger to interrogate systems and discover the WHY and the HOW",
+        "Flipping through social media entertainment reels",
+        "Questioning the existence of moral laws"
+      ],
+      "correct": 1,
+      "explain": "Curiosity is the desire to know WHY things work and HOW they can be improved."
+    },
+    {
+      "note": "Conclusion & Recap",
+      "type": "mcq",
+      "q": "What four summary truths conclude the entire Supernatural Intelligence lecture in Slide 23?",
+      "options": [
+        "Money is everything; Physical power rules; Certificates guarantee success; Luck governs destiny",
+        "Wisdom is the master key to exploits; Your mind is your most valuable asset; Inspiration > Exertion; God gives wisdom generously",
+        "Avoid reading; Sleep 14 hours daily; Isolate from everyone; Complain about hardship",
+        "Technical skill is worthless; Character is optional; Universities are useless; Wealth is evil"
+      ],
+      "correct": 1,
+      "explain": "Slide 23 recap: Wisdom is the master key to exploits; Your mind is your most valuable asset; Inspiration > Exertion; God gives wisdom generously."
+    }
+  ]
+}
