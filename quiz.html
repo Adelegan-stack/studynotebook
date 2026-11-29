@@ -24,7 +24,7 @@
       </div>
       <div style="text-align:right;">
         <div id="timerContainer" class="timer-badge" style="display:none;">
-          <span>â³</span> <span id="timerText">00:00</span>
+          <span>⏳</span> <span id="timerText">00:00</span>
         </div>
       </div>
     </div>
@@ -52,7 +52,7 @@
       </div>
 
       <div>
-        <a id="exitQuizBtn" href="dashboard.html" class="btn ghost" style="padding:5px 12px; font-size:11px;">â† Exit to Course</a>
+        <a id="exitQuizBtn" href="dashboard.html" class="btn ghost" style="padding:5px 12px; font-size:11px;">← Exit to Course</a>
       </div>
     </div>
 
@@ -91,12 +91,12 @@
       <!-- Navigation & Action Buttons -->
       <div class="actions">
         <div class="leftactions">
-          <button class="btn ghost" id="prevBtn" onclick="goPrev()">â† Back</button>
-          <button class="btn ghost" id="flagBtn" onclick="toggleFlag()">âš‘ Flag Question</button>
+          <button class="btn ghost" id="prevBtn" onclick="goPrev()">← Back</button>
+          <button class="btn ghost" id="flagBtn" onclick="toggleFlag()">⚑ Flag Question</button>
         </div>
         <div class="rightactions">
           <button class="btn ghost" id="checkBtn" onclick="checkCurrentAnswer()" style="display:none;">Check Answer</button>
-          <button class="btn primary" id="nextBtn" onclick="goNext()">Next Question â†’</button>
+          <button class="btn primary" id="nextBtn" onclick="goNext()">Next Question →</button>
           <button class="btn finish-btn" id="finishBtn" onclick="confirmEndQuiz()">End Quiz & Submit</button>
         </div>
       </div>
@@ -104,8 +104,8 @@
       <!-- Keyboard Shortcuts Bar -->
       <div class="kb-hints">
         <span><kbd>A</kbd>-<kbd>E</kbd> Select option</span>
-        <span><kbd>â†’</kbd> / <kbd>Enter</kbd> Next</span>
-        <span><kbd>â†</kbd> Back</span>
+        <span><kbd>→</kbd> / <kbd>Enter</kbd> Next</span>
+        <span><kbd>←</kbd> Back</span>
         <span><kbd>F</kbd> Flag</span>
       </div>
     </div>
@@ -113,14 +113,14 @@
     <!-- Bottom Question Index & Navigator -->
     <div class="bottom-nav-box" id="bottomNav">
       <div class="bottom-nav-header">
-        <h3>Index â€” Jump to Question</h3>
+        <h3>Index — Jump to Question</h3>
         <span style="font-family:'JetBrains Mono', monospace; font-size:11px; color:var(--ink-soft);" id="navStats"></span>
       </div>
       <div class="legend">
         <span><span class="dot" style="background:var(--paper-soft);border:1.3px solid var(--rule);"></span>Unanswered</span>
         <span><span class="dot" style="background:var(--ink);border:1.3px solid var(--ink);"></span>Answered (Filled)</span>
         <span><span class="dot" style="background:var(--mark);border:1.3px solid var(--ink);"></span>Current</span>
-        <span><span class="dot" style="background:var(--flag-bg);border:1.3px solid var(--flag);"></span>Flagged (âš‘)</span>
+        <span><span class="dot" style="background:var(--flag-bg);border:1.3px solid var(--flag);"></span>Flagged (⚑)</span>
         <span id="practiceLegend" style="display:none;"><span class="dot" style="background:var(--sage-bg);border:1.3px solid var(--sage);"></span>Correct</span>
       </div>
       <div class="grid-nav" id="gridNav"></div>
@@ -132,7 +132,7 @@
     <div class="resultcard">
       <div class="eyebrow" style="color:var(--ink-soft); font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.1em; text-transform:uppercase;">Dossier Evaluation Record</div>
       <div class="bigscore" id="finalScore">0 / 0</div>
-      <div class="pct" id="finalPct">0% Score Â· Completed in <span id="timeSpent">0m</span></div>
+      <div class="pct" id="finalPct">0% Score · Completed in <span id="timeSpent">0m</span></div>
       
       <!-- Cozy Journaling Feedback Note -->
       <div class="journal-note" id="journalNote">
@@ -154,7 +154,7 @@
     </div>
   </div>
 
-  <footer class="foot">Study Hub Â· Dedicated Personal Learning Environment</footer>
+  <footer class="foot">Study Hub · Dedicated Personal Learning Environment</footer>
 </div>
 
 <!-- Lightbox Modal for Question Images -->
@@ -166,6 +166,3 @@
 <script src="assets/js/engine.js"></script>
 </body>
 </html>
-
-
-
