@@ -1,0 +1,128 @@
+{
+  "code": "DLD111",
+  "title": "Introduction to Leadership Development",
+  "description": "Foundations of leadership, biblical leadership principles, visionary leadership, strategic leadership, and the transition from management to leadership.",
+  "weeks": [
+    {
+      "week": 1,
+      "title": "Leadership Redefined (Based on Dr. David Oyedepo's Teachings)",
+      "materials": [
+        {
+          "title": "DLD111 Lecture 1 Slides (Azubuike Ezenwoke, PhD)",
+          "file": "data/courses/DLD111/materials/DLD111_LectureOne.pdf",
+          "type": "pdf"
+        }
+      ],
+      "cheatsheets": [
+        {
+          "title": "Leadership Redefined — Complete High-Yield Cheatsheet",
+          "file": "data/courses/DLD111/cheatsheets/week1_cheatsheet.md",
+          "type": "md"
+        }
+      ],
+      "quizzes": [
+        {
+          "title": "Lecture 1: Leadership Redefined Comprehensive Assessment",
+          "quiz": "quiz1"
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "title": "Timeless Foundation for Leadership (Biblical Principles)",
+      "materials": [
+        {
+          "title": "DLD111 Lecture 2 Slides (Pst David Oyedepo Jnr)",
+          "file": "data/courses/DLD111/materials/DLD111_LectureTwo.pdf",
+          "type": "pdf"
+        }
+      ],
+      "cheatsheets": [
+        {
+          "title": "Timeless Foundation for Leadership — Complete High-Yield Cheatsheet",
+          "file": "data/courses/DLD111/cheatsheets/week2_cheatsheet.md",
+          "type": "md"
+        }
+      ],
+      "quizzes": [
+        {
+          "title": "Lecture 2: Timeless Foundation for Leadership Assessment",
+          "quiz": "quiz2"
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "title": "Visionary Leadership",
+      "materials": [
+        {
+          "title": "DLD111 Lecture 3 Slides (Prof. Abiodun H. Adebayo)",
+          "file": "data/courses/DLD111/materials/DLD111_LectureThree.pdf",
+          "type": "pdf"
+        }
+      ],
+      "cheatsheets": [
+        {
+          "title": "Visionary Leadership — Complete High-Yield Cheatsheet",
+          "file": "data/courses/DLD111/cheatsheets/week3_cheatsheet.md",
+          "type": "md"
+        }
+      ],
+      "quizzes": [
+        {
+          "title": "Lecture 3: Visionary Leadership Comprehensive Assessment",
+          "quiz": "quiz3"
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "title": "Principles of Strategic Leadership",
+      "materials": [
+        {
+          "title": "DLD111 Lecture 4 Slides (Prof. Timothy Anake)",
+          "file": "data/courses/DLD111/materials/DLD111_LectureFour.pdf",
+          "type": "pdf"
+        }
+      ],
+      "cheatsheets": [
+        {
+          "title": "Principles of Strategic Leadership — Complete High-Yield Cheatsheet",
+          "file": "data/courses/DLD111/cheatsheets/week4_cheatsheet.md",
+          "type": "md"
+        }
+      ],
+      "quizzes": [
+        {
+          "title": "Lecture 4: Strategic Leadership Comprehensive Assessment",
+          "quiz": "quiz4"
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "title": "From Management to Leadership",
+      "materials": [
+        {
+          "title": "DLD111 Lecture 5 Slides (Dr. Adedayo Odukoya)",
+          "file": "data/courses/DLD111/materials/DLD111_LectureFive.pdf",
+          "type": "pdf"
+        }
+      ],
+      "cheatsheets": [
+        {
+          "title": "From Management to Leadership — Complete High-Yield Cheatsheet",
+          "file": "data/courses/DLD111/cheatsheets/week5_cheatsheet.md",
+          "type": "md"
+        }
+      ],
+      "quizzes": [
+        {
+          "title": "Lecture 5: From Management to Leadership Assessment",
+          "quiz": "quiz5"
+        }
+      ]
+    }
+  ],
+  "pastQuestions": []
+}

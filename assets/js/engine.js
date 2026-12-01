@@ -614,8 +614,14 @@ function showPracticeFeedback(q, ans) {
     isCorrect = checkFillCorrectness(q, ans);
     correctText = q.display || (q.accepted ? q.accepted[0] : '');
   } else if (qType === 'dropdown') {
-    isCorrect = (ans === q.correct);
-    correctText = q.correct || '';
+    const expected = (typeof q.correct === 'number' && q.options) ? q.options[q.correct] : q.correct;
+    isCorrect = (ans === expected);
+    correctText = expected || '';
+  } else if (qType === 'dnd' || qType === 'matching') {
+    const pairs = q.pairs || [];
+    const matches = ans || {};
+    isCorrect = pairs.length > 0 && pairs.every(p => matches[p.left] === p.right);
+    correctText = pairs.map(p => `${p.left} → ${p.right}`).join('; ');
   } else if (qType === 'theory') {
     isCorrect = true; // Theory is self-evaluated
     correctText = q.modelAnswer || q.explain || 'Self-assessed response.';
@@ -752,7 +758,8 @@ function endQuiz() {
       } else if (qType === 'fill') {
         if (checkFillCorrectness(q, userAns)) isCorrect = true;
       } else if (qType === 'dropdown') {
-        if (userAns === q.correct) isCorrect = true;
+        const expected = (typeof q.correct === 'number' && q.options) ? q.options[q.correct] : q.correct;
+        if (userAns === expected) isCorrect = true;
       } else if (qType === 'dnd' || qType === 'matching') {
         const pairs = q.pairs || [];
         const matches = userAns || {};
@@ -900,9 +907,18 @@ function buildReviewList() {
       correctAnsText = q.display || (q.accepted ? q.accepted.join(' / ') : '');
       isCorrect = checkFillCorrectness(q, userAns);
     } else if (qType === 'dropdown') {
+      const expected = (typeof q.correct === 'number' && q.options) ? q.options[q.correct] : q.correct;
       userAnsText = userAns || 'No Answer Given';
-      correctAnsText = q.correct || '';
-      isCorrect = (userAns === q.correct);
+      correctAnsText = expected || '';
+      isCorrect = (userAns === expected);
+    } else if (qType === 'dnd' || qType === 'matching') {
+      const pairs = q.pairs || [];
+      const matches = userAns || {};
+      userAnsText = Object.keys(matches).length > 0
+        ? pairs.map(p => `${p.left} → ${matches[p.left] || '—'}`).join('; ')
+        : 'No Matches Selected';
+      correctAnsText = pairs.map(p => `${p.left} → ${p.right}`).join('; ');
+      isCorrect = pairs.length > 0 && pairs.every(p => matches[p.left] === p.right);
     } else if (qType === 'theory') {
       userAnsText = userAns || 'No written response';
       correctAnsText = q.modelAnswer || q.explain || 'Self-assessed';

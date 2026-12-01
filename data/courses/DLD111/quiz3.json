@@ -1,0 +1,556 @@
+{
+  "meta": {
+    "title": "DLD111 Lecture 3: Visionary Leadership Assessment",
+    "description": "Comprehensive assessment covering dimensions of vision, Purpose-Vision connection, 8 essential qualities of visionary leaders, Abraham/Joseph/Moses profiles, Habakkuk principle, and Peter Drucker/Emerson insights.",
+    "timeMinutes": 30
+  },
+  "questions": [
+    {
+      "note": "What is Vision?",
+      "type": "mcq",
+      "q": "Which three key dimensions define 'Vision' in Prof. Abiodun Adebayo's lecture?",
+      "options": [
+        "Wealth, Fame, and Political Power",
+        "Foresight, A Clear and Inspiring Mental Image, and Divine Insight into God's Plan",
+        "Nostalgia, Physical Sight, and Short-term Budgets",
+        "Memorization, Routine, and Compliance"
+      ],
+      "correct": 1,
+      "explain": "Slide 4 defines Vision across three dimensions: Foresight, Clear & Inspiring Mental Image, and Divine Insight into God's Plan."
+    },
+    {
+      "note": "Why Vision Matters",
+      "type": "fill",
+      "q": "Proverbs 29:18 warns: 'Where there is no ___, the people perish.'",
+      "accepted": [
+        "Vision",
+        "vision"
+      ],
+      "display": "Vision",
+      "explain": "Slide 5 emphasizes that vision is essential, not optional; without it, people drift and organizations stagnate."
+    },
+    {
+      "note": "Why Vision Matters",
+      "type": "dnd",
+      "q": "Contrast organizational states 'Without Vision' versus 'With Vision' (Slide 5):",
+      "pairs": [
+        {
+          "left": "Without Vision — People",
+          "right": "Drift aimlessly"
+        },
+        {
+          "left": "Without Vision — Organizations",
+          "right": "Stagnate & potential stays untapped"
+        },
+        {
+          "left": "With Vision — Direction & Energy",
+          "right": "Clear direction & focused energy"
+        },
+        {
+          "left": "With Vision — Outcome",
+          "right": "Purpose drives action & legacy created"
+        }
+      ],
+      "explain": "Without vision, people drift and stagnate; with vision, direction is clear, energy is focused, and legacy is created."
+    },
+    {
+      "note": "Who is a Leader?",
+      "type": "mcq",
+      "q": "What 'Key Insight' does Slide 6 give about the fundamental nature of leadership?",
+      "options": [
+        "Leadership is fundamentally about commanding obedience and accumulating accolades",
+        "Leadership is fundamentally about serving and meeting needs, not just achieving goals",
+        "Leadership is strictly about holding an executive title",
+        "Leadership is about avoiding interpersonal involvement"
+      ],
+      "correct": 1,
+      "explain": "Slide 6: 'Key Insight: Leadership is fundamentally about serving and meeting needs, not just achieving goals.'"
+    },
+    {
+      "note": "Visionary Leadership Defined",
+      "type": "mcq",
+      "q": "Which four behavioral traits describe a Visionary Leader on Slide 7?",
+      "options": [
+        "Backward-looking, Traditional, Risk-averse, Profit-obsessed",
+        "Forward-thinking, Innovative, Risk-taking (calculated), and Purpose-driven",
+        "Passive, Routine-bound, Indecisive, Status-driven",
+        "Authoritarian, Secretive, Stubborn, Short-sighted"
+      ],
+      "correct": 1,
+      "explain": "Slide 7 highlights: Forward-thinking, Innovative, Risk-taking, and Purpose-driven."
+    },
+    {
+      "note": "Purpose-Vision Connection",
+      "type": "fill",
+      "q": "Complete the Purpose-Vision formula (Slide 8): Divine Purpose → Divine Revelation → Personal ___ → Purposeful Action.",
+      "accepted": [
+        "Vision",
+        "vision"
+      ],
+      "display": "Vision",
+      "explain": "Man's vision is derived from his God-given purpose (Genesis 1:26–31) and discovered via divine revelation."
+    },
+    {
+      "note": "Certainty of Vision",
+      "type": "mcq",
+      "q": "How does 1 Corinthians 14:8 ('For if the trumpet give an uncertain sound, who shall prepare himself to the battle?') apply to visionary leadership?",
+      "options": [
+        "Leaders must learn to play brass instruments",
+        "Clarity of vision is essential for mobilization; an unclear vision cannot inspire confidence or commitment",
+        "Followers should fight without knowing the mission",
+        "Vague, ambiguous goals motivate teams best"
+      ],
+      "correct": 1,
+      "explain": "Slide 9 explains that just as soldiers need a clear trumpet call, followers need a clear vision to align efforts."
+    },
+    {
+      "note": "8 Essential Qualities",
+      "type": "mcq",
+      "q": "How many Essential Qualities (Characteristics) of Visionary Leaders are outlined on Slide 10?",
+      "options": [
+        "4 Qualities",
+        "6 Qualities",
+        "8 Qualities",
+        "12 Qualities"
+      ],
+      "correct": 2,
+      "explain": "Slide 10 lists 8 qualities: Clear Vision, Inspiration, Innovation, Strategic Thinking, Effective Communication, Empowerment, Adaptability, Long-Term Focus."
+    },
+    {
+      "note": "Characteristic #1: Clear Vision",
+      "type": "mcq",
+      "q": "Who authored the famous quote on Slide 11: 'The world steps aside for the man who knows where he is going'?",
+      "options": [
+        "Steve Jobs",
+        "James Allen",
+        "Ralph Waldo Emerson",
+        "Peter F. Drucker"
+      ],
+      "correct": 1,
+      "explain": "Slide 11 pairs James Allen's quote with Dr. David Oyedepo's 'This is not what I saw, when I see what I saw I will know it.'"
+    },
+    {
+      "note": "Characteristic #1: Clear Vision",
+      "type": "fill",
+      "q": "According to Slide 12, possessing no iota of doubt, operating with no guesswork, and exuding compelling confidence creates ___ Leadership.",
+      "accepted": [
+        "Magnetic",
+        "magnetic"
+      ],
+      "display": "Magnetic",
+      "explain": "Slide 12 concludes: 'Result: Clear vision creates Magnetic Leadership.'"
+    },
+    {
+      "note": "Characteristic #2: Inspiration",
+      "type": "mcq",
+      "q": "What is the 'Critical Principle' regarding Inspiration on Slide 13 (citing Job 32:8)?",
+      "options": [
+        "Fake enthusiasm until followers believe it",
+        "Only the INSPIRED can INSPIRE — inspiration flows from a life connected to the divine source",
+        "Inspiration is purely genetic",
+        "Fear is more effective than inspiration"
+      ],
+      "correct": 1,
+      "explain": "You cannot give what you do not have: 'Only the INSPIRED can INSPIRE.'"
+    },
+    {
+      "note": "Characteristic #3: Innovation",
+      "type": "mcq",
+      "q": "Which two quotes/scriptures anchor Characteristic #3 (Innovation) on Slide 15?",
+      "options": [
+        "Luke 14:28 and Peter Drucker",
+        "Proverbs 8:12 ('witty inventions') and Steve Jobs ('Innovation distinguishes between a leader and a follower')",
+        "Habakkuk 2:2 and Jim Rohn",
+        "Hebrews 12:2 and John Quincy Adams"
+      ],
+      "correct": 1,
+      "explain": "Slide 15 pairs Proverbs 8:12 ('find out knowledge of witty inventions') with Steve Jobs' famous distinction."
+    },
+    {
+      "note": "Characteristic #3: Innovation",
+      "type": "mcq",
+      "q": "How is 'Innovation' specifically defined on Slide 15?",
+      "options": [
+        "Copying competitors' exact products blindly",
+        "The capacity to bring SOMETHING NEW from old and improve on the existing",
+        "Rejecting every traditional principle regardless of value",
+        "Purchasing expensive software every month"
+      ],
+      "correct": 1,
+      "explain": "Innovation is 'The capacity to bring SOMETHING NEW from old and improve on the existing.'"
+    },
+    {
+      "note": "Characteristic #4: Strategic Thinking",
+      "type": "dnd",
+      "q": "Complete the two strategic equations from Slide 18:",
+      "pairs": [
+        {
+          "left": "Vision without STRATEGY",
+          "right": "Dream"
+        },
+        {
+          "left": "Strategy without VISION",
+          "right": "Aimless planning"
+        }
+      ],
+      "explain": "Slide 18 warns: Vision without strategy is just a dream; strategy without vision is aimless planning."
+    },
+    {
+      "note": "Characteristic #4: Strategic Thinking",
+      "type": "mcq",
+      "q": "What warning does Proverbs 21:5 (NIV) give under Strategic Thinking on Slide 17?",
+      "options": [
+        "Haste leads to quick wealth",
+        "The plans of the diligent lead to profit as surely as haste leads to poverty",
+        "Counting the cost wastes valuable time",
+        "Strategic plans prevent divine miracles"
+      ],
+      "correct": 1,
+      "explain": "Slide 17 emphasizes counting the cost (Luke 14:28–29) and diligent planning over hasty action (Proverbs 21:5)."
+    },
+    {
+      "note": "Characteristic #5: Communication",
+      "type": "dnd",
+      "q": "Match the three critical elements of 'The Habakkuk Principle' (Habakkuk 2:2, Slide 20) with their meanings:",
+      "pairs": [
+        {
+          "left": "Write it DOWN",
+          "right": "Document vision clearly, not just verbalized"
+        },
+        {
+          "left": "Make it PLAIN",
+          "right": "Ensure clarity; avoid complex or confusing language"
+        },
+        {
+          "left": "Ensure MOBILITY",
+          "right": "'That he may run who reads it' — inspire immediate action"
+        }
+      ],
+      "explain": "The Habakkuk Principle (Hab 2:2): Write it down, Make it plain, Ensure mobility."
+    },
+    {
+      "note": "Characteristic #5: Communication",
+      "type": "mcq",
+      "q": "Which of the following is NOT one of the '5 Keys to Effective Communication' listed on Slide 21?",
+      "options": [
+        "Clear & Consistent",
+        "Multi-Channel & Two-Way",
+        "Contextually Adapted",
+        "Cryptic & Exclusive to Senior Staff"
+      ],
+      "correct": 3,
+      "explain": "The 5 keys are: Clear, Consistent, Multi-Channel, Two-Way (listening as well as speaking), and Contextually Adapted."
+    },
+    {
+      "note": "Characteristic #6: Empowerment",
+      "type": "mcq",
+      "q": "How did King David exemplify Empowerment in 1 Samuel 22:1–2 (Slide 22)?",
+      "options": [
+        "He rejected anyone with personal debts",
+        "He transformed distressed, indebted, and discontented men into mighty warriors",
+        "He fought all battles entirely alone",
+        "He only recruited wealthy nobles"
+      ],
+      "correct": 1,
+      "explain": "Slide 22: 'Visionary leaders don't leave people the same way they found them' — David transformed distressed men into mighty warriors."
+    },
+    {
+      "note": "Characteristic #6: Empowerment",
+      "type": "mcq",
+      "q": "Who stated: 'A good objective of leadership is to help those who are doing poorly to do well and to help those who are doing well to do even better'?",
+      "options": [
+        "John Quincy Adams",
+        "Jim Rohn",
+        "Peter F. Drucker",
+        "James Allen"
+      ],
+      "correct": 1,
+      "explain": "Slide 23 quotes Jim Rohn alongside John Quincy Adams ('inspire others to dream more, learn more, do more and become more')."
+    },
+    {
+      "note": "Characteristic #6: Empowerment",
+      "type": "dnd",
+      "q": "Match each of the '5 Key Elements of Empowerment' (Slide 24) with its core action:",
+      "pairs": [
+        {
+          "left": "Delegation",
+          "right": "Entrusting meaningful responsibilities"
+        },
+        {
+          "left": "Authority Transfer",
+          "right": "Giving power to make decisions, not just tasks"
+        },
+        {
+          "left": "Resource Provision",
+          "right": "Ensuring tools, training, and support"
+        },
+        {
+          "left": "Trust Building",
+          "right": "Creating safety for initiative and learning"
+        }
+      ],
+      "explain": "The 5 elements are Delegation, Authority Transfer, Resource Provision, Development Focus, and Trust Building."
+    },
+    {
+      "note": "Characteristic #7: Adaptability",
+      "type": "fill",
+      "q": "Under Characteristic #7 (Adaptability, 1 Cor 9:20–22), a visionary leader is 'Goal-driven but method-___.'",
+      "accepted": [
+        "Flexible",
+        "flexible"
+      ],
+      "display": "Flexible",
+      "explain": "Slide 25: 'Key Truth: Goal-driven but method-flexible.'"
+    },
+    {
+      "note": "Characteristic #7: Adaptability",
+      "type": "mcq",
+      "q": "What characterizes Paul's 'strategic adaptability' in 1 Corinthians 9:20–22 (Slide 26)?",
+      "options": [
+        "Changing his core gospel message whenever audiences objected",
+        "Adjusting tactics to relate to Jews, Gentiles, and the weak WITHOUT ever compromising his core message or values",
+        "Refusing to engage with non-Jewish cultures",
+        "Abandoning his mission whenever opposition arose"
+      ],
+      "correct": 1,
+      "explain": "Slide 26: 'Adjusting tactics without abandoning strategy; Modifying methods without compromising mission.'"
+    },
+    {
+      "note": "Characteristic #8: Long-Term Focus",
+      "type": "mcq",
+      "q": "How did Jesus demonstrate perfect Long-Term Focus according to Hebrews 12:2 (Slide 28)?",
+      "options": [
+        "He avoided all suffering to protect short-term popularity",
+        "He saw beyond the cross to the resurrection, endured temporary suffering for eternal gain, and kept the joy set before Him in view",
+        "He abandoned His mission when opposed by Pharisees",
+        "He focused exclusively on political overthrow of Rome"
+      ],
+      "correct": 1,
+      "explain": "Slide 28: 'Principle: Keep the end goal constantly in view.'"
+    },
+    {
+      "note": "Benefits of Long-Term Focus",
+      "type": "mcq",
+      "q": "Which of the following is a listed benefit of Long-Term Focus on Slide 29?",
+      "options": [
+        "Reactive panic during temporary downturns",
+        "Strategic Decision-Making, Resilience in Adversity, Wise Resource Allocation, Team Stability, and Legacy Creation",
+        "Elimination of all team communication",
+        "Focus strictly on daily short-term thrills"
+      ],
+      "correct": 1,
+      "explain": "Slide 29 lists all five: Strategic Decision-Making, Resilience in Adversity, Resource Allocation, Team Stability, and Legacy Creation."
+    },
+    {
+      "note": "Biblical Examples",
+      "type": "dnd",
+      "q": "Match each biblical visionary leader with his title and core achievement (Slides 30–36):",
+      "pairs": [
+        {
+          "left": "Abraham — Pioneer of Faith",
+          "right": "Organized 318 men; left homeland without knowing destination; trans-generational legacy"
+        },
+        {
+          "left": "Joseph — Strategic Administrator",
+          "right": "Managed Egypt's economy; 7-year famine preparation plan; cross-cultural leader"
+        },
+        {
+          "left": "Moses — Transformational Liberator",
+          "right": "40-year unwavering journey; learned from Jethro; multi-tiered leadership"
+        }
+      ],
+      "explain": "Abraham (Pioneer), Joseph (Strategic Administrator), and Moses (Transformational Liberator)."
+    },
+    {
+      "note": "Biblical Examples: Abraham",
+      "type": "fill",
+      "q": "Showing strategic capability and empowerment, Abraham organized ___ men born in his house to rescue Lot (Genesis 14:14–16).",
+      "accepted": [
+        "318",
+        "three hundred eighteen"
+      ],
+      "display": "318",
+      "explain": "Slide 32 notes Abraham organized 318 men—making warriors out of household servants."
+    },
+    {
+      "note": "Biblical Examples: Moses",
+      "type": "mcq",
+      "q": "Which characteristic of Moses on Slide 36 highlights his humility and openness to outside counsel?",
+      "options": [
+        "He ignored every advisor for 40 years",
+        "He learned from his father-in-law Jethro and created a multi-tiered leadership structure",
+        "He refused to delegate any disputes",
+        "He abandoned the Israelites at the Red Sea"
+      ],
+      "correct": 1,
+      "explain": "Slide 36 highlights that Moses 'Learned from father-in-law Jethro' and empowered a multi-tiered structure."
+    },
+    {
+      "note": "Shared Traits",
+      "type": "mcq",
+      "q": "Which trait was shared by Abraham, Joseph, and Moses before stepping into full leadership (Slide 37)?",
+      "options": [
+        "Instant promotion without trials",
+        "Character Formation — significant development before full leadership, plus a balance of faith and diligent action",
+        "Inherited political dynasties",
+        "Solo execution without developing others"
+      ],
+      "correct": 1,
+      "explain": "Slide 37 lists 8 shared traits: Divine Calling, Obedient Response, Character Formation, Strategic Capability, Long-Term Impact, Empowerment Focus, Faithfulness Under Pressure, Balance of Faith & Action."
+    },
+    {
+      "note": "Cultivating Personal Vision",
+      "type": "mcq",
+      "q": "In the 'Five Essential Steps' to cultivate personal vision (Slide 38), what does 'Environmental Scanning' mean?",
+      "options": [
+        "Checking weather forecasts daily",
+        "Understanding the context and needs of your sphere of influence",
+        "Only looking at your own internal feelings",
+        "Ignoring external market and community realities"
+      ],
+      "correct": 1,
+      "explain": "Slide 38 defines Environmental Scanning as understanding the context and needs of your sphere."
+    },
+    {
+      "note": "Building a Culture of Vision",
+      "type": "mcq",
+      "q": "Who authored the famous quote on Slide 40: 'Culture eats strategy for breakfast!'?",
+      "options": [
+        "Ralph Waldo Emerson",
+        "Peter F. Drucker",
+        "Steve Jobs",
+        "John Maxwell"
+      ],
+      "correct": 1,
+      "explain": "Slide 40 cites Peter F. Drucker: 'Culture eats strategy for breakfast!' alongside 5 elements of building a culture of vision."
+    },
+    {
+      "note": "Sustaining Vision",
+      "type": "mcq",
+      "q": "Which is the FIRST Victory Strategy listed on Slide 41 for sustaining vision through challenges?",
+      "options": [
+        "Abandon the mission temporarily",
+        "Reconnect with God as source (Spiritual Renewal)",
+        "Hide challenges from your team",
+        "Replace your core vision every month"
+      ],
+      "correct": 1,
+      "explain": "Slide 41 lists: Reconnect with God (Spiritual Renewal), Surround yourself with vision-sharers, Celebrate incremental progress, Keep long-term goal in view, and Adaptive Strategy."
+    },
+    {
+      "note": "The Pathfinder's Call",
+      "type": "fill",
+      "q": "Complete Ralph Waldo Emerson's Pathfinder quote (Slide 42): 'Do not follow where the path may lead. Go instead where there is no path and leave a ___.'",
+      "accepted": [
+        "Trail",
+        "trail"
+      ],
+      "display": "Trail",
+      "explain": "Be a Visionary Leader. Be a Pathfinder — go where there is no path and leave a trail."
+    },
+    {
+      "note": "Action Steps",
+      "type": "mcq",
+      "q": "Under 'Your Action Steps This Week' (Slide 44), how long should your initial written vision statement be?",
+      "options": [
+        "A 50-page legal thesis",
+        "1–2 clear sentences",
+        "A single buzzword",
+        "Never write it down; keep it secret"
+      ],
+      "correct": 1,
+      "explain": "Slide 44 recommends writing a vision statement of '1-2 clear sentences'."
+    },
+    {
+      "note": "Applied Scenarios",
+      "type": "mcq",
+      "q": "A campus tech club president announces at every meeting: 'We want to be great and do big things!' After a semester, members drift away and nothing is built. Which principle from Lecture 3 explains this failure?",
+      "options": [
+        "1 Corinthians 14:8 & Habakkuk 2:2 — An unclear, undocumented trumpet sound cannot mobilize action; vision must be written down and made plain",
+        "Too much delegation",
+        "Over-reliance on Peter Drucker's quote",
+        "Excessive strategic planning"
+      ],
+      "correct": 0,
+      "explain": "Without clear, plain documentation (Habakkuk 2:2) and clarity of direction (1 Cor 14:8), people drift and cannot align their efforts."
+    },
+    {
+      "note": "Applied Scenarios",
+      "type": "mcq",
+      "q": "Ada has a bold dream to eliminate food waste across university cafeterias, but has not analyzed costs, logistics, or timelines. Based on Slide 18, what is Ada's vision right now?",
+      "options": [
+        "Aimless planning",
+        "A Dream (Vision without Strategy = Dream)",
+        "Magnetic leadership",
+        "Complete strategic execution"
+      ],
+      "correct": 1,
+      "explain": "Slide 18: 'Vision without STRATEGY = Dream.' She must count the cost and plan diligently."
+    },
+    {
+      "note": "Applied Scenarios",
+      "type": "mcq",
+      "q": "During a severe economic downturn, a Christian outreach team switches from large stadium events to targeted digital mentorship and small community hubs, while preserving their exact core mission. Which quality are they practicing?",
+      "options": [
+        "Compromising their foundational values",
+        "Characteristic #7: Strategic Adaptability — adjusting tactics/methods while maintaining the core vision and mission",
+        "Short-term panic",
+        "Fixed mindset"
+      ],
+      "correct": 1,
+      "explain": "Like Apostle Paul (1 Cor 9:20–22), they are goal-driven yet method-flexible."
+    },
+    {
+      "note": "Applied Scenarios",
+      "type": "mcq",
+      "q": "A department director delegates a task to a junior officer but forbids the officer from making any small decisions without calling her first, and provides no training tools. Which elements of Empowerment (Slide 24) are missing?",
+      "options": [
+        "Authority Transfer, Resource Provision, and Trust Building",
+        "Foresight and Environmental Scanning",
+        "Storytelling and Word Pictures",
+        "Spiritual Renewal"
+      ],
+      "correct": 0,
+      "explain": "True empowerment requires Authority Transfer (decision power, not just tasks), Resource Provision (tools/training), and Trust Building."
+    },
+    {
+      "note": "Applied Scenarios",
+      "type": "mcq",
+      "q": "While designing a new software product, an engineering lead tells her team: 'Never question our 2010 architecture; it worked fine back then.' Which visionary quality is she suppressing?",
+      "options": [
+        "Long-Term Focus",
+        "Characteristic #3: Innovation — questioning existing paradigms and never being content with the status quo",
+        "Habakkuk Principle",
+        "Obedient Response"
+      ],
+      "correct": 1,
+      "explain": "Slide 16 states innovative leaders 'are never content with the status quo' and 'question existing paradigms'."
+    },
+    {
+      "note": "Communicating Vision",
+      "type": "dropdown",
+      "q": "To make a vision tangible and help audiences emotionally experience the future, leaders use stories and paint ___.",
+      "options": [
+        "word pictures",
+        "legal contracts",
+        "financial spreadsheets",
+        "complex jargon"
+      ],
+      "correct": "word pictures",
+      "explain": "Slide 39: 'Paint Word Pictures — Help people see and experience the future.'"
+    },
+    {
+      "note": "Communicating Vision",
+      "type": "mcq",
+      "q": "Why must a leader 'Repeat Consistently' across multiple channels when communicating vision (Slide 39)?",
+      "options": [
+        "Because people rarely retain or act on a strategic vision after hearing it only once",
+        "Because repetition eliminates the need to write it down",
+        "To fill empty meeting agendas",
+        "Because storytelling never works"
+      ],
+      "correct": 0,
+      "explain": "Consistent repetition across channels reinforces clarity, commitment, and alignment."
+    }
+  ]
+}

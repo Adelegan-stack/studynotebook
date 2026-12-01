@@ -1,0 +1,583 @@
+{
+  "meta": {
+    "title": "DLD111 Lecture 4: Principles of Strategic Leadership Assessment",
+    "description": "Comprehensive assessment on Prof. Timothy Anake's 10 principles of strategic leadership, Strategic vs Operational thinking, SMART goals, KPIs, Change leadership, Ethics, Stakeholders, and Simon Sinek's closing insight.",
+    "timeMinutes": 30
+  },
+  "questions": [
+    {
+      "note": "Definition",
+      "type": "mcq",
+      "q": "How does Prof. Timothy Anake define 'Strategic Leadership' on Slide 3?",
+      "options": [
+        "Enforcing daily attendance schedules in stable environments",
+        "The ability to influence others to make decisions that enhance an organization's long-term success, while managing change, uncertainty, and limited resources",
+        "Maximizing quarterly shareholder dividends regardless of moral cost",
+        "Predicting future stock prices with mathematical certainty"
+      ],
+      "correct": 1,
+      "explain": "Slide 3 defines Strategic Leadership as influencing decisions for long-term success while managing change, uncertainty, and limited resources."
+    },
+    {
+      "note": "Why Strategic Leadership Matters",
+      "type": "mcq",
+      "q": "According to Slide 4, what separates 'great leaders' from 'good managers'?",
+      "options": [
+        "Operational efficiency alone",
+        "Strategic thinking and the ability to balance TODAY and TOMORROW",
+        "Higher salaries",
+        "Avoiding disruption and change"
+      ],
+      "correct": 1,
+      "explain": "Slide 4 states: 'Strategic thinking separates great leaders from good managers' and leaders must balance TODAY and TOMORROW."
+    },
+    {
+      "note": "The 10 Principles Overview",
+      "type": "mcq",
+      "q": "How many core principles of strategic leadership form the framework of Lecture 4?",
+      "options": [
+        "5 Principles",
+        "7 Principles",
+        "10 Principles",
+        "12 Principles"
+      ],
+      "correct": 2,
+      "explain": "Slide 5 presents 'The 10 Principles Overview'."
+    },
+    {
+      "note": "Principle #1: Vision & Direction",
+      "type": "fill",
+      "q": "Under Principle #1 (Vision & Direction), Slide 7 warns: 'Without Vision, organizations ___.'",
+      "accepted": [
+        "Drift",
+        "drift"
+      ],
+      "display": "Drift",
+      "explain": "Vision gives purpose, provides direction when paths are unclear, motivates during challenges, and aligns decision-making."
+    },
+    {
+      "note": "Principle #1: From Vision to Action",
+      "type": "mcq",
+      "q": "How do good strategic leaders translate a grand vision into actionable goals (Slide 8)?",
+      "options": [
+        "Keep the vision abstract so staff can interpret it freely",
+        "Break down the grand vision, create concrete objectives & milestones, make it understandable/executable, and connect daily work to bigger purpose",
+        "Wait for market competitors to act first",
+        "Focus only on executive meetings"
+      ],
+      "correct": 1,
+      "explain": "Slide 8 outlines these 4 steps to move from vision to action."
+    },
+    {
+      "note": "Principle #2: Strategic vs Operational",
+      "type": "dnd",
+      "q": "Match each Operational Thinking attribute with its Strategic Thinking counterpart (Slide 10):",
+      "pairs": [
+        {
+          "left": "Operational: Focuses on today",
+          "right": "Strategic: Focuses on tomorrow"
+        },
+        {
+          "left": "Operational: How do we do it?",
+          "right": "Strategic: What should we do?"
+        },
+        {
+          "left": "Operational: Efficiency",
+          "right": "Strategic: Effectiveness"
+        },
+        {
+          "left": "Operational: Reactive",
+          "right": "Strategic: Proactive"
+        }
+      ],
+      "explain": "Slide 10 contrasts Operational (Today, How, Efficiency, Reactive) with Strategic (Tomorrow, What, Effectiveness, Proactive)."
+    },
+    {
+      "note": "Principle #2: Tools",
+      "type": "mcq",
+      "q": "What is 'Scenario Analysis' as a tool for strategic thinking on Slide 11?",
+      "options": [
+        "Predicting one exact future and ignoring all other possibilities",
+        "Asking 'What if...?', developing multiple possible futures, and preparing responses for each ('Don't predict—prepare')",
+        "Writing fictional novels for staff entertainment",
+        "Auditing past accounting ledgers only"
+      ],
+      "correct": 1,
+      "explain": "Slide 11 summarizes Scenario Analysis: 'What if...?' -> Develop multiple possible futures -> Prepare responses -> 'Don't predict—prepare'."
+    },
+    {
+      "note": "Principle #3: Alignment",
+      "type": "mcq",
+      "q": "Which of the following is a 'Common Problem' identified under The Alignment Challenge (Slide 13)?",
+      "options": [
+        "Employees having too much clarity on their goals",
+        "Great strategy paired with poor execution, people working hard on wrong things, resources spread too thin, and silos preventing coordination",
+        "Saying 'no' to non-strategic activities",
+        "Over-investment in strategic priorities"
+      ],
+      "correct": 1,
+      "explain": "Slide 13 lists poor execution, working hard on wrong things, thin resources, and organizational silos as the core alignment challenges."
+    },
+    {
+      "note": "Principle #3: Alignment",
+      "type": "fill",
+      "q": "To allocate resources strategically under Principle #3 (Slide 14), leaders must invest time, money, and talent strategically and say '___' to non-strategic activities.",
+      "accepted": [
+        "No",
+        "no"
+      ],
+      "display": "No",
+      "explain": "Strategic discipline requires saying 'no' to distractions and non-strategic activities."
+    },
+    {
+      "note": "Principle #4: Ethics",
+      "type": "mcq",
+      "q": "Why do ethics matter strategically according to Slide 16?",
+      "options": [
+        "Unethical shortcuts build lasting trust with customers",
+        "Short-term unethical gains destroy long-term success (customers leave, talent quits, regulators investigate, trust evaporates), whereas ethical behavior builds sustainable competitive advantage",
+        "Ethics only matter for non-profit charities",
+        "Regulators ignore unethical corporate leaders"
+      ],
+      "correct": 1,
+      "explain": "Slide 16: 'Short-term unethical gains destroy long-term success' and 'Ethical Behaviour builds sustainable competitive advantage.'"
+    },
+    {
+      "note": "Principle #4: Pillars of Ethics",
+      "type": "dnd",
+      "q": "Match each of the 4 Pillars of Ethical Leadership (Slide 17) with its definition:",
+      "pairs": [
+        {
+          "left": "Transparency",
+          "right": "Open communication about decisions"
+        },
+        {
+          "left": "Honesty",
+          "right": "Truthfulness, even when uncomfortable"
+        },
+        {
+          "left": "Fairness",
+          "right": "Treating all stakeholders equitably"
+        },
+        {
+          "left": "Accountability",
+          "right": "Taking responsibility for outcomes"
+        }
+      ],
+      "explain": "Slide 17 defines Transparency, Honesty, Fairness, and Accountability."
+    },
+    {
+      "note": "Principle #5: Change Leadership",
+      "type": "mcq",
+      "q": "According to Slide 19, what are the four primary reasons people resist organizational change?",
+      "options": [
+        "Higher pay, extra vacation, clear communication, and new offices",
+        "Fear of the Unknown, Loss of Competence in current roles, Disruption of Relationships, and Skepticism about necessity",
+        "Excessive training, abundant clarity, strong trust, and empathy",
+        "Too much stakeholder consultation"
+      ],
+      "correct": 1,
+      "explain": "Slide 19 identifies Fear of the Unknown, Loss of Competence, Disruption of Relationships, and Skepticism."
+    },
+    {
+      "note": "Principle #5: Change Leadership",
+      "type": "mcq",
+      "q": "When communicating through transitions (Slide 20), how should a strategic leader treat resistance and communication frequency?",
+      "options": [
+        "Dismiss resisters quietly and reduce meetings",
+        "Address resistance directly (don't dismiss it), explain WHY/WHAT/HOW/WHEN/WHO, and increase communication frequency dramatically",
+        "Wait until the transition finishes before explaining why it happened",
+        "Delegate all change announcements to anonymous memos"
+      ],
+      "correct": 1,
+      "explain": "Slides 19 & 20: Address resistance directly, explain the 5 W's/H, and increase communication frequency dramatically."
+    },
+    {
+      "note": "Principle #6: Strategic Communication",
+      "type": "dnd",
+      "q": "Match each of the '3 Powerful Tools' that bring strategy to life (Slide 23) with its function:",
+      "pairs": [
+        {
+          "left": "Stories",
+          "right": "Narratives illustrating principles in action"
+        },
+        {
+          "left": "Data",
+          "right": "Evidence showing why strategy matters"
+        },
+        {
+          "left": "Examples",
+          "right": "Concrete illustrations for daily work"
+        }
+      ],
+      "explain": "Slide 23 highlights Stories, Data, and Examples, reminding leaders: 'Listening is as important as speaking!'"
+    },
+    {
+      "note": "Principle #6: Strategic Communication",
+      "type": "mcq",
+      "q": "What three core principles govern Strategic Communication on Slide 22?",
+      "options": [
+        "Use complex jargon, state it once, and use only email",
+        "Keep it Simple, Be Consistent (repeat core messages), and Use Multiple Channels (town halls, emails, one-on-ones, videos)",
+        "Keep details secret, speak ambiguously, and limit channels",
+        "Rely strictly on formal legal contracts"
+      ],
+      "correct": 1,
+      "explain": "Slide 22 outlines: Keep it Simple, Be Consistent, Use Multiple Channels."
+    },
+    {
+      "note": "Principle #7: Collaboration & Empowerment",
+      "type": "mcq",
+      "q": "How does Principle #7 characterize Collaboration & Empowerment on Slide 24?",
+      "options": [
+        "Centralizing every decision at the top",
+        "Leveraging Collective Intelligence — empowering teams and diverse perspectives",
+        "Eliminating teamwork to foster individual rivalry",
+        "Ignoring dissenting opinions"
+      ],
+      "correct": 1,
+      "explain": "Slide 24: 'This is about Leveraging Collective Intelligence.'"
+    },
+    {
+      "note": "Principle #7: Why Empowerment Matters",
+      "type": "mcq",
+      "q": "According to Slide 25, what are the twin benefits of Delegation and Team Input?",
+      "options": [
+        "Delegation slows down execution; team input creates chaos",
+        "Delegation multiplies impact, develops future leaders, and frees you for strategic issues; team input reveals blind spots, challenges assumptions, and generates creative solutions",
+        "Delegation removes accountability from the leader",
+        "Team input guarantees unanimous agreement immediately"
+      ],
+      "correct": 1,
+      "explain": "Slide 25 details how delegation multiplies impact and team diversity uncovers blind spots and creative solutions."
+    },
+    {
+      "note": "Principle #8: SMART Goals",
+      "type": "dnd",
+      "q": "Match each letter of the 'SMART Goals' acronym (Slide 27) with its exact definition:",
+      "pairs": [
+        {
+          "left": "Specific",
+          "right": "Clearly defined outcomes"
+        },
+        {
+          "left": "Measurable",
+          "right": "Quantifiable indicators"
+        },
+        {
+          "left": "Achievable",
+          "right": "Challenging but realistic"
+        },
+        {
+          "left": "Relevant",
+          "right": "Aligned with strategic priorities"
+        }
+      ],
+      "explain": "S=Specific, M=Measurable, A=Achievable, R=Relevant, T=Time-bound (Clear deadlines)."
+    },
+    {
+      "note": "Principle #8: SMART Goals",
+      "type": "fill",
+      "q": "In the SMART Goals framework, the 'T' stands for ___-bound (having clear deadlines).",
+      "accepted": [
+        "Time",
+        "time"
+      ],
+      "display": "Time",
+      "explain": "Time-bound means setting clear deadlines."
+    },
+    {
+      "note": "Principle #8: KPIs & Learning Cycle",
+      "type": "mcq",
+      "q": "How are Key Performance Indicators (KPIs) described on Slide 28, and what is the danger of choosing too many metrics?",
+      "options": [
+        "KPIs are bureaucratic paperwork; more metrics always equal better clarity",
+        "KPIs are the vital signs of organizational health; too many metrics create confusion, while too few provide insufficient insight",
+        "KPIs only measure employee attendance",
+        "KPIs eliminate the need for review cycles"
+      ],
+      "correct": 1,
+      "explain": "Slide 28: KPIs are organizational vital signs; select a focused set reflecting strategic progress, not just activity."
+    },
+    {
+      "note": "Principle #8: Learning Cycle",
+      "type": "dropdown",
+      "q": "In Slide 28's Learning Cycle, after 'Review → Learn → Adjust → ___', the cycle loops back to 'Review'.",
+      "options": [
+        "Implement",
+        "Abandon",
+        "Celebrate",
+        "Delegate"
+      ],
+      "correct": "Implement",
+      "explain": "The Learning Cycle is: Review → Learn → Adjust → Implement → Review."
+    },
+    {
+      "note": "Principle #9: Innovation",
+      "type": "mcq",
+      "q": "Beyond creating breakthrough products, what else does 'The Innovation Mindset' encompass on Slide 30?",
+      "options": [
+        "Cutting salaries to save cash",
+        "Better ways to serve customers, improved processes, and creative problem-solving",
+        "Ignoring customer feedback",
+        "Copying competitors' advertisements"
+      ],
+      "correct": 1,
+      "explain": "Slide 30 emphasizes service improvements, process optimization, and creative problem-solving."
+    },
+    {
+      "note": "Principle #9: Calculated Risk-Taking",
+      "type": "mcq",
+      "q": "How does Slide 31 distinguish 'Calculated Risk-Taking' from 'reckless gambling'?",
+      "options": [
+        "Calculated risk-taking forbids any experimentation",
+        "Calculated risk-taking assesses risks intelligently, takes informed chances, limits downside exposure, and celebrates smart experiments even when they fail",
+        "Reckless gambling limits downside exposure",
+        "Calculated risk-taking punishes all failed experiments severely"
+      ],
+      "correct": 1,
+      "explain": "Slide 31: 'Small Improvements compound into major Competitive Advantages.'"
+    },
+    {
+      "note": "Principle #10: Stakeholders",
+      "type": "dnd",
+      "q": "Match each Stakeholder group with their primary competing interest (Slides 33–34):",
+      "pairs": [
+        {
+          "left": "Employees",
+          "right": "Job security"
+        },
+        {
+          "left": "Shareholders / Investors",
+          "right": "Financial returns"
+        },
+        {
+          "left": "Customers",
+          "right": "Low prices & value"
+        },
+        {
+          "left": "Communities",
+          "right": "Environmental protection"
+        }
+      ],
+      "explain": "Slide 34 illustrates how stakeholders want different things, requiring creative solutions that address multiple needs."
+    },
+    {
+      "note": "Principle #10: Stakeholders",
+      "type": "mcq",
+      "q": "Besides Employees, Customers, Investors, and Community, which two groups are listed on Slide 33 under 'Who Are Your Stakeholders?'",
+      "options": [
+        "Competitors and Critics",
+        "Suppliers (partners in value chain) and Regulators (government/regulatory bodies)",
+        "Celebrities and Journalists",
+        "Auditors and Tourists"
+      ],
+      "correct": 1,
+      "explain": "Slide 33 lists 6 stakeholder groups: Employees, Customers, Investors, Community, Suppliers, and Regulators."
+    },
+    {
+      "note": "The Strategic Framework",
+      "type": "dnd",
+      "q": "Group the 10 Principles into the 3 phases of 'The Strategic Leadership Framework' (Slide 35):",
+      "pairs": [
+        {
+          "left": "Vision & Strategic Thinking",
+          "right": "Foundation (Provide direction)"
+        },
+        {
+          "left": "Alignment & Communication",
+          "right": "Execution (Ensure understanding)"
+        },
+        {
+          "left": "Collaboration & Empowerment",
+          "right": "Execution (Create capability)"
+        },
+        {
+          "left": "Measurement, Ethics, Change & Stakeholders",
+          "right": "Sustainability (Improvement, value, adaptation)"
+        }
+      ],
+      "explain": "Slide 35 organizes the 10 principles into Foundation, Execution, and Sustainability."
+    },
+    {
+      "note": "Bringing It All Together",
+      "type": "mcq",
+      "q": "According to Slide 36, Strategic Leadership is:",
+      "options": [
+        "Purely an intuitive art with zero analytical rigor",
+        "Both Art and Science — requiring analytical thinking AND emotional intelligence, balancing long-term vision AND short-term execution, demanding bold decisions AND careful listening",
+        "Strictly reserved for CEOs over age 50",
+        "Mastered purely by reading slides once"
+      ],
+      "correct": 1,
+      "explain": "Slide 36 stresses Art + Science, analytical + EQ, long-term + short-term, bold decisions + careful listening; mastery comes through practice."
+    },
+    {
+      "note": "Conclusion",
+      "type": "mcq",
+      "q": "Who authored the closing quote on Slide 39: 'Leadership is not about being in charge. It is about taking care of those in your charge'?",
+      "options": [
+        "John Kotter",
+        "Simon Sinek",
+        "Satya Nadella",
+        "Peter Drucker"
+      ],
+      "correct": 1,
+      "explain": "Slide 39 features Simon Sinek's quote on leadership as care and stewardship."
+    },
+    {
+      "note": "Applied Scenarios",
+      "type": "mcq",
+      "q": "An e-commerce company holds an emergency meeting because website traffic dropped 30% today. One manager focuses solely on clearing today's server logs; the director asks 'What emerging consumer trends over the next 3 years will replace our current app?' Who is demonstrating Strategic Thinking?",
+      "options": [
+        "The manager fixing today's log",
+        "The director asking 'What should we do?' with a tomorrow-focused, proactive outlook",
+        "Neither; both are ignoring efficiency",
+        "Only the IT support intern"
+      ],
+      "correct": 1,
+      "explain": "Strategic thinking focuses on tomorrow, asks 'What should we do?', pursues effectiveness, and is proactive (Slide 10)."
+    },
+    {
+      "note": "Applied Scenarios",
+      "type": "mcq",
+      "q": "A hospital announces a sudden switch to electronic health records starting Monday without explaining why, what changes, or providing training. Nurses resist fiercely. Using Principle #5 (Slides 19–20), why did resistance spike?",
+      "options": [
+        "Nurses hate technology inherently",
+        "Leadership failed to address Fear of the Unknown and Loss of Competence, and failed to communicate WHY/WHAT/HOW/WHEN/WHO frequently",
+        "Electronic records are less efficient than paper",
+        "The hospital used too many communication channels"
+      ],
+      "correct": 1,
+      "explain": "Change resistance stems from fear of the unknown and loss of competence; leaders must communicate the 5 W's/H frequently."
+    },
+    {
+      "note": "Applied Scenarios",
+      "type": "mcq",
+      "q": "A manufacturing CEO secretly dumps toxic wastewater into a river to cut quarterly expenses and boost shareholder dividends by 8%. Within a year, regulators fine the company, customers boycott, and top engineers resign. Which principle explains this collapse?",
+      "options": [
+        "Principle #4 & #10: Short-term unethical gains destroy long-term success and violate stakeholder awareness",
+        "Principle #8: Too few KPIs",
+        "Principle #7: Over-delegation",
+        "Principle #6: Multi-channel communication"
+      ],
+      "correct": 0,
+      "explain": "Slides 16 & 34 show unethical shortcuts evaporate trust, trigger regulators, and harm community stakeholders."
+    },
+    {
+      "note": "Applied Scenarios",
+      "type": "mcq",
+      "q": "A student startup team sets a goal: 'We want to be really successful soon.' Why does this fail Principle #8 (Performance Measurement)?",
+      "options": [
+        "It violates SMART criteria — it is neither Specific, Measurable, nor Time-bound",
+        "It is too ambitious",
+        "It includes too many KPIs",
+        "It focuses on stakeholders"
+      ],
+      "correct": 0,
+      "explain": "Effective goals must be Specific, Measurable, Achievable, Relevant, and Time-bound (Slide 27)."
+    },
+    {
+      "note": "Applied Scenarios",
+      "type": "mcq",
+      "q": "A marketing team keeps saying 'Yes' to every random campus sponsorship request, leaving no budget or staff hours for their core annual product launch. Which Strategic Principle are they violating?",
+      "options": [
+        "Principle #3: Alignment of People & Resources — failing to say 'no' to non-strategic activities",
+        "Principle #9: Celebrating experiments",
+        "Principle #5: Resistance to change",
+        "Principle #1: Reading quotes"
+      ],
+      "correct": 0,
+      "explain": "Slide 14: Alignment requires allocating resources strategically and saying 'no' to non-strategic activities."
+    },
+    {
+      "note": "Applied Scenarios",
+      "type": "mcq",
+      "q": "An engineering team tries a novel prototype battery after careful risk analysis. It fails during lab testing, yet yielded valuable safety data. Following Principle #9 (Slide 31), how should the strategic leader respond?",
+      "options": [
+        "Fire the lead engineer immediately to discourage future risk",
+        "Celebrate the smart experiment, extract lessons learned, and refine the next iteration",
+        "Hide the test results from investors permanently",
+        "Ban all future R&D prototypes"
+      ],
+      "correct": 1,
+      "explain": "Slide 31: 'Celebrate smart experiments, even when they fail' because small improvements compound into competitive advantages."
+    },
+    {
+      "note": "Applied Scenarios",
+      "type": "mcq",
+      "q": "A mid-level university club member thinks, 'I can't apply strategic leadership because I'm not the President yet.' What does Slide 37 remind this student?",
+      "options": [
+        "Wait until you hold an executive office",
+        "Strategic leadership isn't reserved for the top — you can lead from wherever you are",
+        "Only faculty professors can think strategically",
+        "You must first inherit a title"
+      ],
+      "correct": 1,
+      "explain": "Slide 37: 'Remember: Strategic leadership isn't reserved for the top. You can lead from wherever you are.'"
+    },
+    {
+      "note": "Applied Scenarios",
+      "type": "mcq",
+      "q": "A dashboard tracks 95 different daily metrics for a 10-person team, leaving everyone confused about what actually matters. Which KPI best practice (Slide 28) is violated?",
+      "options": [
+        "Too few metrics provide insufficient insight",
+        "Select a focused set of indicators that reflect strategic progress, not activity—too many metrics create confusion",
+        "SMART goals should never be quantified",
+        "Avoid the Learning Cycle"
+      ],
+      "correct": 1,
+      "explain": "Slide 28 warns that too many metrics create confusion and KPIs must track strategic progress, not mere busy activity."
+    },
+    {
+      "note": "Applied Scenarios",
+      "type": "mcq",
+      "q": "To satisfy shareholders demanding higher returns, customers wanting fair prices, and communities wanting clean air, an automaker invests in solar-powered automated factories that cut long-term energy costs and zero out emissions. This exemplifies:",
+      "options": [
+        "Reckless gambling",
+        "Principle #10: Balancing competing stakeholder interests via creative solutions",
+        "Organizational silos",
+        "Operational reactivity"
+      ],
+      "correct": 1,
+      "explain": "Slide 34: 'Strategic leaders seek CREATIVE SOLUTIONS that address multiple stakeholder needs.'"
+    },
+    {
+      "note": "Principle #2: Big Picture Questions",
+      "type": "fill",
+      "q": "Under Big Picture Questions (Slide 11), strategic leaders ask: 'How do market trends affect us? What are competitors doing? And what will ___ need tomorrow?'",
+      "accepted": [
+        "Customers",
+        "customers",
+        "Clients",
+        "clients"
+      ],
+      "display": "Customers",
+      "explain": "Anticipating tomorrow's customer needs prevents strategic obsolescence."
+    },
+    {
+      "note": "Synthesis",
+      "type": "fill",
+      "q": "According to Slide 36, 'These 10 principles provide the Foundation. But ___ comes through practice.'",
+      "accepted": [
+        "Mastery",
+        "mastery"
+      ],
+      "display": "Mastery",
+      "explain": "Knowledge of principles is the foundation, while continuous practice produces mastery."
+    },
+    {
+      "note": "Principle #6: Listening",
+      "type": "mcq",
+      "q": "What crucial reminder concludes Slide 23 ('Bringing Strategy to Life') regarding communication?",
+      "options": [
+        "Speak louder than anyone in the room",
+        "Listening is as important as speaking!",
+        "Never revise a strategy once written",
+        "Data alone makes stories unnecessary"
+      ],
+      "correct": 1,
+      "explain": "Slide 23 concludes: 'Remember: Listening is as important as speaking!' (Two-way communication)."
+    }
+  ]
+}

@@ -13,6 +13,20 @@
     "password": "Lefthanded@1",
     "program": "Computer Science",
     "level": 200,
-    "courses": ["GST111", "COS111", "CIT111", "MTH111", "TMC111"]
+    "courses": [
+      "CIT211",
+      "CSC231",
+      "CSC233",
+      "CYB211",
+      "DLD111",
+      "ENT211",
+      "GST211",
+      "IFT211",
+      "MTH212",
+      "MTH213",
+      "SEN211",
+      "TMC211",
+      "TMC212"
+    ]
   }
 ]
